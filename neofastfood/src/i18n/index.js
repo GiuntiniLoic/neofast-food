@@ -12,6 +12,8 @@ const resources = {
       scanQr: 'Scanner un QR code',
       enterCode: 'Rentrer un code',
       chooseLanguage: 'Choisissez votre langue',
+      invite: 'À vous de vous régaler.',
+      details: 'Sur place  ·  Choisissez vos envies', // Hardcodé, faudra le modifier plus tard
     },
   },
   en: {
@@ -24,6 +26,8 @@ const resources = {
       scanQr: 'Scan a QR code',
       enterCode: 'Enter a code',
       chooseLanguage: 'Choose your language',
+      invite: 'Your time to feast.',
+      details: 'On site  ·  Pick your cravings',
     },
   },
 };
