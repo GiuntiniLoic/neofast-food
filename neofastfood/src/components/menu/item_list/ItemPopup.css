@@ -1,0 +1,186 @@
+/* ─── Overlay backdrop ───────────────────────────────────────────────── */
+.item-popup__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: flex-end;          /* slide up from the bottom */
+  justify-content: center;
+  z-index: 200;
+  /* animate the backdrop */
+  animation: fadeIn 180ms ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ─── Popup sheet ────────────────────────────────────────────────────── */
+.item-popup {
+  width: min(100%, 32rem);
+  background: var(--color-bg);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: slideUp 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  max-height: 92dvh;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(60px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ─── Hero image ─────────────────────────────────────────────────────── */
+.item-popup__img-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #ddd;
+  flex-shrink: 0;
+}
+
+.item-popup__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Close / back button floating on top of the image */
+.item-popup__close {
+  position: absolute;
+  top: var(--space-sm);
+  left: var(--space-sm);
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  color: var(--color-text);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.18);
+  transition: background var(--transition);
+  backdrop-filter: blur(4px);
+  border: none;
+  cursor: pointer;
+}
+
+.item-popup__close:hover {
+  background: white;
+}
+
+/* ─── Content area ───────────────────────────────────────────────────── */
+.item-popup__content {
+  padding: var(--space-lg) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  overflow-y: auto;
+  flex: 1;
+}
+
+.item-popup__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.item-popup__name {
+  font-family: var(--font-ui);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+.item-popup__price {
+  font-family: var(--font-ui);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-text);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.item-popup__desc {
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* ─── Tags ───────────────────────────────────────────────────────────── */
+.item-popup__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.item-popup__tag {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 2rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.07);
+  color: var(--color-text-muted);
+}
+
+/* ─── Calories ───────────────────────────────────────────────────────── */
+.item-popup__calories {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* ─── CTA row ────────────────────────────────────────────────────────── */
+.item-popup__footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: 0 var(--space-md) var(--space-lg);
+  flex-shrink: 0;
+}
+
+.item-popup__add-btn {
+  width: 100%;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  transition: background var(--transition);
+  border: none;
+  cursor: pointer;
+}
+
+.item-popup__add-btn:hover {
+  background: var(--color-primary-dark);
+}
+
+.item-popup__cancel-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.item-popup__cancel-btn:hover {
+  color: var(--color-text);
+}

@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router';
 import './Welcome.css';
 
 const LANGUAGES = [
@@ -8,6 +9,7 @@ const LANGUAGES = [
 
 export default function Welcome() {
   const { t, i18n } = useTranslation();
+  const navigate = useNavigate();
 
   const changeLanguage = (code) => {
     i18n.changeLanguage(code);
@@ -31,7 +33,9 @@ export default function Welcome() {
 
       {/* CTA buttons */}
       <div className="welcome__actions">
-        <button className="btn btn--primary">{t('cta')}</button>
+        <button className="btn btn--primary" onClick={() => navigate('/menu')}>
+          {t('cta')}
+        </button>
 
         <div className="welcome__secondary-actions">
           <button className="btn btn--secondary">{t('scanQr')}</button>

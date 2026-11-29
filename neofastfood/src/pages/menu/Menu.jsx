@@ -1,25 +1,107 @@
+import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import './Menu.css';
+import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
+import ItemList from '../../components/menu/item_list/ItemList';
 
-export default function Welcome() {
+/* ── Category definitions ─────────────────────────────────────────────── */
+const CATEGORIES = [
+  { id: 'all',      label: { fr: 'Nos menus',    en: 'All menus'  } },
+  { id: 'Burgers',  label: { fr: 'Burgers',       en: 'Burgers'    } },
+  { id: 'Snacks',   label: { fr: 'Snacks',        en: 'Snacks'     } },
+  { id: 'Drinks',   label: { fr: 'Boissons',      en: 'Drinks'     } },
+  { id: 'Salads',   label: { fr: 'Salades',       en: 'Salads'     } },
+  { id: 'Desserts', label: { fr: 'Desserts',      en: 'Desserts'   } },
+  { id: 'Shared',   label: { fr: 'À partager',    en: 'To share'   } },
+];
+
+const SECTION_TITLES = {
+  fr: {
+    all:      { title: 'Les incontournables',   subtitle: 'Menu = burger + frites + boisson' },
+    Burgers:  { title: 'Nos burgers',           subtitle: 'Viande, volaille ou veggie — à vous de choisir' },
+    Snacks:   { title: 'Snacks & petites faims',subtitle: 'Pour grignoter ou accompagner' },
+    Drinks:   { title: 'Boissons',              subtitle: 'Fraîches, chaudes, pétillantes…' },
+    Salads:   { title: 'Salades',               subtitle: 'Fraîcheur et légèreté au programme' },
+    Desserts: { title: 'Desserts',              subtitle: 'Pour finir en beauté' },
+    Shared:   { title: 'À partager',            subtitle: 'Gourmandise collective' },
+  },
+  en: {
+    all:      { title: 'The must-haves',        subtitle: 'Menu = burger + fries + drink' },
+    Burgers:  { title: 'Our burgers',           subtitle: 'Beef, chicken or veggie — you choose' },
+    Snacks:   { title: 'Snacks & bites',        subtitle: 'For nibbling or as a side' },
+    Drinks:   { title: 'Drinks',                subtitle: 'Cold, sparkling, or boosted…' },
+    Salads:   { title: 'Salads',                subtitle: 'Light and fresh' },
+    Desserts: { title: 'Desserts',              subtitle: 'End on a sweet note' },
+    Shared:   { title: 'To share',              subtitle: 'Group indulgence' },
+  },
+};
+
+/* ── Helpers ──────────────────────────────────────────────────────────── */
+const FEATURED_IDS = ['burger-001', 'burger-003', 'burger-005', 'burger-010', 'burger-016', 'drink-001'];
+
+function getItems(allItems, categoryId) {
+  if (categoryId === 'all') {
+    // Show a curated featured selection
+    const featured = FEATURED_IDS.map((id) => allItems.find((i) => i.id === id)).filter(Boolean);
+    return featured.length ? featured : allItems.slice(0, 6);
+  }
+  return allItems.filter((item) => item.category === categoryId);
+}
+
+/* ── Component ───────────────────────────────────────────────────────── */
+export default function Menu() {
   const { t, i18n } = useTranslation();
+  const lang = i18n.language in { fr: 1, en: 1 } ? i18n.language : 'fr';
 
-  const changeLanguage = (code) => {
-    i18n.changeLanguage(code);
-  };
+  const [allItems, setAllItems] = useState([]);
+  const [activeCategory, setActiveCategory] = useState('all');
+
+  /* Fetch the item catalogue once on mount */
+  useEffect(() => {
+    fetch('/item_list.json')
+      .then((r) => r.json())
+      .then((data) => setAllItems(data.items ?? []))
+      .catch((err) => console.error('Failed to load item_list.json', err));
+  }, []);
+
+  const displayedItems = getItems(allItems, activeCategory);
+  const { title, subtitle } = SECTION_TITLES[lang]?.[activeCategory] ?? {};
+
+  /* Localise category tab labels */
+  const categories = CATEGORIES.map((c) => ({
+    ...c,
+    label: c.label[lang] ?? c.label.fr,
+  }));
 
   return (
     <main className="menu">
+
+      {/* ── Brand header ───────────────────────────────── */}
       <div className="menu__brand">
         <p className="menu__brand-name">{t('brand')}</p>
-        <p className="menu__brand-sub">{t('brandSub')}</p>
+        <p>{t('brandSub')}</p>
       </div>
 
+      {/* ── Invite copy ────────────────────────────────── */}
       <div className="menu__intro">
         <p className="menu__intro-invite">{t('invite')}</p>
         <p className="menu__intro-details">{t('details')}</p>
       </div>
-      
+
+      {/* ── Scrollable category tabs ────────────────────── */}
+      <ScrollingMenu
+        categories={categories}
+        active={activeCategory}
+        onSelect={setActiveCategory}
+      />
+
+      {/* ── Item grid ──────────────────────────────────── */}
+      <ItemList
+        items={displayedItems}
+        title={title}
+        subtitle={subtitle}
+      />
+
     </main>
-  )
+  );
 }
