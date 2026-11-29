@@ -1,0 +1,21 @@
+.app-frame {
+  width: 462px;
+  max-width: 100vw;
+  /* Kiosk screen is 1075px tall; on a shorter window the frame shrinks and the body scrolls */
+  height: min(1075px, 100dvh);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-bg);
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.15);
+  /* Makes the frame the containing block of position: fixed
+     descendants, so the item popup overlay stays inside the frame */
+  transform: translateZ(0);
+}
+
+.app-frame__body {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}

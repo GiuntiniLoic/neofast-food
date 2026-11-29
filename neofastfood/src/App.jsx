@@ -1,13 +1,20 @@
 import { BrowserRouter, Routes, Route } from 'react-router';
+import AppFrame from './components/layout/AppFrame';
 import Welcome from './pages/welcome/Welcome';
 import Menu from './pages/menu/Menu';
+import Recap from './pages/recap/Recap';
+import Thanks from './pages/thanks/Thanks';
 
 export default function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Welcome />} />
-        <Route path="/menu" element={<Menu />} />
+        <Route element={<AppFrame />}>
+          <Route path="/" element={<Welcome />} />
+          <Route path="/menu" element={<Menu />} />
+          <Route path="/recap" element={<Recap />} />
+          <Route path="/thanks" element={<Thanks />} />
+        </Route>
       </Routes>
     </BrowserRouter>
   );
