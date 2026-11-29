@@ -1,0 +1,68 @@
+.menu {
+    min-height: 100dvh;
+    width: min(100%, 32rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--color-bg);
+    /* top/bottom padding stays; horizontal padding removed so the
+       scrolling menu can touch the edges if needed */
+    padding: var(--space-lg) 0 var(--space-2xl);
+    gap: 1.5rem;
+}
+
+/* Give inner sections their own horizontal padding */
+.menu__brand,
+.menu__intro {
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+    width: 100%;
+}
+
+/* Item list gets full width; internal padding on the grid track */
+.menu > .item-list {
+    width: 100%;
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+}
+
+/* ScrollingMenu strip — slight horizontal padding so first tab isn't flush */
+.menu > .scrolling-menu {
+    /* padding-left: var(--space-md); */
+    width: 100%;
+}
+
+.menu__brand {
+    /* width: min(100%, 32rem); */
+    width: 100%;
+    text-align: left;
+    font-family: var(--font-ui);
+    font-weight: bold;
+    /* font-size: clamp(1.4rem, 5vw, 2.5rem); */
+    font-size: x-large;
+    color: var(--color-text);
+    letter-spacing: 0.05em;
+
+    .menu__brand-name {
+        color: var(--color-primary);
+    }
+}
+
+
+
+.menu__intro {
+    width: 100%;
+    text-align: left;
+    font-family: var(--font-ui);
+    
+    .menu__intro-invite {
+        font-weight: bold;
+        font-size: xx-large;
+    }
+
+    .menu__intro-details {
+        font-size: small;
+        color: var(--color-text-muted);
+        /* color: aqua; */
+    }
+}

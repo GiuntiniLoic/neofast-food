@@ -1,0 +1,58 @@
+/* ─── ScrollingMenu ───────────────────────────────────────────────── */
+.scrolling-menu {
+  width: 100%;
+  /* Allow the strip to bleed edge-to-edge while keeping the page centred */
+  position: relative;
+  
+}
+
+.scrolling-menu__track {
+  background-color: var(--color-surface);
+  display: flex;
+  height: 100%;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-xs);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;        /* Firefox */
+  padding-bottom: 2px;          /* room for focus outline */
+}
+
+.scrolling-menu__track::-webkit-scrollbar {
+  display: none;                /* Chrome / Safari */
+}
+
+/* ── Individual tab ─────────────────────────────────────────────────── */
+.scrolling-menu__tab {
+  height: 100%;
+  flex-shrink: 0;
+  scroll-snap-align: start;
+  padding: 1rem 1.1rem;
+  /* border-radius: 2rem; */
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition);
+
+  /* default (inactive) */
+  background: transparent;
+  color: var(--color-text);
+  border: none;
+}
+
+.scrolling-menu__tab:hover:not(.scrolling-menu__tab--active) {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* ── Active tab ──────────────────────────────────────────────────────── */
+.scrolling-menu__tab--active {
+  
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+}
