@@ -2,13 +2,20 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useCart } from '../../../context/useCart';
 import { formatPrice } from '../../../utils/formatPrice';
-import { getUnitPriceCents } from '../../../utils/cartLine';
 import './ItemPopup.css';
+import { getUnitPriceCents, buildCartLine } from '../../../utils/cartLine';
 
 const MIN_QUANTITY = 1;
 const MAX_QUANTITY = 20;
 const NO_OPTIONS = { sides: [], drinks: [] };
 const MODES = ['single', 'menu'];
+const handleAddToCart = () => {
+  const side = isMenu ? menuOptions.sides.find((o) => o.id === sideId) : null;
+  const drink = isMenu ? menuOptions.drinks.find((o) => o.id === drinkId) : null;
+
+  addLine(buildCartLine({ item, mode, side, drink, quantity }));
+  onClose();
+};
 
 /** Single-choice group of options (side or drink). */
 function OptionGroup({ label, options, selectedId, onChange, lang }) {

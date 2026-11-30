@@ -4,6 +4,7 @@ import { useCart } from '../../../context/useCart';
 import { formatPrice } from '../../../utils/formatPrice';
 import { getLineDetail, localize } from '../../../utils/cartLine';
 import './CartBar.css';
+import { useOrderMode } from '../../../context/useOrderMode';
 
 /**
  * CartBar — bottom summary of the basket, rendered by AppFrame.
@@ -12,10 +13,12 @@ import './CartBar.css';
 export default function CartBar() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
-  const { lastLine, totalCount, totalCents } = useCart();
   const lang = i18n.language;
 
   const detail = lastLine ? getLineDetail(lastLine, lang) : '';
+  const { lastLine: cartLastLine, totalCount, totalCents } = useCart();
+  const { isGroup } = useOrderMode();
+  const lastLine = isGroup ? null : cartLastLine;
 
   return (
     <aside className="cart-bar" aria-label={t('cartTitle')}>
