@@ -1,40 +1,10 @@
-import { useState, useEffect, useMemo } from 'react';
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import './Menu.css';
 import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
 import ItemList from '../../components/menu/item_list/ItemList';
-
-/* ── Category definitions ─────────────────────────────────────────────── */
-const CATEGORIES = [
-  { id: 'all',      label: { fr: 'Nos menus',    en: 'All menus'  } },
-  { id: 'Burgers',  label: { fr: 'Burgers',       en: 'Burgers'    } },
-  { id: 'Snacks',   label: { fr: 'Snacks',        en: 'Snacks'     } },
-  { id: 'Drinks',   label: { fr: 'Boissons',      en: 'Drinks'     } },
-  { id: 'Salads',   label: { fr: 'Salades',       en: 'Salads'     } },
-  { id: 'Desserts', label: { fr: 'Desserts',      en: 'Desserts'   } },
-  { id: 'Shared',   label: { fr: 'À partager',    en: 'To share'   } },
-];
-
-const SECTION_TITLES = {
-  fr: {
-    all:      { title: 'Les incontournables',   subtitle: 'Menu = burger + frites + boisson' },
-    Burgers:  { title: 'Nos burgers',           subtitle: 'Viande, volaille ou veggie — à vous de choisir' },
-    Snacks:   { title: 'Snacks & petites faims',subtitle: 'Pour grignoter ou accompagner' },
-    Drinks:   { title: 'Boissons',              subtitle: 'Fraîches, chaudes, pétillantes…' },
-    Salads:   { title: 'Salades',               subtitle: 'Fraîcheur et légèreté au programme' },
-    Desserts: { title: 'Desserts',              subtitle: 'Pour finir en beauté' },
-    Shared:   { title: 'À partager',            subtitle: 'Gourmandise collective' },
-  },
-  en: {
-    all:      { title: 'The must-haves',        subtitle: 'Menu = burger + fries + drink' },
-    Burgers:  { title: 'Our burgers',           subtitle: 'Beef, chicken or veggie — you choose' },
-    Snacks:   { title: 'Snacks & bites',        subtitle: 'For nibbling or as a side' },
-    Drinks:   { title: 'Drinks',                subtitle: 'Cold, sparkling, or boosted…' },
-    Salads:   { title: 'Salads',                subtitle: 'Light and fresh' },
-    Desserts: { title: 'Desserts',              subtitle: 'End on a sweet note' },
-    Shared:   { title: 'To share',              subtitle: 'Group indulgence' },
-  },
-};
+import { CATEGORIES, SECTION_TITLES } from '../../data/categories';
+import { useCatalogue } from '../../data/useCatalogue';
 
 /* ── Helpers ──────────────────────────────────────────────────────────── */
 const FEATURED_IDS = ['burger-001', 'burger-002', 'burger-003', 'burger-005', 'burger-010', 'burger-016'];
@@ -52,30 +22,8 @@ export default function Menu() {
   const { t, i18n } = useTranslation();
   const lang = i18n.language in { fr: 1, en: 1 } ? i18n.language : 'fr';
 
-  const [allItems, setAllItems] = useState([]);
-  const [menuOptionIds, setMenuOptionIds] = useState({ sides: [], drinks: [] });
+  const { items: allItems, menuOptions } = useCatalogue();
   const [activeCategory, setActiveCategory] = useState('all');
-
-  /* Fetch the item catalogue once on mount */
-  useEffect(() => {
-    fetch('/item_list.json')
-      .then((r) => r.json())
-      .then((data) => {
-        setAllItems(data.items ?? []);
-        setMenuOptionIds(data.menuOptions ?? { sides: [], drinks: [] });
-      })
-      .catch((err) => console.error('Failed to load item_list.json', err));
-  }, []);
-
-  /* Resolve menu option ids into full item objects */
-  const menuOptions = useMemo(() => {
-    const resolve = (ids) =>
-      ids.map((id) => allItems.find((item) => item.id === id)).filter(Boolean);
-    return {
-      sides: resolve(menuOptionIds.sides ?? []),
-      drinks: resolve(menuOptionIds.drinks ?? []),
-    };
-  }, [allItems, menuOptionIds]);
 
   const displayedItems = getItems(allItems, activeCategory);
   const { title, subtitle } = SECTION_TITLES[lang]?.[activeCategory] ?? {};

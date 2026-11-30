@@ -113,29 +113,8 @@
   white-space: nowrap;
 }
 
-/* − 1 + stepper */
-.phone-cart__qty {
-  display: inline-flex;
-  align-items: center;
+.phone-cart__line-details .quantity-stepper {
   margin-top: 8px;
-  border: 1px solid var(--phone-line);
-  border-radius: 3px;
-}
-
-.phone-cart__qty button,
-.phone-cart__qty span {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 26px;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.phone-cart__qty .phone-cart__qty-add {
-  color: #ffffff;
-  background: var(--phone-red);
 }
 
 .phone-cart__total {

@@ -5,11 +5,12 @@ import { useCatalogue } from '../../data/useCatalogue';
 import { usePhoneOrder } from '../../context/usePhoneOrder';
 import { useCart } from '../../context/useCart';
 import { formatPrice } from '../../utils/formatPrice';
-import { getLineDetail } from '../../utils/cartLine';
-import { buildCartLine, getPhoneLineTitle } from '../../utils/phoneCart';
+import { buildCartLine, getLineDetail } from '../../utils/cartLine';
+import { getPhoneLineTitle } from '../../utils/phoneCart';
+import QuantityStepper from '../../components/quantity_stepper/QuantityStepper';
 import './PhoneCart.css';
 
-const SUGGESTED_DESSERT_ID = 'dessert-005';
+const SUGGESTED_FOOD_ID = 'dessert-005';
 
 /** Figma « Smartphone - panier et validation » */
 export default function PhoneCart() {
@@ -18,7 +19,7 @@ export default function PhoneCart() {
   const { lines, totalCents, updateQuantity, addLine, clearCart } = useCart();
   const { items, menuOptions } = useCatalogue();
 
-  const dessert = items.find((i) => i.id === SUGGESTED_DESSERT_ID);
+  const dessert = items.find((i) => i.id === SUGGESTED_FOOD_ID);
   const hasDessert = lines.some((line) => line.itemId?.startsWith('dessert-'));
   const isEmpty = lines.length === 0;
 
@@ -73,24 +74,12 @@ export default function PhoneCart() {
                     <div className="phone-cart__line-details">
                       <p className="phone-cart__line-name">{title}</p>
                       {detail && <p className="phone-cart__line-detail">{line.name.fr} · {detail}</p>}
-                      <div className="phone-cart__qty" role="group" aria-label={`Quantité de ${title}`}>
-                        <button
-                          type="button"
-                          onClick={() => updateQuantity(line.key, -1)}
-                          aria-label={line.quantity === 1 ? `Retirer ${title}` : `Diminuer la quantité de ${title}`}
-                        >
-                          −
-                        </button>
-                        <span aria-live="polite">{line.quantity}</span>
-                        <button
-                          type="button"
-                          className="phone-cart__qty-add"
-                          onClick={() => updateQuantity(line.key, 1)}
-                          aria-label={`Augmenter la quantité de ${title}`}
-                        >
-                          +
-                        </button>
-                      </div>
+                      <QuantityStepper
+                        quantity={line.quantity}
+                        name={title}
+                        onDecrease={() => updateQuantity(line.key, -1)}
+                        onIncrease={() => updateQuantity(line.key, 1)}
+                      />
                     </div>
                     <p className="phone-cart__line-price">{formatPrice(line.unitPriceCents * line.quantity)}</p>
                   </li>

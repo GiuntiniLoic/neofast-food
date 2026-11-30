@@ -2,37 +2,33 @@ import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router';
 import PhoneScreen from '../../components/phone_components/phone_screen/PhoneScreen.jsx';
 import NeoLogo from '../../components/phone_components/neo_logo/NeoLogo.jsx';
-import ProductCard from '../../components/phone_components/product_card/ProductCard.jsx';
+import ProductCard from '../../components/product_card/ProductCard';
 import ItemPopup from '../../components/menu/item_list/ItemPopup';
+import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
 import { ArrowRightIcon, ChevronDownIcon, PinIcon } from '../../components/phone_components/icons/PhoneIcons.jsx';
 import { useCatalogue } from '../../data/useCatalogue';
 import { CUSTOMER_NAME } from '../../data/restaurants';
+import { getCategory, SECTION_TITLES } from '../../data/categories';
 import { usePhoneOrder } from '../../context/usePhoneOrder';
 import { useCart } from '../../context/useCart';
 import { formatPrice } from '../../utils/formatPrice';
-import { getUnitPriceCents } from '../../utils/cartLine';
-import { buildCartLine, formatArticleCount } from '../../utils/phoneCart';
+import { formatArticleCount } from '../../utils/phoneCart';
 import './PhoneCatalogue.css';
 
-const CATEGORIES = [
-  { id: 'all', label: 'Nos menus' },
-  { id: 'Burgers', label: 'Burgers' },
-  { id: 'Drinks', label: 'Boissons' },
-  { id: 'Desserts', label: 'Desserts' },
-  { id: 'Snacks', label: 'Snacks' },
-  { id: 'Salads', label: 'Salades' },
-  { id: 'Shared', label: 'À partager' },
-];
+/** Tab order of the Figma (« Nos menus, Burgers, Boissons, Desserts… »). */
+const PHONE_CATEGORY_IDS = ['all', 'Burgers', 'Drinks', 'Desserts', 'Snacks', 'Salads', 'Shared'];
+const PHONE_CATEGORIES = PHONE_CATEGORY_IDS.map((id) => {
+  const category = getCategory(id);
+  return { id, label: category.label.fr };
+});
 
-const SECTION_TITLES = {
-  all: { title: 'Recommandé pour vous', subtitle: `D’après vos dernières commandes, ${CUSTOMER_NAME}` },
-  Burgers: { title: 'Nos burgers', subtitle: 'Viande, volaille ou veggie — à vous de choisir' },
-  Drinks: { title: 'Boissons', subtitle: 'Fraîches, chaudes, pétillantes…' },
-  Desserts: { title: 'Desserts', subtitle: 'Pour finir en beauté' },
-  Snacks: { title: 'Snacks & petites faims', subtitle: 'Pour grignoter ou accompagner' },
-  Salads: { title: 'Salades', subtitle: 'Fraîcheur et légèreté au programme' },
-  Shared: { title: 'À partager', subtitle: 'Gourmandise collective' },
-};
+/** Same titles as the kiosk, except « Nos menus » which is personalised here. */
+function getSectionTitle(categoryId) {
+  if (categoryId === 'all') {
+    return { title: 'Recommandé pour vous', subtitle: `D’après vos dernières commandes, ${CUSTOMER_NAME}` };
+  }
+  return SECTION_TITLES.fr[categoryId];
+}
 
 /** Menus recommended on « Nos menus » (same order as the Figma). */
 const RECOMMENDED_IDS = ['burger-001', 'burger-003', 'burger-005', 'burger-002', 'burger-010', 'burger-016'];
@@ -49,7 +45,7 @@ function getItems(items, categoryId) {
 export default function PhoneCatalogue() {
   const navigate = useNavigate();
   const { restaurant } = usePhoneOrder();
-  const { addLine, totalCount, totalCents } = useCart();
+  const { totalCount, totalCents } = useCart();
   const { items, menuOptions } = useCatalogue();
 
   const [category, setCategory] = useState('all');
@@ -62,7 +58,7 @@ export default function PhoneCatalogue() {
 
   const mode = category === 'all' ? 'menu' : 'single';
   const displayedItems = getItems(items, category);
-  const { title, subtitle } = SECTION_TITLES[category];
+  const { title, subtitle } = getSectionTitle(category);
   const offerItem = items.find((i) => i.id === OFFER_ITEM_ID);
 
   const showToast = (text) => {
@@ -71,10 +67,6 @@ export default function PhoneCatalogue() {
     toastTimer.current = setTimeout(() => setToast(null), 1800);
   };
 
-  const quickAdd = (item) => {
-    addLine(buildCartLine(item, mode, menuOptions));
-    showToast(`${item.name.fr} ajouté au panier`);
-  };
 
   const selectCategory = (id) => {
     setCategory(id);
@@ -135,19 +127,9 @@ export default function PhoneCatalogue() {
         {offerItem && <img className="phone-catalogue__offer-img" src={offerItem.image} alt="Deux menus classiques" />}
       </section>
 
-      <nav className="phone-catalogue__tabs" aria-label="Catégories" ref={productsRef}>
-        {CATEGORIES.map((c) => (
-          <button
-            key={c.id}
-            type="button"
-            className={`phone-catalogue__tab${c.id === category ? ' phone-catalogue__tab--active' : ''}`}
-            aria-pressed={c.id === category}
-            onClick={() => selectCategory(c.id)}
-          >
-            {c.label}
-          </button>
-        ))}
-      </nav>
+      <div className="phone-catalogue__tabs" ref={productsRef}>
+        <ScrollingMenu categories={PHONE_CATEGORIES} active={category} onSelect={selectCategory} />
+      </div>
 
       <section className="phone-catalogue__products">
         <h2>{title}</h2>
@@ -157,9 +139,10 @@ export default function PhoneCatalogue() {
             <ProductCard
               key={item.id}
               item={item}
-              priceCents={getUnitPriceCents(item, mode)}
+              mode={mode}
+              menuOptions={menuOptions}
               onOpen={() => setPopupItem(item)}
-              onQuickAdd={() => quickAdd(item)}
+              onAdded={() => showToast(`${item.name.fr} ajouté au panier`)}
             />
           ))}
         </div>

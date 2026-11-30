@@ -96,34 +96,31 @@
   border-radius: var(--phone-radius);
 }
 
-/* ── Category tabs ──────────────────────────────────────────── */
+/* ── Category tabs (kiosk ScrollingMenu, restyled like the Figma) ── */
 .phone-catalogue__tabs {
   position: sticky;
   top: 0;
   z-index: 2;
-  display: flex;
-  overflow-x: auto;
-  background: var(--phone-surface);
   border-bottom: 1px solid var(--phone-line);
-  scrollbar-width: none;
-  scroll-margin-top: 0;
 }
 
-.phone-catalogue__tabs::-webkit-scrollbar {
-  display: none;
+.phone-catalogue__tabs .scrolling-menu__track {
+  background: var(--phone-surface);
 }
 
-.phone-catalogue__tab {
-  flex-shrink: 0;
+/* Width follows the label (the kiosk uses fixed-width tabs) */
+.phone-catalogue__tabs .scrolling-menu__tab {
+  flex: 0 0 auto;
+  width: auto;
   height: 44px;
   padding: 0 16px;
   font-size: 13px;
   font-weight: 600;
-  white-space: nowrap;
-  transition: background 150ms ease, color 150ms ease;
+  color: var(--phone-ink);
+  border-radius: 0;
 }
 
-.phone-catalogue__tab--active {
+.phone-catalogue__tabs .scrolling-menu__tab--active {
   color: #ffffff;
   background: var(--phone-red);
 }
