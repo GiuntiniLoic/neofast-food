@@ -1,12 +1,17 @@
 import { useState, useEffect, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router';
 import './Menu.css';
 import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
 import ItemList from '../../components/menu/item_list/ItemList';
+import GroupOrder from '../../components/menu/group_order/GroupOrder';
+import { useCart } from '../../context/useCart';
+import { useOrderMode } from '../../context/useOrderMode';
+import { getRecommendations } from '../../utils/recommendations';
 
 /* ── Category definitions ─────────────────────────────────────────────── */
 const CATEGORIES = [
-  { id: 'all',      label: { fr: 'Nos menus',    en: 'All menus'  } },
+  { id: 'all', label: { fr: 'Nos menus', en: 'All menus' }, groupLabel: { fr: 'Votre commande', en: 'Your order' } },
   { id: 'Burgers',  label: { fr: 'Burgers',       en: 'Burgers'    } },
   { id: 'Snacks',   label: { fr: 'Snacks',        en: 'Snacks'     } },
   { id: 'Drinks',   label: { fr: 'Boissons',      en: 'Drinks'     } },
@@ -50,6 +55,9 @@ function getItems(allItems, categoryId) {
 /* ── Component ───────────────────────────────────────────────────────── */
 export default function Menu() {
   const { t, i18n } = useTranslation();
+  const navigate = useNavigate();
+  const { lines } = useCart();
+  const { isGroup } = useOrderMode();
   const lang = i18n.language in { fr: 1, en: 1 } ? i18n.language : 'fr';
 
   const [allItems, setAllItems] = useState([]);
@@ -77,23 +85,41 @@ export default function Menu() {
     };
   }, [allItems, menuOptionIds]);
 
+  /* Suggestions follow the cart content (group mode only) */
+  const recommendations = useMemo(
+    () => (isGroup ? getRecommendations({ items: allItems, lines, featuredIds: FEATURED_IDS }) : []),
+    [isGroup, allItems, lines],
+  );
+
+  const isGroupOrderTab = isGroup && activeCategory === 'all';
   const displayedItems = getItems(allItems, activeCategory);
   const { title, subtitle } = SECTION_TITLES[lang]?.[activeCategory] ?? {};
 
-  /* Localise category tab labels */
-  const categories = CATEGORIES.map((c) => ({
-    ...c,
-    label: c.label[lang] ?? c.label.fr,
-  }));
+  /* Localise category tab labels ("Votre commande" in group mode) */
+  const categories = CATEGORIES.map((c) => {
+    const labels = isGroup && c.groupLabel ? c.groupLabel : c.label;
+    return { ...c, label: labels[lang] ?? labels.fr };
+  });
 
   return (
     <main className="menu">
 
-      {/* ── Brand header ───────────────────────────────── */}
-      <div className="menu__brand">
-        <p className="menu__brand-name">{t('brand')}</p>
-        <p>{t('brandSub')}</p>
-      </div>
+      {/* ── Brand header (+ add a person in group mode) ─── */}
+      <header className="menu__header">
+        <div className="menu__brand">
+          <p className="menu__brand-name">{t('brand')}</p>
+          <p>{t('brandSub')}</p>
+        </div>
+        {isGroup && (
+          <button
+            type="button"
+            className="menu__add-person"
+            onClick={() => navigate('/scan')}
+          >
+            {t('addPerson')}
+          </button>
+        )}
+      </header>
 
       {/* ── Invite copy ────────────────────────────────── */}
       <div className="menu__intro">
@@ -108,14 +134,23 @@ export default function Menu() {
         onSelect={setActiveCategory}
       />
 
-      {/* ── Item grid ──────────────────────────────────── */}
-      <ItemList
-        items={displayedItems}
-        title={title}
-        subtitle={subtitle}
-        menuOptions={menuOptions}
-        defaultMode={activeCategory === 'all' ? 'menu' : 'single'}
-      />
+      {/* ── Content ────────────────────────────────────── */}
+      {isGroupOrderTab ? (
+        <GroupOrder
+          lines={lines}
+          items={allItems}
+          recommendations={recommendations}
+          menuOptions={menuOptions}
+        />
+      ) : (
+        <ItemList
+          items={displayedItems}
+          title={title}
+          subtitle={subtitle}
+          menuOptions={menuOptions}
+          defaultMode={activeCategory === 'all' ? 'menu' : 'single'}
+        />
+      )}
 
     </main>
   );
