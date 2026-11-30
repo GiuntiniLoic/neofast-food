@@ -68,6 +68,10 @@ const resources = {
       groupOwner: 'Groupe',
       groupEmpty: 'Aucun article pour le moment.',
       groupRecoTitle: 'Pour compléter votre commande',
+      groupOrderPromptTitle: 'Une commande de groupe ?',
+      groupOrderPromptMessage: 'Vous avez ajouté plusieurs produits du même type. Souhaitez-vous passer en commande de groupe ?',
+      groupOrderPromptAccept: 'Oui, passer en commande de groupe',
+      groupOrderPromptDismiss: 'Non, continuer seul',
     },
   },
   en: {
@@ -134,6 +138,10 @@ const resources = {
       groupOwner: 'Group',
       groupEmpty: 'No items yet.',
       groupRecoTitle: 'To complete your order',
+      groupOrderPromptTitle: 'Ordering as a group?',
+      groupOrderPromptMessage: 'You have added several products of the same type. Would you like to switch to a group order?',
+      groupOrderPromptAccept: 'Yes, switch to group order',
+      groupOrderPromptDismiss: 'No, continue solo',
     },
   },
 };

@@ -9,7 +9,6 @@ const REDIRECT_DELAY_MS = 5000;
 export default function Thanks() {
   const { t } = useTranslation();
   const navigate = useNavigate();
-  const { clearCart } = useCart();
   const { resetOrder } = useOrderMode();
 
   useEffect(() => {
