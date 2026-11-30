@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import './Menu.css';
 import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
@@ -37,13 +37,12 @@ const SECTION_TITLES = {
 };
 
 /* ── Helpers ──────────────────────────────────────────────────────────── */
-const FEATURED_IDS = ['burger-001', 'burger-003', 'burger-005', 'burger-010', 'burger-016', 'drink-001'];
+const FEATURED_IDS = ['burger-001', 'burger-002', 'burger-003', 'burger-005', 'burger-010', 'burger-016'];
 
 function getItems(allItems, categoryId) {
   if (categoryId === 'all') {
-    // Show a curated featured selection
-    const featured = FEATURED_IDS.map((id) => allItems.find((i) => i.id === id)).filter(Boolean);
-    return featured.length ? featured : allItems.slice(0, 6);
+    // Curated selection of menus (no standalone drinks or sides)
+    return FEATURED_IDS.map((id) => allItems.find((i) => i.id === id)).filter(Boolean);
   }
   return allItems.filter((item) => item.category === categoryId);
 }
@@ -54,15 +53,29 @@ export default function Menu() {
   const lang = i18n.language in { fr: 1, en: 1 } ? i18n.language : 'fr';
 
   const [allItems, setAllItems] = useState([]);
+  const [menuOptionIds, setMenuOptionIds] = useState({ sides: [], drinks: [] });
   const [activeCategory, setActiveCategory] = useState('all');
 
   /* Fetch the item catalogue once on mount */
   useEffect(() => {
     fetch('/item_list.json')
       .then((r) => r.json())
-      .then((data) => setAllItems(data.items ?? []))
+      .then((data) => {
+        setAllItems(data.items ?? []);
+        setMenuOptionIds(data.menuOptions ?? { sides: [], drinks: [] });
+      })
       .catch((err) => console.error('Failed to load item_list.json', err));
   }, []);
+
+  /* Resolve menu option ids into full item objects */
+  const menuOptions = useMemo(() => {
+    const resolve = (ids) =>
+      ids.map((id) => allItems.find((item) => item.id === id)).filter(Boolean);
+    return {
+      sides: resolve(menuOptionIds.sides ?? []),
+      drinks: resolve(menuOptionIds.drinks ?? []),
+    };
+  }, [allItems, menuOptionIds]);
 
   const displayedItems = getItems(allItems, activeCategory);
   const { title, subtitle } = SECTION_TITLES[lang]?.[activeCategory] ?? {};
@@ -100,6 +113,8 @@ export default function Menu() {
         items={displayedItems}
         title={title}
         subtitle={subtitle}
+        menuOptions={menuOptions}
+        defaultMode={activeCategory === 'all' ? 'menu' : 'single'}
       />
 
     </main>

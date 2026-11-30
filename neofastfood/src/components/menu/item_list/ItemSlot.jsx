@@ -1,12 +1,15 @@
 import { useTranslation } from 'react-i18next';
+import { formatPrice } from '../../../utils/formatPrice';
+import { getUnitPriceCents } from '../../../utils/cartLine';
 
 /**
  * ItemSlot — a single menu card
  * Props:
- *   item   – one item object from item_list.json
- *   onClick – () => void  (open the popup)
+ *   item        – one item object from item_list.json
+ *   defaultMode – 'menu' | 'single' (decides which price is displayed)
+ *   onClick     – () => void  (open the popup)
  */
-export default function ItemSlot({ item, onClick }) {
+export default function ItemSlot({ item, defaultMode, onClick }) {
   const { i18n } = useTranslation();
   const lang = i18n.language in item.name ? i18n.language : 'fr';
 
@@ -30,7 +33,7 @@ export default function ItemSlot({ item, onClick }) {
         <span className="item-slot__name">{item.name[lang]}</span>
         <span className="item-slot__desc">{item.description[lang]}</span>
         <span className="item-slot__price">
-          {item.price.toFixed(2).replace('.', ',')} €
+          {formatPrice(getUnitPriceCents(item, defaultMode))}
         </span>
       </div>
     </article>

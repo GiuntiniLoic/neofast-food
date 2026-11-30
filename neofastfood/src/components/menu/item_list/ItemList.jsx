@@ -11,8 +11,16 @@ import ItemPopup from './ItemPopup';
  *   items    – array of item objects to display (filtered by parent)
  *   title    – section heading string
  *   subtitle – optional sub-heading string
+ *   defaultMode - 'menu' | 'single'
  */
-export default function ItemList({ items = [], title, subtitle }) {
+// signature
+export default function ItemList({
+  items = [],
+  title,
+  subtitle,
+  menuOptions,
+  defaultMode = 'single',
+}) {
   const [selected, setSelected] = useState(null);
   const { i18n } = useTranslation();
   const lang = i18n.language;
@@ -48,6 +56,7 @@ export default function ItemList({ items = [], title, subtitle }) {
             <ItemSlot
               key={item.id}
               item={item}
+              defaultMode={defaultMode}
               onClick={() => setSelected(item)}
             />
           ))}
@@ -55,7 +64,12 @@ export default function ItemList({ items = [], title, subtitle }) {
       </section>
 
       {selected && (
-        <ItemPopup item={selected} onClose={() => setSelected(null)} />
+        <ItemPopup
+          item={selected}
+          menuOptions={menuOptions}
+          defaultMode={defaultMode}
+          onClose={() => setSelected(null)}
+        />
       )}
     </>
   );
