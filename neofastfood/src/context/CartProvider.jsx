@@ -1,7 +1,7 @@
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { CartContext } from './CartContext';
 
-const STORAGE_KEY = 'neofastfood.cart.v2';
+const STORAGE_KEY = 'neofastfood.cart.v3';
 const MAX_LINE_QUANTITY = 99;
 
 function isValidLine(line) {
@@ -35,6 +35,17 @@ function saveLines(lines) {
   }
 }
 
+/** Pure helper: same key merges quantities and moves the line to the end. */
+function mergeLine(previous, newLine) {
+  const existing = previous.find((line) => line.key === newLine.key);
+  const others = previous.filter((line) => line.key !== newLine.key);
+  const quantity = Math.min(
+    MAX_LINE_QUANTITY,
+    (existing?.quantity ?? 0) + newLine.quantity,
+  );
+  return [...others, { ...newLine, quantity }];
+}
+
 export default function CartProvider({ children }) {
   const [lines, setLines] = useState(loadLines);
 
@@ -42,17 +53,13 @@ export default function CartProvider({ children }) {
     saveLines(lines);
   }, [lines]);
 
-  /** Add a line; same key merges quantities and moves the line to the end. */
   const addLine = useCallback((newLine) => {
-    setLines((previous) => {
-      const existing = previous.find((line) => line.key === newLine.key);
-      const others = previous.filter((line) => line.key !== newLine.key);
-      const quantity = Math.min(
-        MAX_LINE_QUANTITY,
-        (existing?.quantity ?? 0) + newLine.quantity,
-      );
-      return [...others, { ...newLine, quantity }];
-    });
+    setLines((previous) => mergeLine(previous, newLine));
+  }, []);
+
+  /** Add several lines in one state update. */
+  const addLines = useCallback((newLines) => {
+    setLines((previous) => newLines.reduce(mergeLine, previous));
   }, []);
 
   /** Change a quantity by delta. A quantity of 0 removes the line. */
@@ -84,11 +91,12 @@ export default function CartProvider({ children }) {
       totalCount,
       totalCents,
       addLine,
+      addLines,
       updateQuantity,
       removeLine,
       clearCart,
     };
-  }, [lines, addLine, updateQuantity, removeLine, clearCart]);
+  }, [lines, addLine, addLines, updateQuantity, removeLine, clearCart]);
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 }

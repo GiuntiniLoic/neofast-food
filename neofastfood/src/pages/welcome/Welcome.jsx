@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import './Welcome.css';
+import { useOrderMode } from '../../context/useOrderMode';
 
 const LANGUAGES = [
   { code: 'fr', label: 'Français', flag: '🇫🇷' },
@@ -10,6 +11,14 @@ const LANGUAGES = [
 export default function Welcome() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
+
+  const { resetOrder } = useOrderMode();
+
+  /* Every entry point of the welcome page starts from a fresh order */
+  const start = (target) => {
+    resetOrder();
+    navigate(target);
+  };
 
   const changeLanguage = (code) => {
     i18n.changeLanguage(code);
@@ -33,13 +42,17 @@ export default function Welcome() {
 
       {/* CTA buttons */}
       <div className="welcome__actions">
-        <button className="btn btn--primary" onClick={() => navigate('/menu')}>
+        <button className="btn btn--primary" onClick={() => start('/menu')}>
           {t('cta')}
         </button>
 
         <div className="welcome__secondary-actions">
-          <button className="btn btn--secondary">{t('scanQr')}</button>
-          <button className="btn btn--secondary">{t('enterCode')}</button>
+          <button className="btn btn--secondary" onClick={() => start('/scan?mode=qr')}>
+            {t('scanQr')}
+          </button>
+          <button className="btn btn--secondary" onClick={() => start('/scan?mode=code')}>
+            {t('enterCode')}
+          </button>
         </div>
       </div>
 
