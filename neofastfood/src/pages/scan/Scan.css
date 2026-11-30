@@ -1,0 +1,177 @@
+/* ─── Scan page ──────────────────────────────────────────────────────── */
+.scan {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-xl) var(--space-lg) var(--space-lg);
+  background: linear-gradient(180deg, #f9f4e6 0%, var(--color-bg) 100%);
+}
+
+.scan__tagline {
+  letter-spacing: 0.15em;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-transform: uppercase;
+}
+
+.scan__brand {
+  margin-top: var(--space-lg);
+  text-align: center;
+  line-height: 1;
+}
+
+.scan__brand-name {
+  font-family: var(--font-brand);
+  font-size: 6rem;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.scan__brand-sub {
+  font-family: var(--font-brand);
+  font-size: 1.8rem;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+}
+
+.scan__divider {
+  width: 3rem;
+  height: 0.2rem;
+  margin: var(--space-md) 0;
+  background: var(--color-primary);
+  border: none;
+  border-radius: 999px;
+}
+
+.scan__title {
+  margin-bottom: var(--space-md);
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+/* Same yellow button as the welcome page */
+.scan__toggle {
+  padding: var(--space-md) var(--space-xl);
+  border-radius: var(--radius-md);
+  background: var(--color-secondary);
+  color: var(--color-on-secondary);
+  font-size: 1.15rem;
+  font-weight: 700;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.scan__toggle:hover { background: var(--color-secondary-dark); }
+.scan__toggle:active { transform: scale(0.97); }
+
+/* ── Scanned profiles card ── */
+.scan__card {
+  width: 100%;
+  margin-top: var(--space-xl);
+  background: var(--color-surface);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.scan__card-label {
+  padding: var(--space-md) 0 var(--space-sm);
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+}
+
+.scan__profiles {
+  display: flex;
+  gap: var(--space-lg);
+  padding: var(--space-lg) var(--space-lg);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.scan__profiles::-webkit-scrollbar { display: none; }
+
+.scan__profile {
+  flex: 0 0 auto;
+  min-width: 4.4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  background: transparent;
+}
+
+.scan__profile-name {
+  margin-top: var(--space-xs);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.scan__profile-count {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+
+.scan__profile--add .scan__profile-name { color: var(--color-text-muted); }
+
+.scan__profile--add:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.scan__add-circle {
+  width: 3.6rem;
+  height: 3.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--color-text-muted);
+  border-radius: 50%;
+  font-size: 1.6rem;
+  color: var(--color-text-muted);
+}
+
+.scan__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-md);
+  background: #fff6e3;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.scan__summary-total {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.scan__hint {
+  padding: var(--space-lg) var(--space-md);
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.scan__spacer { flex: 1; }
+
+.scan__access {
+  width: 100%;
+  margin-top: var(--space-xl);
+  padding: 1.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: background var(--transition);
+}
+
+.scan__access:hover:not(:disabled) { background: var(--color-primary-dark); }
+.scan__access:disabled { opacity: 0.45; cursor: not-allowed; }

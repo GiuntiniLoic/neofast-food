@@ -9,6 +9,7 @@ import PhoneWelcome from './pages/phone_welcome/PhoneWelcome';
 import PhoneCatalogue from './pages/phone_catalogue/PhoneCatalogue';
 import PhoneCart from './pages/phone_cart/PhoneCart';
 import PhoneConfirmation from './pages/phone_confirmation/PhoneConfirmation';
+import Scan from './pages/scan/Scan';
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/menu" element={<Menu />} />
           <Route path="/recap" element={<Recap />} />
           <Route path="/thanks" element={<Thanks />} />
+          <Route path="/scan" element={<Scan />} />
         </Route>
 
         {/* Smartphone pre-order flow */}
