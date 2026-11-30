@@ -1,0 +1,53 @@
+.phone-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.phone-screen__top {
+  flex-shrink: 0;
+  background: var(--phone-bg);
+}
+
+.phone-screen__top--red {
+  color: #ffffff;
+  background: var(--phone-red);
+}
+
+.phone-screen__content {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.phone-screen__content::-webkit-scrollbar {
+  display: none;
+}
+
+.phone-screen__bottom {
+  flex-shrink: 0;
+  background: var(--phone-surface);
+  border-top: 1px solid var(--phone-line);
+}
+
+.phone-screen__footer {
+  padding: 12px 20px 0;
+}
+
+/* iOS home indicator (Figma « Smartphone / Indicateur d'accueil ») */
+.phone-screen__home {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 34px;
+  padding-bottom: 8px;
+}
+
+.phone-screen__home span {
+  width: 134px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--phone-ink);
+}
