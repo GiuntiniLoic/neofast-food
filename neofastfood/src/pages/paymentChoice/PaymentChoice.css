@@ -1,0 +1,51 @@
+/* ─── Payment choice page ─────────────────────────────────────────────────────── */
+.paymentChoice {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+}
+
+/* ── Banner ── */
+.paymentChoice__banner {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  padding: var(--space-lg) var(--space-lg) var(--space-xl);
+}
+
+.paymentChoice__banner-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.paymentChoice__banner-place {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.paymentChoice__banner-title {
+  margin-top: var(--space-lg);
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+/* ── Intro ── */
+.paymentChoice__intro {
+  padding: var(--space-xl) var(--space-lg) var(--space-lg);
+}
+
+.paymentChoice__heading {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.paymentChoice__hint {
+  margin-top: var(--space-sm);
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+}

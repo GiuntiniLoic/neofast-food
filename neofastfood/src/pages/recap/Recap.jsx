@@ -32,7 +32,13 @@ export default function Recap() {
   const lang = i18n.language;
   const isEmpty = lines.length === 0;
 
+  const isGroup = true;
+
   const goToThanks = () => navigate('/thanks');
+
+  const goToPaymentChoice = () => navigate('/paymentChoice');
+
+  const group = true;
 
   return (
     <main className="recap">
@@ -111,24 +117,51 @@ export default function Recap() {
       {/* ── Payment choice ─────────────────────────────── */}
       <section className="recap__choices">
         <h2 className="recap__choices-title">{t('recapChoose')}</h2>
-        <PaymentOption
-          variant="primary"
-          icon="💳"
-          title={t('payTerminal')}
-          details={t('payTerminalDetails')}
-          hint={t('payTerminalHint')}
-          disabled={isEmpty}
-          onClick={goToThanks}
-        />
-        <PaymentOption
-          variant="light"
-          icon="🏪"
-          title={t('payCounter')}
-          details={t('payCounterDetails')}
-          hint={t('payCounterHint')}
-          disabled={isEmpty}
-          onClick={goToThanks}
-        />
+
+        {isGroup ? (
+          <>
+            <PaymentOption
+              variant="primary"
+              icon=""
+              title={t('payIndividual')}
+              details={t('payIndividualDetails')}
+              hint={t('payIndividualHint')}
+              disabled={isEmpty}
+              onClick={goToPaymentChoice}
+            />
+            <PaymentOption
+              variant="light"
+              icon="💳"
+              title={t('payEveryone')}
+              details={t('payEveryoneDetails', {price: formatPrice(totalCents)})}
+              hint={t('payEveryoneHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+          </>
+          ) : (
+          <>
+            <PaymentOption
+              variant="primary"
+              icon="💳"
+              title={t('payTerminal')}
+              details={t('payTerminalDetails')}
+              hint={t('payTerminalHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+            <PaymentOption
+              variant="light"
+              icon="🏪"
+              title={t('payCounter')}
+              details={t('payCounterDetails')}
+              hint={t('payCounterHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+          </>
+        )}
+        
       </section>
 
       {/* ── Back ───────────────────────────────────────── */}

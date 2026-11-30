@@ -45,6 +45,19 @@ const resources = {
       payTerminal: 'Sur la borne',
       payTerminalDetails: 'Carte bancaire · Sans contact',
       payTerminalHint: 'Réglez ici, puis récupérez votre ticket.',
+
+      payIndividual: 'Chacun sa part',
+      payIndividualDetails: 'Selectionnez vos articles, puis payez.',
+      payIndividualHint: 'Le suivant fait de même, jusqu’à ce que tout soit payé.',
+
+      payEveryone: 'Je paie tout',
+      payEveryoneDetails: 'Réglez la totalité : {{price}}',
+      payEveryoneHint: 'Une seule carte pour toute la commande.',
+
+      paymentChoiceTitle: 'Paiement partagé',
+      paymentChoiceHeading: 'Chacun sa part.',
+      paymentChoiceHint: 'Sélectionnez les articles que vous réglez, puis payez. Le suivant fait de même jusqu’à ce que tout soit payé.',
+
       payCounter: 'Au comptoir',
       payCounterDetails: 'Espèces ou carte bancaire',
       payCounterHint: 'Prenez votre ticket et réglez à la caisse.',
@@ -97,6 +110,20 @@ const resources = {
       payTerminal: 'At the kiosk',
       payTerminalDetails: 'Bank card · Contactless',
       payTerminalHint: 'Pay here, then collect your receipt.',
+      
+      payIndividual: 'Everyone gets their share',
+      payIndividualDetails: 'Choose your articles, then pay.',
+      payIndividualHint: 'Same for the next one, until the payment is complete.',
+
+      payEveryone: 'I pay everything',
+      payEveryoneDetails: 'Pay the totality : {{price}}',
+      payEveryoneHint: 'One card for the entire order.',
+
+      paymentChoiceTitle: 'Shared payment',
+      paymentChoiceHeading: 'Everyone gets their share.',
+      paymentChoiceHint: 'Choose your articles, then pay. Same for the next one, until the payment is complete.',
+
+
       payCounter: 'At the counter',
       payCounterDetails: 'Cash or bank card',
       payCounterHint: 'Take your receipt and pay at the till.',
