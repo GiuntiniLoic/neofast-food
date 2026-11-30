@@ -6,6 +6,7 @@ import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
 import ItemList from '../../components/menu/item_list/ItemList';
 import GroupOrder from '../../components/menu/group_order/GroupOrder';
 import GroupOrderPrompt from '../../components/menu/group_order/GroupOrderPrompt';
+import OrderTypePrompt from '../../components/order/OrderTypePrompt';
 import { useCart } from '../../context/useCart';
 import { useOrderMode } from '../../context/useOrderMode';
 import {
@@ -63,6 +64,8 @@ export default function Menu() {
   const { lines } = useCart();
   const {
     isGroup,
+    orderType,
+    setOrderType,
     groupPromptShown,
     groupPromptOpen,
     markGroupPromptShown,
@@ -74,6 +77,7 @@ export default function Menu() {
   const [allItems, setAllItems] = useState([]);
   const [menuOptionIds, setMenuOptionIds] = useState({ sides: [], drinks: [] });
   const [activeCategory, setActiveCategory] = useState('all');
+  const [isOrderTypePromptOpen, setIsOrderTypePromptOpen] = useState(false);
 
   /* Fetch the item catalogue once on mount */
   useEffect(() => {
@@ -127,15 +131,26 @@ export default function Menu() {
           <p className="menu__brand-name">{t('brand')}</p>
           <p>{t('brandSub')}</p>
         </div>
-        {isGroup && (
-          <button
-            type="button"
-            className="menu__add-person"
-            onClick={() => navigate('/scan')}
-          >
-            {t('addPerson')}
-          </button>
-        )}
+        <div className="menu__header-actions">
+          {orderType && (
+            <button
+              type="button"
+              className="menu__order-type"
+              onClick={() => setIsOrderTypePromptOpen(true)}
+            >
+              {t(orderType === 'onsite' ? 'orderTypeOnsite' : 'orderTypeTakeaway')}
+            </button>
+          )}
+          {isGroup && (
+            <button
+              type="button"
+              className="menu__add-person"
+              onClick={() => navigate('/scan')}
+            >
+              {t('addPerson')}
+            </button>
+          )}
+        </div>
       </header>
 
       {/* ── Invite copy ────────────────────────────────── */}
@@ -177,6 +192,17 @@ export default function Menu() {
             switchToGroup();
           }}
           onDismiss={dismissGroupPrompt}
+        />
+      )}
+
+      {(!orderType || isOrderTypePromptOpen) && (
+        <OrderTypePrompt
+          orderType={orderType}
+          onSelect={(value) => {
+            setOrderType(value);
+            setIsOrderTypePromptOpen(false);
+          }}
+          onDismiss={() => setIsOrderTypePromptOpen(false)}
         />
       )}
 

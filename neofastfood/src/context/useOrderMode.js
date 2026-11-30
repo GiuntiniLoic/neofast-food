@@ -2,7 +2,7 @@ import { useContext } from 'react';
 import { OrderModeContext } from './OrderModeContext';
 
 /**
- * Returns order mode, profile actions, and the group-order conversion prompt state.
+ * Returns order mode, service type, profile actions, and prompt state.
  * Other pages only need `isGroup` to pick their layout.
  */
 export function useOrderMode() {

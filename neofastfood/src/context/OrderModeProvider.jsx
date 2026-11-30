@@ -7,6 +7,7 @@ const STORAGE_KEY = 'neofastfood.order.v1';
 const EMPTY_STATE = {
   mode: 'solo',
   profileIds: [],
+  orderType: null,
   groupPromptShown: false,
   groupPromptOpen: false,
 };
@@ -20,6 +21,10 @@ function loadState() {
     return {
       mode: parsed.mode,
       profileIds: parsed.profileIds.filter((id) => findProfile(id)),
+      orderType:
+        parsed.orderType === 'takeaway' || parsed.orderType === 'onsite'
+          ? parsed.orderType
+          : null,
       groupPromptShown: parsed.groupPromptShown === true,
       groupPromptOpen: false,
     };
@@ -30,10 +35,10 @@ function loadState() {
 
 function saveState(state) {
   try {
-    const { mode, profileIds, groupPromptShown } = state;
+    const { mode, profileIds, orderType, groupPromptShown } = state;
     localStorage.setItem(
       STORAGE_KEY,
-      JSON.stringify({ mode, profileIds, groupPromptShown }),
+      JSON.stringify({ mode, profileIds, orderType, groupPromptShown }),
     );
   } catch {
     /* ignore: state still works in memory */
@@ -94,6 +99,10 @@ export default function OrderModeProvider({ children }) {
     setState((previous) => ({ ...previous, groupPromptOpen: false }));
   }, []);
 
+  const setOrderType = useCallback((orderType) => {
+    setState((previous) => ({ ...previous, orderType }));
+  }, []);
+
   /** Back to a fresh solo order: no profile, empty cart. */
   const resetOrder = useCallback(() => {
     scannedRef.current = [];
@@ -106,6 +115,8 @@ export default function OrderModeProvider({ children }) {
     () => ({
       mode: state.mode,
       isGroup: state.mode === 'group',
+      orderType: state.orderType,
+      setOrderType,
       profiles: state.profileIds.map(findProfile).filter(Boolean),
       addProfiles,
       switchToGroup,
@@ -117,6 +128,7 @@ export default function OrderModeProvider({ children }) {
     }),
     [
       state,
+      setOrderType,
       addProfiles,
       switchToGroup,
       markGroupPromptShown,

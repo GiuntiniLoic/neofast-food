@@ -22,8 +22,16 @@
 }
 
 .recap__banner-place {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
   font-size: 0.75rem;
   letter-spacing: 0.05em;
+  font-weight: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .recap__banner-title {
