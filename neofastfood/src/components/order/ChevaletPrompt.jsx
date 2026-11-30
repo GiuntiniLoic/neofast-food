@@ -7,6 +7,9 @@ export default function ChevaletPrompt({ onCancel, onPay }) {
   const [number, setNumber] = useState('');
   const hasNumber = number.trim().length > 0;
 
+  const appendDigit = (digit) => setNumber((current) => current + digit);
+  const removeDigit = () => setNumber((current) => current.slice(0, -1));
+
   const handleSubmit = (event) => {
     event.preventDefault();
     if (hasNumber) onPay();
@@ -33,10 +36,47 @@ export default function ChevaletPrompt({ onCancel, onPay }) {
           inputMode="numeric"
           autoComplete="off"
           required
+          readOnly
           value={number}
-          onChange={(event) => setNumber(event.target.value)}
           autoFocus
         />
+        <div className="chevalet-prompt__keypad" aria-label={t('chevaletKeypad')}>
+          {['1', '2', '3', '4', '5', '6', '7', '8', '9'].map((digit) => (
+            <button
+              key={digit}
+              type="button"
+              className="chevalet-prompt__key"
+              onClick={() => appendDigit(digit)}
+              aria-label={digit}
+            >
+              {digit}
+            </button>
+          ))}
+          <button
+            type="button"
+            className="chevalet-prompt__key chevalet-prompt__key--utility"
+            onClick={removeDigit}
+            aria-label={t('chevaletBackspace')}
+          >
+            ⌫
+          </button>
+          <button
+            type="button"
+            className="chevalet-prompt__key"
+            onClick={() => appendDigit('0')}
+            aria-label="0"
+          >
+            0
+          </button>
+          <button
+            type="button"
+            className="chevalet-prompt__key chevalet-prompt__key--utility"
+            onClick={() => setNumber('')}
+            aria-label={t('chevaletClear')}
+          >
+            C
+          </button>
+        </div>
         <div className="chevalet-prompt__actions">
           <button
             type="submit"

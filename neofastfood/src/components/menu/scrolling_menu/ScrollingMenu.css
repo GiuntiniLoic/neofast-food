@@ -1,7 +1,5 @@
 /* ─── ScrollingMenu ───────────────────────────────────────────────── */
 .scrolling-menu {
-  /* 462px / 100px ≈ 4.6 tabs visible: the last one is cut on purpose */
-  --tab-width: 6.25rem;
   width: 100%;
   min-width: 0;
   flex-shrink: 0;
@@ -25,18 +23,16 @@
   display: none;
 }
 
-/* ── Individual tab: all the same width ─────────────────────────────── */
+/* Tabs size to their labels so category names remain fully visible. */
 .scrolling-menu__tab {
-  flex: 0 0 var(--tab-width);
-  width: var(--tab-width);
-  padding: 1rem 0.4rem;
+  flex: 0 0 auto;
+  width: auto;
+  padding: 1rem 0.85rem;
   font-family: var(--font-ui);
   font-size: 0.9rem;
   font-weight: 500;
   text-align: center;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
   transition: background var(--transition), color var(--transition);
   background: transparent;
   color: var(--color-text);
