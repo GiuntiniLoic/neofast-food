@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import './Menu.css';
@@ -47,27 +47,6 @@ export default function Menu() {
   const { items: allItems, menuOptions } = useCatalogue();
   const [activeCategory, setActiveCategory] = useState('all');
   const [isOrderTypePromptOpen, setIsOrderTypePromptOpen] = useState(false);
-
-  /* Fetch the item catalogue once on mount */
-  useEffect(() => {
-    fetch('/item_list.json')
-      .then((r) => r.json())
-      .then((data) => {
-        setAllItems(data.items ?? []);
-        setMenuOptionIds(data.menuOptions ?? { sides: [], drinks: [] });
-      })
-      .catch((err) => console.error('Failed to load item_list.json', err));
-  }, []);
-
-  /* Resolve menu option ids into full item objects */
-  const menuOptions = useMemo(() => {
-    const resolve = (ids) =>
-      ids.map((id) => allItems.find((item) => item.id === id)).filter(Boolean);
-    return {
-      sides: resolve(menuOptionIds.sides ?? []),
-      drinks: resolve(menuOptionIds.drinks ?? []),
-    };
-  }, [allItems, menuOptionIds]);
 
   /* Suggestions follow the cart content (group mode only) */
   const recommendations = useMemo(

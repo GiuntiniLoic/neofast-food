@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
+import { loadCatalog } from './loadCatalog';
 
 /**
- * Load /item_list.json once and resolve the menu options (sides and drinks)
- * into full item objects. Same data as the kiosk.
+ * React hook around loadCatalog(): items of item_list.json, with the menu
+ * options (sides and drinks) resolved into full item objects.
+ * The JSON is fetched once and shared by every page (kiosk, scan, phone).
  */
 export function useCatalogue() {
   const [items, setItems] = useState([]);
@@ -10,12 +12,11 @@ export function useCatalogue() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch('/item_list.json')
-      .then((r) => r.json())
+    loadCatalog()
       .then((data) => {
         if (cancelled) return;
-        setItems(data.items ?? []);
-        setMenuOptionIds(data.menuOptions ?? { sides: [], drinks: [] });
+        setItems(data.items);
+        setMenuOptionIds(data.menuOptions);
       })
       .catch((err) => console.error('Failed to load item_list.json', err));
     return () => {

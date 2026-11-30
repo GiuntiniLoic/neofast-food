@@ -5,7 +5,12 @@
 
 /* ── Category definitions ─────────────────────────────────────────────── */
 export const CATEGORIES = [
-  { id: 'all',      label: { fr: 'Nos menus',    en: 'All menus'  } },
+  {
+    id: 'all',
+    label: { fr: 'Nos menus', en: 'All menus' },
+    /* Kiosk group mode: the first tab shows the group order */
+    groupLabel: { fr: 'Votre commande', en: 'Your order' },
+  },
   { id: 'Burgers',  label: { fr: 'Burgers',       en: 'Burgers'    } },
   { id: 'Snacks',   label: { fr: 'Snacks',        en: 'Snacks'     } },
   { id: 'Drinks',   label: { fr: 'Boissons',      en: 'Drinks'     } },
