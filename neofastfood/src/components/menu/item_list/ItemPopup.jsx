@@ -9,13 +9,6 @@ const MIN_QUANTITY = 1;
 const MAX_QUANTITY = 20;
 const NO_OPTIONS = { sides: [], drinks: [] };
 const MODES = ['single', 'menu'];
-const handleAddToCart = () => {
-  const side = isMenu ? menuOptions.sides.find((o) => o.id === sideId) : null;
-  const drink = isMenu ? menuOptions.drinks.find((o) => o.id === drinkId) : null;
-
-  addLine(buildCartLine({ item, mode, side, drink, quantity }));
-  onClose();
-};
 
 /** Single-choice group of options (side or drink). */
 function OptionGroup({ label, options, selectedId, onChange, lang }) {
@@ -86,16 +79,7 @@ export default function ItemPopup({
     const side = isMenu ? menuOptions.sides.find((o) => o.id === sideId) : null;
     const drink = isMenu ? menuOptions.drinks.find((o) => o.id === drinkId) : null;
 
-    addLine({
-      key: [item.id, mode, side?.id ?? '', drink?.id ?? ''].join('|'),
-      itemId: item.id,
-      mode,
-      name: item.name,
-      unitPriceCents,
-      quantity,
-      side: side ? { id: side.id, name: side.name } : null,
-      drink: drink ? { id: drink.id, name: drink.name } : null,
-    });
+    addLine(buildCartLine({ item, mode, side, drink, quantity }));
     onClose();
   };
 

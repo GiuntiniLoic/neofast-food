@@ -4,6 +4,7 @@ import Welcome from './pages/welcome/Welcome';
 import Menu from './pages/menu/Menu';
 import Recap from './pages/recap/Recap';
 import Thanks from './pages/thanks/Thanks';
+import Scan from './pages/scan/Scan';
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
           <Route path="/menu" element={<Menu />} />
           <Route path="/recap" element={<Recap />} />
           <Route path="/thanks" element={<Thanks />} />
+          <Route path="/scan" element={<Scan />} />
         </Route>
       </Routes>
     </BrowserRouter>

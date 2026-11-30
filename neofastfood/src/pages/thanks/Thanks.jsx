@@ -13,16 +13,10 @@ export default function Thanks() {
   const { resetOrder } = useOrderMode();
 
   useEffect(() => {
-    clearCart();
     resetOrder();
-
-    const timer = setTimeout(
-      () => navigate('/'),
-      REDIRECT_DELAY_MS
-    );
-
+    const timer = setTimeout(() => navigate('/'), REDIRECT_DELAY_MS);
     return () => clearTimeout(timer);
-  }, [clearCart, resetOrder, navigate]);
+  }, [resetOrder, navigate]);
 
   return (
     <main className="thanks">

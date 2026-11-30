@@ -14,11 +14,10 @@ export default function CartBar() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const lang = i18n.language;
-
-  const detail = lastLine ? getLineDetail(lastLine, lang) : '';
   const { lastLine: cartLastLine, totalCount, totalCents } = useCart();
   const { isGroup } = useOrderMode();
   const lastLine = isGroup ? null : cartLastLine;
+  const detail = lastLine ? getLineDetail(lastLine, lang) : '';
 
   return (
     <aside className="cart-bar" aria-label={t('cartTitle')}>
