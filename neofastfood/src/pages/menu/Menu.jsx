@@ -5,9 +5,13 @@ import './Menu.css';
 import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
 import ItemList from '../../components/menu/item_list/ItemList';
 import GroupOrder from '../../components/menu/group_order/GroupOrder';
+import GroupOrderPrompt from '../../components/menu/group_order/GroupOrderPrompt';
 import { useCart } from '../../context/useCart';
 import { useOrderMode } from '../../context/useOrderMode';
-import { getRecommendations } from '../../utils/recommendations';
+import {
+  getGroupOrderTriggerCategory,
+  getRecommendations,
+} from '../../utils/recommendations';
 
 /* ── Category definitions ─────────────────────────────────────────────── */
 const CATEGORIES = [
@@ -57,7 +61,14 @@ export default function Menu() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const { lines } = useCart();
-  const { isGroup } = useOrderMode();
+  const {
+    isGroup,
+    groupPromptShown,
+    groupPromptOpen,
+    markGroupPromptShown,
+    dismissGroupPrompt,
+    switchToGroup,
+  } = useOrderMode();
   const lang = i18n.language in { fr: 1, en: 1 } ? i18n.language : 'fr';
 
   const [allItems, setAllItems] = useState([]);
@@ -90,6 +101,12 @@ export default function Menu() {
     () => (isGroup ? getRecommendations({ items: allItems, lines, featuredIds: FEATURED_IDS }) : []),
     [isGroup, allItems, lines],
   );
+
+  useEffect(() => {
+    if (isGroup || groupPromptShown) return;
+    const triggerCategory = getGroupOrderTriggerCategory({ items: allItems, lines });
+    if (triggerCategory) markGroupPromptShown();
+  }, [allItems, lines, isGroup, groupPromptShown, markGroupPromptShown]);
 
   const isGroupOrderTab = isGroup && activeCategory === 'all';
   const displayedItems = getItems(allItems, activeCategory);
@@ -149,6 +166,17 @@ export default function Menu() {
           subtitle={subtitle}
           menuOptions={menuOptions}
           defaultMode={activeCategory === 'all' ? 'menu' : 'single'}
+        />
+      )}
+
+      {groupPromptOpen && (
+        <GroupOrderPrompt
+          onAccept={() => {
+            dismissGroupPrompt();
+            setActiveCategory('all');
+            switchToGroup();
+          }}
+          onDismiss={dismissGroupPrompt}
         />
       )}
 
