@@ -79,6 +79,9 @@ const resources = {
       chevaletLabel: 'Numéro de chevalet',
       chevaletCancel: 'Annuler',
       chevaletPay: 'Payer',
+      chevaletKeypad: 'Pavé numérique',
+      chevaletBackspace: 'Effacer le dernier chiffre',
+      chevaletClear: 'Effacer tout',
     },
   },
   en: {
@@ -156,6 +159,9 @@ const resources = {
       chevaletLabel: 'Table marker number',
       chevaletCancel: 'Cancel',
       chevaletPay: 'Pay',
+      chevaletKeypad: 'Number pad',
+      chevaletBackspace: 'Delete the last digit',
+      chevaletClear: 'Clear all',
     },
   },
 };

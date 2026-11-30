@@ -74,7 +74,7 @@
 
 .chevalet-prompt__input {
   width: 100%;
-  margin-bottom: var(--space-lg);
+  margin-bottom: var(--space-md);
   padding: 0.85rem;
   border: 1px solid rgba(0, 0, 0, 0.2);
   border-radius: var(--radius-sm);
@@ -82,6 +82,35 @@
   color: var(--color-text);
   font: inherit;
   font-size: 1.1rem;
+  text-align: center;
+  letter-spacing: 0.15em;
+}
+
+.chevalet-prompt__keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xs);
+  margin-bottom: var(--space-lg);
+}
+
+.chevalet-prompt__key {
+  min-height: 2.8rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.chevalet-prompt__key:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.chevalet-prompt__key--utility {
+  color: var(--color-primary);
 }
 
 .chevalet-prompt__button:disabled {

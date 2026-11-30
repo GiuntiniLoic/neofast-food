@@ -81,13 +81,14 @@
 }
 
 .menu__add-person {
-    padding: 0.9rem 1.4rem;
+    padding: 0.45rem 0.9rem;
     border-radius: var(--radius-sm);
     background: var(--color-surface);
     color: var(--color-text);
     font-family: var(--font-ui);
-    font-size: 0.9rem;
+    font-size: 0.82rem;
     font-weight: 600;
+    line-height: 1.2;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
 }
 
