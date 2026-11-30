@@ -3,17 +3,22 @@ import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import './Thanks.css';
 import { useOrderMode } from '../../context/useOrderMode';
+import { clearLog,getLog } from '../../utils/tracker';
+// import { useCart } from '../../context/useCart';
 
 const REDIRECT_DELAY_MS = 5000;
 
 export default function Thanks() {
+  console.log(getLog())
   const { t } = useTranslation();
   const navigate = useNavigate();
-  const { clearCart } = useCart();
+  // const { clearCart } = useCart();
   const { resetOrder } = useOrderMode();
 
   useEffect(() => {
     resetOrder();
+    console.log(getLog)
+    clearLog();
     const timer = setTimeout(() => navigate('/'), REDIRECT_DELAY_MS);
     return () => clearTimeout(timer);
   }, [resetOrder, navigate]);

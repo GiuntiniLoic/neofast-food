@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import './ItemList.css';
 import ItemSlot from './ItemSlot';
 import ItemPopup from './ItemPopup';
+import { trackClickedItem } from '../../../utils/tracker';
 
 /**
  * ItemList — dumb display component, knows nothing about categories or the JSON file.
@@ -57,7 +58,7 @@ export default function ItemList({
               key={item.id}
               item={item}
               defaultMode={defaultMode}
-              onClick={() => setSelected(item)}
+              onClick={() => { trackClickedItem(item); setSelected(item); }}
             />
           ))}
         </div>

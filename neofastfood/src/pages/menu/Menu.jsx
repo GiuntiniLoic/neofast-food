@@ -8,6 +8,7 @@ import GroupOrder from '../../components/menu/group_order/GroupOrder';
 import { useCart } from '../../context/useCart';
 import { useOrderMode } from '../../context/useOrderMode';
 import { getRecommendations } from '../../utils/recommendations';
+import { trackCheckedCategory } from '../../utils/tracker';
 
 /* ── Category definitions ─────────────────────────────────────────────── */
 const CATEGORIES = [
@@ -131,7 +132,7 @@ export default function Menu() {
       <ScrollingMenu
         categories={categories}
         active={activeCategory}
-        onSelect={setActiveCategory}
+        onSelect={(id) => { setActiveCategory(id); trackCheckedCategory(id); }}
       />
 
       {/* ── Content ────────────────────────────────────── */}
