@@ -1,0 +1,151 @@
+.phone-welcome {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 8px 20px 20px;
+}
+
+.phone-welcome__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.phone-welcome__account {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 38px;
+    padding: 0 15px;
+    font-size: 13px;
+    font-weight: 600;
+    background: var(--phone-surface);
+    border: 1px solid var(--phone-line);
+    border-radius: var(--phone-radius);
+}
+
+.phone-welcome__title h1 {
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 30px;
+}
+
+.phone-welcome__title p {
+    margin-top: 6px;
+    font-size: 13px;
+    color: var(--phone-muted);
+}
+
+.phone-welcome__search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 44px;
+    padding: 0 15px;
+    color: var(--phone-muted);
+    background: var(--phone-surface);
+    border: 1px solid var(--phone-line);
+    border-radius: var(--phone-radius);
+}
+
+.phone-welcome__search:focus-within {
+    border-color: var(--phone-ink);
+}
+
+.phone-welcome__search input {
+    flex: 1;
+    min-width: 0;
+    font: inherit;
+    font-size: 13px;
+    color: var(--phone-ink);
+    background: none;
+    border: none;
+    outline: none;
+}
+
+.phone-welcome__search input::placeholder {
+    color: var(--phone-muted);
+}
+
+.phone-welcome__list-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+}
+
+.phone-welcome__list-title h2 {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.phone-welcome__list-title button {
+    font-size: 12px;
+    color: var(--phone-muted);
+}
+
+.phone-welcome__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -6px;
+    list-style: none;
+}
+
+.phone-welcome__empty {
+    padding: 16px;
+    font-size: 13px;
+    color: var(--phone-muted);
+    text-align: center;
+}
+
+/* One restaurant of the list */
+.restaurant-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 16px;
+    text-align: left;
+    background: var(--phone-surface);
+    border: 1px solid var(--phone-line);
+    border-radius: var(--phone-radius);
+    transition: background 150ms ease, border-color 150ms ease;
+}
+
+.restaurant-row:hover {
+    border-color: var(--phone-muted);
+}
+
+.restaurant-row__infos {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.restaurant-row__name {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.restaurant-row__address {
+    font-size: 12px;
+    color: var(--phone-muted);
+}
+
+.restaurant-row__meta {
+    font-size: 11px;
+    color: var(--phone-muted);
+    white-space: pre;
+}
+
+.restaurant-row--selected {
+    color: #ffffff;
+    background: var(--phone-red);
+    border-color: var(--phone-red);
+}
+
+.restaurant-row--selected .restaurant-row__address,
+.restaurant-row--selected .restaurant-row__meta {
+    color: rgba(255, 255, 255, 0.85);
+}

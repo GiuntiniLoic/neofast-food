@@ -1,0 +1,88 @@
+/* Colours come from the phone tokens when inside the phone frame,
+   and fall back to the kiosk tokens elsewhere. */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--phone-surface, var(--color-surface));
+  border: 1px solid var(--phone-line, #e5ddd0);
+  border-radius: var(--phone-radius, var(--radius-md));
+  transition: border-color 150ms ease;
+}
+
+/* Already in the cart: red outline, like the selected restaurant */
+.product-card--in-cart {
+  border-color: var(--phone-red, var(--color-primary));
+}
+
+.product-card__open {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0 0 4px;
+  text-align: left;
+  color: inherit;
+  background: none;
+}
+
+.product-card__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 170 / 108;
+  object-fit: cover;
+  background: var(--phone-cream, #eee);
+}
+
+.product-card__name {
+  padding: 10px 10px 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 19px;
+}
+
+.product-card__desc {
+  padding: 2px 10px 0;
+  overflow: hidden;
+  font-size: 11px;
+  line-height: 14px;
+  color: var(--phone-muted, var(--color-text-muted));
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.product-card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 42px;
+  margin-top: auto;
+  padding: 4px 10px 10px;
+}
+
+.product-card__price {
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.product-card__add {
+  width: 28px;
+  height: 28px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  color: #ffffff;
+  background: var(--phone-red, var(--color-primary));
+  border-radius: 3px;
+  transition: background 150ms ease, transform 100ms ease;
+}
+
+.product-card__add:hover {
+  background: var(--phone-red-dark, var(--color-primary-dark));
+}
+
+.product-card__add:active {
+  transform: scale(0.92);
+}

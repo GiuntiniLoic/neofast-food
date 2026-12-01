@@ -1,0 +1,25 @@
+#tb_header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+    height: 54px;
+    padding: 4px 28px 0 36px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.tb-header--dark {
+    color: var(--phone-ink, #29251f);
+}
+
+.tb-header--light {
+    color: #ffffff;
+}
+
+.tb-header__icons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}

@@ -1,0 +1,35 @@
+/* Colours come from the phone tokens when inside the phone frame,
+   and fall back to the kiosk tokens elsewhere. */
+.quantity-stepper {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  background: var(--phone-surface, var(--color-surface));
+  border: 1px solid var(--phone-line, #e5ddd0);
+  border-radius: 3px;
+}
+
+.quantity-stepper__btn,
+.quantity-stepper__value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 26px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--phone-ink, var(--color-text));
+}
+
+.quantity-stepper__btn {
+  background: none;
+}
+
+.quantity-stepper__btn--add {
+  color: #ffffff;
+  background: var(--phone-red, var(--color-primary));
+}
+
+.quantity-stepper__btn--add:hover {
+  background: var(--phone-red-dark, var(--color-primary-dark));
+}
