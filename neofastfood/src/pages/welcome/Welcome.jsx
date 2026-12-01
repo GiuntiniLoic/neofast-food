@@ -48,9 +48,11 @@ export default function Welcome() {
 
         <div className="welcome__secondary-actions">
           <button className="btn btn--secondary" onClick={() => start('/scan?mode=qr')}>
+            <i className="bi bi-qr-code-scan" aria-hidden="true" />
             {t('scanQr')}
           </button>
           <button className="btn btn--secondary" onClick={() => start('/scan?mode=code')}>
+            <i className="bi bi-123" aria-hidden="true" />
             {t('enterCode')}
           </button>
         </div>
