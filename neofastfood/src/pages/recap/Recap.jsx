@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import { useCart } from '../../context/useCart';
+import { useOrderMode } from '../../context/useOrderMode';
 import { formatPrice } from '../../utils/formatPrice';
 import { getLineDetail, localize } from '../../utils/cartLine';
 import './Recap.css';
@@ -29,10 +30,10 @@ export default function Recap() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const { lines, totalCents, updateQuantity, removeLine } = useCart();
+  const { mode, isGroup } = useOrderMode();
+  
   const lang = i18n.language;
   const isEmpty = lines.length === 0;
-
-  const isGroup = true;
 
   const goToThanks = () => navigate('/thanks');
 

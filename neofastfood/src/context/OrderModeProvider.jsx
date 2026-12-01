@@ -4,7 +4,12 @@ import { useCart } from './useCart';
 import { findProfile, buildProfileLines } from '../data/mockProfiles';
 
 const STORAGE_KEY = 'neofastfood.order.v1';
-const EMPTY_STATE = { mode: 'solo', profileIds: [] };
+const EMPTY_STATE = {
+  mode: 'solo',
+  profileIds: [],
+  paidUnitIds: [],
+  paymentCount: 0,
+};
 
 function loadState() {
   try {
@@ -15,6 +20,8 @@ function loadState() {
     return {
       mode: parsed.mode,
       profileIds: parsed.profileIds.filter((id) => findProfile(id)),
+      paidUnitIds: Array.isArray(parsed.paidUnitIds) ? parsed.paidUnitIds : [],
+      paymentCount: Number.isInteger(parsed.paymentCount) ? parsed.paymentCount : 0,
     };
   } catch {
     return EMPTY_STATE;
@@ -47,12 +54,25 @@ export default function OrderModeProvider({ children }) {
       if (fresh.length === 0) return;
       scannedRef.current = [...scannedRef.current, ...fresh.map((p) => p.id)];
       addLines(fresh.flatMap((profile) => buildProfileLines(profile, items)));
-      setState({ mode: 'group', profileIds: scannedRef.current });
+      setState((prev) => ({
+        ...prev,
+        mode: 'group',
+        profileIds: scannedRef.current,
+      }));
     },
     [addLines],
   );
 
-  /** Back to a fresh solo order: no profile, empty cart. */
+  /** Mark units as paid (call it once a payment succeeds). */
+  const payUnits = useCallback((unitIds) => {
+    setState((prev) => ({
+      ...prev,
+      paidUnitIds: [...new Set([...prev.paidUnitIds, ...unitIds])],
+      paymentCount: prev.paymentCount + 1,
+    }));
+  }, []);
+
+  /** Back to a fresh solo order: no profile, empty cart, nothing paid. */
   const resetOrder = useCallback(() => {
     scannedRef.current = [];
     setState(EMPTY_STATE);
@@ -64,10 +84,13 @@ export default function OrderModeProvider({ children }) {
       mode: state.mode,
       isGroup: state.mode === 'group',
       profiles: state.profileIds.map(findProfile).filter(Boolean),
+      paidUnitIds: state.paidUnitIds,
+      paymentCount: state.paymentCount,
+      payUnits,
       addProfiles,
       resetOrder,
     }),
-    [state, addProfiles, resetOrder],
+    [state, payUnits, addProfiles, resetOrder],
   );
 
   return (
