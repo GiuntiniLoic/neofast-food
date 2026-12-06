@@ -4,8 +4,8 @@ import './Welcome.css';
 import { useOrderMode } from '../../context/useOrderMode';
 
 const LANGUAGES = [
-  { code: 'fr', label: 'Français', flag: '🇫🇷' },
-  { code: 'en', label: 'English',  flag: '🇬🇧' },
+    { code: 'fr', label: 'Français', flag: '/flags/fr.svg' },
+    { code: 'en', label: 'English',  flag: '/flags/gb.svg' },
 ];
 
 export default function Welcome() {
@@ -48,9 +48,11 @@ export default function Welcome() {
 
         <div className="welcome__secondary-actions">
           <button className="btn btn--secondary" onClick={() => start('/scan?mode=qr')}>
+            <i className="bi bi-qr-code-scan" aria-hidden="true" />
             {t('scanQr')}
           </button>
           <button className="btn btn--secondary" onClick={() => start('/scan?mode=code')}>
+            <i className="bi bi-123" aria-hidden="true" />
             {t('enterCode')}
           </button>
         </div>
@@ -62,18 +64,22 @@ export default function Welcome() {
       <section className="welcome__lang" aria-label={t('chooseLanguage')}>
         <p className="welcome__lang-label">{t('chooseLanguage')}</p>
         <div className="welcome__lang-options">
-          {LANGUAGES.map(({ code, label, flag }) => (
-            <button
-              key={code}
-              className={`lang-btn${i18n.language === code ? ' lang-btn--active' : ''}`}
-              onClick={() => changeLanguage(code)}
-              aria-pressed={i18n.language === code}
-              aria-label={label}
-            >
-              <span className="lang-btn__flag" role="img" aria-hidden="true">{flag}</span>
-              <span className="lang-btn__label">{label}</span>
-            </button>
-          ))}
+            {LANGUAGES.map(({ code, label, flag }) => (
+                <button
+                    key={code}
+                    className={`lang-btn${i18n.language === code ? ' lang-btn--active' : ''}`}
+                    onClick={() => changeLanguage(code)}
+                    aria-pressed={i18n.language === code}
+                    aria-label={label}>
+                    <img
+                        className="lang-btn__flag"
+                        src={flag}
+                        alt=""
+                        aria-hidden="true"
+                    />
+                    <span className="lang-btn__label">{label}</span>
+                </button>
+            ))}
         </div>
       </section>
     </main>

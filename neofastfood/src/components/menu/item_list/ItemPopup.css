@@ -74,6 +74,16 @@
   background: white;
 }
 
+.item-popup__img-wrapper > .dietary-badges {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.16);
+}
+
 /* ─── Content area ───────────────────────────────────────────────────── */
 .item-popup__content {
   padding: var(--space-lg) var(--space-md);
@@ -131,6 +141,7 @@
   background: rgba(0, 0, 0, 0.07);
   color: var(--color-text-muted);
 }
+
 
 /* ─── Calories ───────────────────────────────────────────────────────── */
 .item-popup__calories {

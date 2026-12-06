@@ -5,6 +5,7 @@ import { formatPrice } from '../../../utils/formatPrice';
 import './ItemPopup.css';
 import { getUnitPriceCents, buildCartLine } from '../../../utils/cartLine';
 import { trackAddedItem } from '../../../utils/tracker';
+import DietaryBadges from '../../dietary_badges/DietaryBadges';
 
 const MIN_QUANTITY = 1;
 const MAX_QUANTITY = 20;
@@ -110,6 +111,7 @@ export default function ItemPopup({
           >
             ←
           </button>
+          <DietaryBadges item={item} size="popup" />
         </div>
 
         {/* ── Scrollable content ──────────────────────────── */}
