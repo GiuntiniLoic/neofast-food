@@ -5,7 +5,6 @@ import { useCart } from '../../context/useCart';
 import { useOrderMode } from '../../context/useOrderMode';
 import { formatPrice } from '../../utils/formatPrice';
 import { getLineDetail, localize } from '../../utils/cartLine';
-import { useOrderMode } from '../../context/useOrderMode';
 import ChevaletPrompt from '../../components/order/ChevaletPrompt';
 import OrderTypePrompt from '../../components/order/OrderTypePrompt';
 import './Recap.css';
@@ -51,6 +50,7 @@ export default function Recap() {
   };
 
   const goToPaymentChoice = () => navigate('/paymentChoice');
+  const goToThanks = () => navigate('/thanks');
 
   const group = true;
 

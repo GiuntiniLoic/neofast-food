@@ -12,7 +12,14 @@ export function useCartItem(item, mode, menuOptions) {
   const itemLines = lines.filter((line) => line.itemId === item.id);
   const quantity = itemLines.reduce((sum, line) => sum + line.quantity, 0);
 
-  const add = () => addLine(buildCartLine(item, mode, menuOptions));
+  const add = () => addLine(buildCartLine({
+      item, 
+      mode, 
+      side: menuOptions?.sides?.[0] ?? null, 
+      drink: menuOptions?.drinks?.[0] ?? null,
+      quantity: 1,
+    }),
+  );
   const remove = () => {
     const lastLine = itemLines[itemLines.length - 1]; // lines are kept in order of last addition
     if (lastLine) updateQuantity(lastLine.key, -1);
