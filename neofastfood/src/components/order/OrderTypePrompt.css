@@ -1,0 +1,100 @@
+.order-type-prompt__overlay,
+.chevalet-prompt__overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 210;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.55);
+  animation: orderPromptFadeIn 180ms ease forwards;
+}
+
+.order-type-prompt,
+.chevalet-prompt {
+  width: min(100%, 32rem);
+  padding: var(--space-lg) var(--space-md);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: var(--color-bg);
+  animation: orderPromptSlideUp 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.order-type-prompt__title,
+.chevalet-prompt__title {
+  margin-bottom: var(--space-lg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.order-type-prompt__actions,
+.chevalet-prompt__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.order-type-prompt__button,
+.chevalet-prompt__button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.order-type-prompt__button--primary,
+.chevalet-prompt__button--pay {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.order-type-prompt__button--primary:hover,
+.chevalet-prompt__button--pay:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+}
+
+.order-type-prompt__button--secondary,
+.chevalet-prompt__button--cancel {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.chevalet-prompt__label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.chevalet-prompt__input {
+  width: 100%;
+  margin-bottom: var(--space-lg);
+  padding: 0.85rem;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1.1rem;
+}
+
+.chevalet-prompt__button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@keyframes orderPromptFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes orderPromptSlideUp {
+  from { transform: translateY(60px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

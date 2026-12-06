@@ -1,8 +1,12 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import { useCart } from '../../context/useCart';
+import { useOrderMode } from '../../context/useOrderMode';
 import { formatPrice } from '../../utils/formatPrice';
 import { getLineDetail, localize } from '../../utils/cartLine';
+import ChevaletPrompt from '../../components/order/ChevaletPrompt';
+import OrderTypePrompt from '../../components/order/OrderTypePrompt';
 import './Recap.css';
 import { trackRemovedItem } from '../../utils/tracker';
 
@@ -30,10 +34,26 @@ export default function Recap() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const { lines, totalCents, updateQuantity, removeLine } = useCart();
+  const { mode, isGroup } = useOrderMode();
+  
+  const { orderType, setOrderType } = useOrderMode();
   const lang = i18n.language;
   const isEmpty = lines.length === 0;
+  const [selectedPayment, setSelectedPayment] = useState(null);
+  const [isOrderTypePromptOpen, setIsOrderTypePromptOpen] = useState(false);
 
+  const choosePayment = (payment) => {
+    if (orderType === 'onsite') {
+      setSelectedPayment(payment);
+      return;
+    }
+    navigate('/thanks');
+  };
+
+  const goToPaymentChoice = () => navigate('/paymentChoice');
   const goToThanks = () => navigate('/thanks');
+
+  const group = true;
 
   return (
     <main className="recap">
@@ -42,7 +62,15 @@ export default function Recap() {
       <header className="recap__banner">
         <div className="recap__banner-top">
           <span>{t('recapBanner')}</span>
-          <span className="recap__banner-place">{t('recapOnSite')}</span>
+          <button
+            type="button"
+            className="recap__banner-place"
+            onClick={() => setIsOrderTypePromptOpen(true)}
+          >
+            {orderType === 'onsite'
+              ? t('orderTypeOnsite')
+              : t('orderTypeTakeaway')}
+          </button>
         </div>
         <h1 className="recap__banner-title">{t('recapTitle')}</h1>
       </header>
@@ -115,24 +143,51 @@ export default function Recap() {
       {/* ── Payment choice ─────────────────────────────── */}
       <section className="recap__choices">
         <h2 className="recap__choices-title">{t('recapChoose')}</h2>
-        <PaymentOption
-          variant="primary"
-          icon="💳"
-          title={t('payTerminal')}
-          details={t('payTerminalDetails')}
-          hint={t('payTerminalHint')}
-          disabled={isEmpty}
-          onClick={goToThanks}
-        />
-        <PaymentOption
-          variant="light"
-          icon="🏪"
-          title={t('payCounter')}
-          details={t('payCounterDetails')}
-          hint={t('payCounterHint')}
-          disabled={isEmpty}
-          onClick={goToThanks}
-        />
+
+        {isGroup ? (
+          <>
+            <PaymentOption
+              variant="primary"
+              icon=""
+              title={t('payIndividual')}
+              details={t('payIndividualDetails')}
+              hint={t('payIndividualHint')}
+              disabled={isEmpty}
+              onClick={goToPaymentChoice}
+            />
+            <PaymentOption
+              variant="light"
+              icon="💳"
+              title={t('payEveryone')}
+              details={t('payEveryoneDetails', {price: formatPrice(totalCents)})}
+              hint={t('payEveryoneHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+          </>
+          ) : (
+          <>
+            <PaymentOption
+              variant="primary"
+              icon="💳"
+              title={t('payTerminal')}
+              details={t('payTerminalDetails')}
+              hint={t('payTerminalHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+            <PaymentOption
+              variant="light"
+              icon="🏪"
+              title={t('payCounter')}
+              details={t('payCounterDetails')}
+              hint={t('payCounterHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+          </>
+        )}
+        
       </section>
 
       {/* ── Back ───────────────────────────────────────── */}
@@ -146,6 +201,24 @@ export default function Recap() {
         </button>
         <p className="recap__help">{t('recapHelp')}</p>
       </div>
+
+      {selectedPayment && (
+        <ChevaletPrompt
+          onCancel={() => setSelectedPayment(null)}
+          onPay={() => navigate('/thanks')}
+        />
+      )}
+
+      {isOrderTypePromptOpen && (
+        <OrderTypePrompt
+          orderType={orderType}
+          onSelect={(value) => {
+            setOrderType(value);
+            setIsOrderTypePromptOpen(false);
+          }}
+          onDismiss={() => setIsOrderTypePromptOpen(false)}
+        />
+      )}
 
     </main>
   );

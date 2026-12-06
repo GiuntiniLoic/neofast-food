@@ -1,6 +1,24 @@
 const CHECKED_CATEGORIES = ['Desserts', 'Drinks']; // suggested when missing
 const MAX_DOMINANT = 3;
 const MAX_PER_MISSING_CATEGORY = 2;
+const GROUP_ORDER_THRESHOLD = 4;
+
+/** Return the first product category with enough items to suggest a group order. */
+export function getGroupOrderTriggerCategory({ items, lines }) {
+  const byId = new Map(items.map((item) => [item.id, item]));
+  const counts = new Map();
+
+  for (const line of lines) {
+    const category = byId.get(line.itemId)?.category;
+    if (!category) continue;
+
+    const count = (counts.get(category) ?? 0) + line.quantity;
+    if (count >= GROUP_ORDER_THRESHOLD) return category;
+    counts.set(category, count);
+  }
+
+  return null;
+}
 
 /**
  * Suggest items based on the cart content.

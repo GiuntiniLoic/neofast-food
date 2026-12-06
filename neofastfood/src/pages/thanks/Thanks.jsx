@@ -12,7 +12,6 @@ export default function Thanks() {
   console.log(getLog())
   const { t } = useTranslation();
   const navigate = useNavigate();
-  // const { clearCart } = useCart();
   const { resetOrder } = useOrderMode();
 
   useEffect(() => {

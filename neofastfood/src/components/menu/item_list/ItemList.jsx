@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import './ItemList.css';
-import ItemSlot from './ItemSlot';
+import ProductCard from '../../product_card/ProductCard';
 import ItemPopup from './ItemPopup';
 import { trackClickedItem } from '../../../utils/tracker';
 import {
@@ -68,13 +68,12 @@ export default function ItemList({
         )}
 
         <div className="item-list__track">
-          {orderedItems.map((item) => (
+          {items.map((item) => (
             <ItemSlot
               key={item.id}
               item={item}
               defaultMode={defaultMode}
-              isRecommended={scoreItemByTags(item, activeTags) > 0}
-              onClick={() => { trackClickedItem(item); setSelected(item); }}
+              onClick={() => setSelected(item)}
             />
           ))}
         </div>

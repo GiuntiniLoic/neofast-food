@@ -1,12 +1,20 @@
-import { useState, useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import './Menu.css';
 import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
 import ItemList from '../../components/menu/item_list/ItemList';
+import { CATEGORIES, SECTION_TITLES } from '../../data/categories';
+import { useCatalogue } from '../../data/useCatalogue';
 import GroupOrder from '../../components/menu/group_order/GroupOrder';
+import GroupOrderPrompt from '../../components/menu/group_order/GroupOrderPrompt';
+import OrderTypePrompt from '../../components/order/OrderTypePrompt';
 import { useCart } from '../../context/useCart';
 import { useOrderMode } from '../../context/useOrderMode';
+import {
+  getGroupOrderTriggerCategory,
+  getRecommendations,
+} from '../../utils/recommendations';
 import { getRecommendations } from '../../utils/recommendations';
 import { trackCheckedCategory } from '../../utils/tracker';
 
@@ -58,39 +66,33 @@ export default function Menu() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const { lines } = useCart();
-  const { isGroup } = useOrderMode();
+  const {
+    isGroup,
+    orderType,
+    setOrderType,
+    groupPromptShown,
+    groupPromptOpen,
+    markGroupPromptShown,
+    dismissGroupPrompt,
+    switchToGroup,
+  } = useOrderMode();
   const lang = i18n.language in { fr: 1, en: 1 } ? i18n.language : 'fr';
 
-  const [allItems, setAllItems] = useState([]);
-  const [menuOptionIds, setMenuOptionIds] = useState({ sides: [], drinks: [] });
+  const { items: allItems, menuOptions } = useCatalogue();
   const [activeCategory, setActiveCategory] = useState('all');
-
-  /* Fetch the item catalogue once on mount */
-  useEffect(() => {
-    fetch('/item_list.json')
-      .then((r) => r.json())
-      .then((data) => {
-        setAllItems(data.items ?? []);
-        setMenuOptionIds(data.menuOptions ?? { sides: [], drinks: [] });
-      })
-      .catch((err) => console.error('Failed to load item_list.json', err));
-  }, []);
-
-  /* Resolve menu option ids into full item objects */
-  const menuOptions = useMemo(() => {
-    const resolve = (ids) =>
-      ids.map((id) => allItems.find((item) => item.id === id)).filter(Boolean);
-    return {
-      sides: resolve(menuOptionIds.sides ?? []),
-      drinks: resolve(menuOptionIds.drinks ?? []),
-    };
-  }, [allItems, menuOptionIds]);
+  const [isOrderTypePromptOpen, setIsOrderTypePromptOpen] = useState(false);
 
   /* Suggestions follow the cart content (group mode only) */
   const recommendations = useMemo(
     () => (isGroup ? getRecommendations({ items: allItems, lines, featuredIds: FEATURED_IDS }) : []),
     [isGroup, allItems, lines],
   );
+
+  useEffect(() => {
+    if (isGroup || groupPromptShown) return;
+    const triggerCategory = getGroupOrderTriggerCategory({ items: allItems, lines });
+    if (triggerCategory) markGroupPromptShown();
+  }, [allItems, lines, isGroup, groupPromptShown, markGroupPromptShown]);
 
   const isGroupOrderTab = isGroup && activeCategory === 'all';
   const displayedItems = getItems(allItems, activeCategory);
@@ -111,15 +113,26 @@ export default function Menu() {
           <p className="menu__brand-name">{t('brand')}</p>
           <p>{t('brandSub')}</p>
         </div>
-        {isGroup && (
-          <button
-            type="button"
-            className="menu__add-person"
-            onClick={() => navigate('/scan')}
-          >
-            {t('addPerson')}
-          </button>
-        )}
+        <div className="menu__header-actions">
+          {orderType && (
+            <button
+              type="button"
+              className="menu__order-type"
+              onClick={() => setIsOrderTypePromptOpen(true)}
+            >
+              {t(orderType === 'onsite' ? 'orderTypeOnsite' : 'orderTypeTakeaway')}
+            </button>
+          )}
+          {isGroup && (
+            <button
+              type="button"
+              className="menu__add-person"
+              onClick={() => navigate('/scan')}
+            >
+              {t('addPerson')}
+            </button>
+          )}
+        </div>
       </header>
 
       {/* ── Invite copy ────────────────────────────────── */}
@@ -150,6 +163,28 @@ export default function Menu() {
           subtitle={subtitle}
           menuOptions={menuOptions}
           defaultMode={activeCategory === 'all' ? 'menu' : 'single'}
+        />
+      )}
+
+      {groupPromptOpen && (
+        <GroupOrderPrompt
+          onAccept={() => {
+            dismissGroupPrompt();
+            setActiveCategory('all');
+            switchToGroup();
+          }}
+          onDismiss={dismissGroupPrompt}
+        />
+      )}
+
+      {(!orderType || isOrderTypePromptOpen) && (
+        <OrderTypePrompt
+          orderType={orderType}
+          onSelect={(value) => {
+            setOrderType(value);
+            setIsOrderTypePromptOpen(false);
+          }}
+          onDismiss={() => setIsOrderTypePromptOpen(false)}
         />
       )}
 
