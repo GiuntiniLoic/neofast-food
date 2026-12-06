@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import { useCart } from '../../context/useCart';
+import { useOrderMode } from '../../context/useOrderMode';
 import { formatPrice } from '../../utils/formatPrice';
 import { getLineDetail, localize } from '../../utils/cartLine';
 import { useOrderMode } from '../../context/useOrderMode';
@@ -33,6 +34,8 @@ export default function Recap() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const { lines, totalCents, updateQuantity, removeLine } = useCart();
+  const { mode, isGroup } = useOrderMode();
+  
   const { orderType, setOrderType } = useOrderMode();
   const lang = i18n.language;
   const isEmpty = lines.length === 0;
@@ -46,6 +49,10 @@ export default function Recap() {
     }
     navigate('/thanks');
   };
+
+  const goToPaymentChoice = () => navigate('/paymentChoice');
+
+  const group = true;
 
   return (
     <main className="recap">
@@ -132,24 +139,51 @@ export default function Recap() {
       {/* ── Payment choice ─────────────────────────────── */}
       <section className="recap__choices">
         <h2 className="recap__choices-title">{t('recapChoose')}</h2>
-        <PaymentOption
-          variant="primary"
-          icon="💳"
-          title={t('payTerminal')}
-          details={t('payTerminalDetails')}
-          hint={t('payTerminalHint')}
-          disabled={isEmpty}
-          onClick={() => choosePayment('terminal')}
-        />
-        <PaymentOption
-          variant="light"
-          icon="🏪"
-          title={t('payCounter')}
-          details={t('payCounterDetails')}
-          hint={t('payCounterHint')}
-          disabled={isEmpty}
-          onClick={() => choosePayment('counter')}
-        />
+
+        {isGroup ? (
+          <>
+            <PaymentOption
+              variant="primary"
+              icon=""
+              title={t('payIndividual')}
+              details={t('payIndividualDetails')}
+              hint={t('payIndividualHint')}
+              disabled={isEmpty}
+              onClick={goToPaymentChoice}
+            />
+            <PaymentOption
+              variant="light"
+              icon="💳"
+              title={t('payEveryone')}
+              details={t('payEveryoneDetails', {price: formatPrice(totalCents)})}
+              hint={t('payEveryoneHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+          </>
+          ) : (
+          <>
+            <PaymentOption
+              variant="primary"
+              icon="💳"
+              title={t('payTerminal')}
+              details={t('payTerminalDetails')}
+              hint={t('payTerminalHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+            <PaymentOption
+              variant="light"
+              icon="🏪"
+              title={t('payCounter')}
+              details={t('payCounterDetails')}
+              hint={t('payCounterHint')}
+              disabled={isEmpty}
+              onClick={goToThanks}
+            />
+          </>
+        )}
+        
       </section>
 
       {/* ── Back ───────────────────────────────────────── */}
