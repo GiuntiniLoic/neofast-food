@@ -4,6 +4,7 @@ import { useCart } from '../../../context/useCart';
 import { formatPrice } from '../../../utils/formatPrice';
 import './ItemPopup.css';
 import { getUnitPriceCents, buildCartLine } from '../../../utils/cartLine';
+import { trackAddedItem } from '../../../utils/tracker';
 import DietaryBadges from '../../dietary_badges/DietaryBadges';
 
 const MIN_QUANTITY = 1;
@@ -81,6 +82,7 @@ export default function ItemPopup({
     const drink = isMenu ? menuOptions.drinks.find((o) => o.id === drinkId) : null;
 
     addLine(buildCartLine({ item, mode, side, drink, quantity }));
+    trackAddedItem(item, { quantity, mode });
     onClose();
   };
 
@@ -133,7 +135,6 @@ export default function ItemPopup({
               ))}
             </div>
           )}
-
 
           {/* Alone / menu switch, only for items that can be a menu */}
           {canBeMenu && (

@@ -38,12 +38,33 @@
   background: none;
 }
 
+.product-card__img-wrapper {
+  position: relative;
+  width: 100%;
+}
+
 .product-card__img {
   display: block;
   width: 100%;
   aspect-ratio: 170 / 108;
   object-fit: cover;
   background: var(--phone-cream, #eee);
+}
+
+.product-card__badge {
+  position: absolute;
+  top: 0.35rem;
+  left: 0.35rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 1rem;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-family: var(--font-ui);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  pointer-events: none;
 }
 
 .product-card__name {

@@ -1,1028 +1,1600 @@
 {
-  "menuOptions": {
-    "sides": [
-      "snack-002",
-      "snack-003"
-    ],
-    "drinks": [
-      "drink-001",
-      "drink-002",
-      "drink-003",
-      "drink-004",
-      "drink-010",
-      "drink-011"
+    "menuOptions": {
+        "sides": [
+            "snack-002",
+            "snack-003"
+        ],
+        "drinks": [
+            "drink-001",
+            "drink-002",
+            "drink-003",
+            "drink-004",
+            "drink-010",
+            "drink-011"
+        ]
+    },
+    "items": [
+        {
+            "id": "burger-001",
+            "name": {
+                "fr": "Le Classic",
+                "en": "The Classic"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf grillé, cheddar fondu, laitue fraîche, tomate, oignon, cornichons et sauce maison sur un pain brioché grillé.",
+                "en": "Grilled beef patty, melted cheddar, fresh lettuce, tomato, onion, pickles and house sauce on a toasted brioche bun."
+            },
+            "calories": 620,
+            "price": 6.9,
+            "menuPrice": 9.9,
+            "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "cheddar",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "burger-002",
+            "name": {
+                "fr": "Le Double Stack",
+                "en": "The Double Stack"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Double steak de bœuf haché, double cheddar, sauce spéciale, oignons caramélisés et cornichons sur un pain sésame.",
+                "en": "Double beef patty, double cheddar, special sauce, caramelized onions and pickles on a sesame bun."
+            },
+            "calories": 920,
+            "price": 9.9,
+            "menuPrice": 12.9,
+            "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "cheddar",
+                "gluten",
+                "lactose",
+                "XXL"
+            ]
+        },
+        {
+            "id": "burger-003",
+            "name": {
+                "fr": "Le Crispy",
+                "en": "The Crispy"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Filet de poulet croustillant frit, laitue iceberg, mayo maison et cornichons sur un pain brioché.",
+                "en": "Crispy fried chicken fillet, iceberg lettuce, homemade mayo and pickles on a brioche bun."
+            },
+            "calories": 590,
+            "price": 7.5,
+            "menuPrice": 10.5,
+            "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600&q=80",
+            "tags": [
+                "poulet",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "burger-004",
+            "name": {
+                "fr": "Le Bacon Lovers",
+                "en": "The Bacon Lovers"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf, trois tranches de bacon fumé croustillant, cheddar, sauce barbecue fumée, tomate et laitue.",
+                "en": "Beef patty, three strips of crispy smoked bacon, cheddar, smoky BBQ sauce, tomato and lettuce."
+            },
+            "calories": 780,
+            "price": 8.9,
+            "menuPrice": 11.9,
+            "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "bacon",
+                "porc",
+                "cheddar",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "burger-005",
+            "name": {
+                "fr": "Le Veggie",
+                "en": "The Veggie"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Galette végétale aux pois chiches et légumes, avocat écrasé, tomate, roquette et sauce yaourt citron sur pain complet.",
+                "en": "Chickpea and vegetable patty, smashed avocado, tomato, rocket and lemon yogurt sauce on wholegrain bun."
+            },
+            "calories": 430,
+            "price": 7.9,
+            "menuPrice": 10.9,
+            "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "sans-viande",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "burger-006",
+            "name": {
+                "fr": "Le Fish",
+                "en": "The Fish"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Filet de cabillaud pané croustillant, sauce tartare maison, fromage fondu et salade sur un pain moelleux.",
+                "en": "Crispy breaded cod fillet, homemade tartar sauce, melted cheese and lettuce on a soft bun."
+            },
+            "calories": 510,
+            "price": 7.2,
+            "menuPrice": 10.2,
+            "image": "https://images.unsplash.com/photo-1512152272829-e3139592d56f?w=600&q=80",
+            "tags": [
+                "poisson",
+                "gluten",
+                "lactose",
+                "mollusques"
+            ]
+        },
+        {
+            "id": "burger-007",
+            "name": {
+                "fr": "Le Raclette",
+                "en": "The Raclette"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf charolais, raclette fondue généreuse, charcuterie de montagne, cornichons et moutarde à l'ancienne sur un pain brioché.",
+                "en": "Charolais beef patty, generous melted raclette cheese, mountain charcuterie, gherkins and wholegrain mustard on a brioche bun."
+            },
+            "calories": 850,
+            "price": 10.5,
+            "menuPrice": 13.5,
+            "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "porc",
+                "fromage",
+                "gluten",
+                "lactose",
+                "français",
+                "local"
+            ]
+        },
+        {
+            "id": "burger-008",
+            "name": {
+                "fr": "Le Ibérico",
+                "en": "The Iberico"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf, jambon ibérique Pata Negra, manchego fondu, tomate séchée, roquette et aioli à l'ail noir sur pain ciabatta grillé.",
+                "en": "Beef patty, Pata Negra Iberian ham, melted manchego, sundried tomato, rocket and black garlic aioli on toasted ciabatta."
+            },
+            "calories": 790,
+            "price": 11.9,
+            "menuPrice": 14.9,
+            "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "porc",
+                "fromage",
+                "gluten",
+                "lactose",
+                "espagnol",
+                "local"
+            ]
+        },
+        {
+            "id": "burger-009",
+            "name": {
+                "fr": "Le Italiano",
+                "en": "The Italiano"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf, coppa et pancetta croustillante, mozzarella di bufala, pesto basilic maison, tomate fraîche sur focaccia.",
+                "en": "Beef patty, coppa and crispy pancetta, buffalo mozzarella, homemade basil pesto, fresh tomato on focaccia."
+            },
+            "calories": 820,
+            "price": 11.2,
+            "menuPrice": 14.2,
+            "image": "https://images.unsplash.com/photo-1550317138-10000687a72b?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "porc",
+                "fromage",
+                "gluten",
+                "lactose",
+                "italien",
+                "local"
+            ]
+        },
+        {
+            "id": "burger-010",
+            "name": {
+                "fr": "Le Smash",
+                "en": "The Smash"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Double galette de bœuf smashée ultra-fine, double american cheese fondu, oignons frits, ketchup et moutarde sur un petit pain potato.",
+                "en": "Double smashed ultra-thin beef patties, double melted American cheese, fried onions, ketchup and mustard on a potato bun."
+            },
+            "calories": 710,
+            "price": 8.5,
+            "menuPrice": 11.5,
+            "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "fromage",
+                "gluten",
+                "lactose",
+                "smash"
+            ]
+        },
+        {
+            "id": "burger-011",
+            "name": {
+                "fr": "Le Mini Bite",
+                "en": "The Mini Bite"
+            },
+            "category": "Burgers",
+            "description": {
+                "fr": "Petit steak de bœuf haché, cheddar, cornichon et sauce moutarde-mayo sur un mini pain brioché. Idéal pour les petites faims.",
+                "en": "Small beef patty, cheddar, pickle and mustard-mayo sauce on a mini brioche bun. Perfect for small appetites."
+            },
+            "calories": 340,
+            "price": 6.5,
+            "image": "https://images.unsplash.com/photo-1550317138-10000687a72b?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "cheddar",
+                "gluten",
+                "lactose",
+                "petit"
+            ]
+        },
+        {
+            "id": "burger-012",
+            "name": {
+                "fr": "Le Big Smoke",
+                "en": "The Big Smoke"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Triple steak de bœuf, bacon fumé, sauce BBQ fumée, cheddar triple, oignon frit croustillant et sauce spéciale — pour les très grandes faims.",
+                "en": "Triple beef patty, smoked bacon, smoky BBQ sauce, triple cheddar, crispy fried onion and special sauce — for the seriously hungry."
+            },
+            "calories": 1150,
+            "price": 13.5,
+            "menuPrice": 16.5,
+            "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "bacon",
+                "porc",
+                "fromage",
+                "gluten",
+                "lactose",
+                "XXL"
+            ]
+        },
+        {
+            "id": "burger-013",
+            "name": {
+                "fr": "Le Sans Fromage",
+                "en": "The No Cheese"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf grillé, laitue, tomate, oignon rouge, cornichons et sauce maison. Zéro fromage, 100% saveur.",
+                "en": "Grilled beef patty, lettuce, tomato, red onion, pickles and house sauce. Zero cheese, 100% flavour."
+            },
+            "calories": 520,
+            "price": 6.2,
+            "menuPrice": 9.2,
+            "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "sans-lactose",
+                "gluten"
+            ]
+        },
+        {
+            "id": "burger-014",
+            "name": {
+                "fr": "Le Spicy Jalapeño",
+                "en": "The Spicy Jalapeño"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf, jalapeños marinés, sauce sriracha, pepper jack fondu, oignon rouge et guacamole sur un pain sésame noir.",
+                "en": "Beef patty, pickled jalapeños, sriracha sauce, melted pepper jack, red onion and guacamole on a black sesame bun."
+            },
+            "calories": 690,
+            "price": 8.9,
+            "menuPrice": 11.9,
+            "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "fromage",
+                "épicé",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "burger-015",
+            "name": {
+                "fr": "Le Poulet Délice",
+                "en": "The Chicken Royale"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Filet de poulet croustillant, laitue fraîche et mayonnaise sur un pain sésame moelleux. Inspiré du classique de Burger King.",
+                "en": "Crispy chicken fillet, fresh lettuce and mayonnaise on a soft sesame bun. Inspired by the Burger King classic."
+            },
+            "calories": 540,
+            "price": 7.5,
+            "menuPrice": 10.5,
+            "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600&q=80",
+            "tags": [
+                "poulet",
+                "gluten"
+            ]
+        },
+        {
+            "id": "burger-016",
+            "name": {
+                "fr": "Le Mushroom Swiss",
+                "en": "The Mushroom Swiss"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf juteux, champignons sautés à l'ail et au beurre, gruyère suisse fondu et sauce crème sur un pain brioché.",
+                "en": "Juicy beef patty, mushrooms sautéed in garlic butter, melted Swiss gruyère and cream sauce on a brioche bun."
+            },
+            "calories": 740,
+            "price": 9.5,
+            "menuPrice": 12.5,
+            "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "fromage",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "burger-017",
+            "name": {
+                "fr": "Le Vegan Smoky",
+                "en": "The Vegan Smoky"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Galette Beyond Meat, cheddar végétal fondu, sauce BBQ vegan, laitue, tomate et oignon rouge. 100% végétal.",
+                "en": "Beyond Meat patty, melted vegan cheddar, vegan BBQ sauce, lettuce, tomato and red onion. 100% plant-based."
+            },
+            "calories": 490,
+            "price": 9.9,
+            "menuPrice": 12.9,
+            "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=80",
+            "tags": [
+                "vegan",
+                "végétarien",
+                "sans-lactose",
+                "gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "burger-018",
+            "name": {
+                "fr": "Le Halal Classic",
+                "en": "The Halal Classic"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf 100% halal certifié, cheddar fondu, laitue, tomate, oignon et sauce maison sur un pain brioché. Certifié par l'organisme Halal Quality Control.",
+                "en": "Certified 100% halal beef patty, melted cheddar, lettuce, tomato, onion and house sauce on a brioche bun. Certified by Halal Quality Control."
+            },
+            "calories": 615,
+            "price": 7.9,
+            "menuPrice": 10.9,
+            "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "halal",
+                "cheddar",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "burger-019",
+            "name": {
+                "fr": "Le Halal Crispy",
+                "en": "The Halal Crispy Chicken"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Filet de poulet halal croustillant, sauce piquante douce, laitue et tomate sur un pain de campagne grillé. 100% certifié halal.",
+                "en": "Crispy halal chicken fillet, mild hot sauce, lettuce and tomato on a toasted country bread. 100% halal certified."
+            },
+            "calories": 560,
+            "price": 7.9,
+            "menuPrice": 10.9,
+            "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600&q=80",
+            "tags": [
+                "poulet",
+                "halal",
+                "gluten"
+            ]
+        },
+        {
+            "id": "burger-020",
+            "name": {
+                "fr": "L'Américain",
+                "en": "The American"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Double steak de bœuf bien gras, 4 tranches de bacon, sauce secrète maison, oignons frits XXL, double cheddar et ketchup maison sur un pain brioché géant. Poids total : 450 g.",
+                "en": "Double fatty beef patty, 4 strips of bacon, secret house sauce, XXL fried onions, double cheddar and homemade ketchup on a giant brioche bun. Total weight: 1 lb."
+            },
+            "calories": 1280,
+            "price": 14.9,
+            "menuPrice": 18.9,
+            "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "bacon",
+                "porc",
+                "fromage",
+                "gluten",
+                "lactose",
+                "XXL",
+                "américain"
+            ]
+        },
+        {
+            "id": "burger-021",
+            "name": {
+                "fr": "Le Monster Truck",
+                "en": "The Monster Truck"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Triple galette bœuf charolais, cheddar coulant, bacon, sauce ranch, jalapeños, oignons frits, tomate et laitue. Un monstre à 1 400 kcal pour les vrais gourmands.",
+                "en": "Triple Charolais beef patties, dripping cheddar, bacon, ranch sauce, jalapeños, fried onions, tomato and lettuce. A 1,400 kcal monster for the truly hungry."
+            },
+            "calories": 1400,
+            "price": 17.9,
+            "menuPrice": 22.9,
+            "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "bacon",
+                "porc",
+                "fromage",
+                "gluten",
+                "lactose",
+                "XXL",
+                "américain",
+                "épicé"
+            ]
+        },
+        {
+            "id": "burger-022",
+            "name": {
+                "fr": "Le Foie Gras",
+                "en": "The Foie Gras"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Steak de bœuf charolais, escalope de foie gras poêlée, chutney de figues maison, roquette et fleur de sel sur un pain brioché au beurre. La gastronomie française revisitée.",
+                "en": "Charolais beef patty, pan-seared foie gras, homemade fig chutney, rocket and fleur de sel on a buttered brioche bun. French gastronomy reimagined."
+            },
+            "calories": 920,
+            "price": 18.5,
+            "menuPrice": 22.5,
+            "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "volaille",
+                "gluten",
+                "lactose",
+                "français",
+                "local",
+                "gastronomique"
+            ]
+        },
+        {
+            "id": "burger-023",
+            "name": {
+                "fr": "Le Vegan Délice",
+                "en": "The Vegan Delight"
+            },
+            "category": "Burgers",
+            "isMenu": true,
+            "description": {
+                "fr": "Galette de lentilles corail et betterave, hummus maison, épinards frais, tomate, oignon rouge mariné et sauce tahini citronnée. Sans aucun produit animal.",
+                "en": "Red lentil and beetroot patty, homemade hummus, fresh spinach, tomato, pickled red onion and lemon tahini sauce. Entirely plant-based."
+            },
+            "calories": 390,
+            "price": 9.5,
+            "menuPrice": 12.5,
+            "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=80",
+            "tags": [
+                "vegan",
+                "végétarien",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "snack-001",
+            "name": {
+                "fr": "Nuggets de Poulet (6 pcs)",
+                "en": "Chicken Nuggets (6 pcs)"
+            },
+            "category": "Snacks",
+            "description": {
+                "fr": "6 nuggets de poulet dorés et croustillants, servis avec une sauce au choix (BBQ, ketchup, mayo, curry).",
+                "en": "6 golden crispy chicken nuggets served with a dipping sauce of your choice (BBQ, ketchup, mayo, curry)."
+            },
+            "calories": 290,
+            "price": 5.5,
+            "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80",
+            "tags": [
+                "poulet",
+                "gluten"
+            ]
+        },
+        {
+            "id": "snack-002",
+            "name": {
+                "fr": "Frites Moyennes",
+                "en": "Medium Fries"
+            },
+            "category": "Snacks",
+            "description": {
+                "fr": "Frites de pommes de terre croustillantes, légèrement salées. Portion moyenne.",
+                "en": "Crispy golden potato fries, lightly salted. Medium portion."
+            },
+            "calories": 340,
+            "price": 3.5,
+            "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-viande",
+                "gluten"
+            ]
+        },
+        {
+            "id": "snack-003",
+            "name": {
+                "fr": "Onion Rings",
+                "en": "Onion Rings"
+            },
+            "category": "Snacks",
+            "description": {
+                "fr": "Rondelles d'oignon croustillantes enrobées d'une pâte légère dorée, servies avec sauce ranch.",
+                "en": "Crispy onion rings in a light golden batter, served with ranch sauce."
+            },
+            "calories": 310,
+            "price": 4,
+            "image": "https://images.unsplash.com/photo-1639024471283-03518883512d?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "snack-004",
+            "name": {
+                "fr": "Hot Dog Chili",
+                "en": "Chili Hot Dog"
+            },
+            "category": "Snacks",
+            "description": {
+                "fr": "Saucisse de bœuf grillée dans un pain moelleux, nappée de chili con carne maison, oignons et moutarde.",
+                "en": "Grilled beef sausage in a soft bun, topped with homemade chili con carne, onions and mustard."
+            },
+            "calories": 480,
+            "price": 7.5,
+            "image": "https://images.unsplash.com/photo-1515875976234-9d59c3ef288d?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "gluten"
+            ]
+        },
+        {
+            "id": "snack-005",
+            "name": {
+                "fr": "Wrap Poulet Grillé",
+                "en": "Grilled Chicken Wrap"
+            },
+            "category": "Snacks",
+            "description": {
+                "fr": "Tortilla garnie de poulet grillé mariné, laitue, tomate, cheddar râpé et sauce caesar.",
+                "en": "Tortilla filled with marinated grilled chicken, lettuce, tomato, grated cheddar and caesar sauce."
+            },
+            "calories": 420,
+            "price": 8.9,
+            "image": "https://images.unsplash.com/photo-1581570378527-9585a11deea2?w=600&q=80",
+            "tags": [
+                "poulet",
+                "fromage",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "snack-006",
+            "name": {
+                "fr": "Frites Grandes",
+                "en": "Large Fries"
+            },
+            "category": "Snacks",
+            "description": {
+                "fr": "Grande portion de frites dorées croustillantes, légèrement salées — la portion XXL comme aux États-Unis.",
+                "en": "Large portion of golden crispy fries, lightly salted — the XXL size just like in the US."
+            },
+            "calories": 490,
+            "price": 4.5,
+            "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-viande",
+                "gluten",
+                "XXL"
+            ]
+        },
+        {
+            "id": "snack-007",
+            "name": {
+                "fr": "Nuggets Halal (6 pcs)",
+                "en": "Halal Nuggets (6 pcs)"
+            },
+            "category": "Snacks",
+            "description": {
+                "fr": "6 nuggets de poulet 100% halal certifié, dorés et croustillants, servis avec sauce curry ou ketchup.",
+                "en": "6 crispy golden 100% certified halal chicken nuggets, served with curry or ketchup sauce."
+            },
+            "calories": 290,
+            "price": 5.9,
+            "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80",
+            "tags": [
+                "poulet",
+                "halal",
+                "gluten"
+            ]
+        },
+        {
+            "id": "snack-008",
+            "name": {
+                "fr": "Cheese Frites",
+                "en": "Cheese Fries"
+            },
+            "category": "Snacks",
+            "description": {
+                "fr": "Frites dorées nappées de sauce cheddar fondu bien grasse. Un classique indémodable.",
+                "en": "Golden fries smothered in rich melted cheddar sauce. A timeless greasy classic."
+            },
+            "calories": 540,
+            "price": 5.5,
+            "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "fromage",
+                "lactose",
+                "gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-001",
+            "name": {
+                "fr": "Coca-Cola 40 cl",
+                "en": "Coca-Cola 40 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Le classique Coca-Cola en fontaine, servi avec de la glace.",
+                "en": "Classic Coca-Cola from the fountain, served with ice."
+            },
+            "calories": 170,
+            "price": 3,
+            "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-002",
+            "name": {
+                "fr": "Coca-Cola Zero 40 cl",
+                "en": "Coca-Cola Zero 40 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Coca-Cola sans sucres ni calories, servi en fontaine avec glace.",
+                "en": "Coca-Cola with no sugars and no calories, served from fountain with ice."
+            },
+            "calories": 0,
+            "price": 3,
+            "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-sucre",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-003",
+            "name": {
+                "fr": "Sprite 40 cl",
+                "en": "Sprite 40 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Boisson gazeuse citron-citron vert, rafraîchissante et pétillante.",
+                "en": "Refreshing lemon-lime sparkling drink, light and fizzy."
+            },
+            "calories": 150,
+            "price": 3,
+            "image": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-004",
+            "name": {
+                "fr": "Fanta Orange 40 cl",
+                "en": "Fanta Orange 40 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Boisson gazeuse à l'orange fruitée et sucrée.",
+                "en": "Sweet and fruity orange sparkling drink."
+            },
+            "calories": 165,
+            "price": 3,
+            "image": "https://images.unsplash.com/photo-1603803721487-97009eb7f8db?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-005",
+            "name": {
+                "fr": "Milkshake Vanille",
+                "en": "Vanilla Milkshake"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Milkshake onctueux à la vanille Bourbon, préparé avec de la vraie crème glacée.",
+                "en": "Creamy Bourbon vanilla milkshake made with real ice cream."
+            },
+            "calories": 460,
+            "price": 5.5,
+            "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-006",
+            "name": {
+                "fr": "Milkshake Chocolat",
+                "en": "Chocolate Milkshake"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Milkshake riche au chocolat belge, avec crème fouettée maison.",
+                "en": "Rich Belgian chocolate milkshake topped with homemade whipped cream."
+            },
+            "calories": 510,
+            "price": 5.5,
+            "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-007",
+            "name": {
+                "fr": "Milkshake Fraise",
+                "en": "Strawberry Milkshake"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Milkshake fraise avec coulis de fraises fraîches et crème glacée maison.",
+                "en": "Strawberry milkshake with fresh strawberry coulis and homemade ice cream."
+            },
+            "calories": 440,
+            "price": 5.5,
+            "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-008",
+            "name": {
+                "fr": "Boba Thé au Lait Taro",
+                "en": "Taro Milk Tea Boba"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Thé au lait de taro violet avec perles de tapioca moelleuses.",
+                "en": "Purple taro milk tea with chewy tapioca pearls."
+            },
+            "calories": 390,
+            "price": 6.5,
+            "image": "https://images.unsplash.com/photo-1749280447307-31a68eb38673?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-009",
+            "name": {
+                "fr": "Boba Matcha Latte",
+                "en": "Matcha Latte Boba"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Latte au matcha japonais avec perles de tapioca et lait d'avoine. Doux et rafraîchissant.",
+                "en": "Japanese matcha latte with tapioca pearls and oat milk. Smooth and refreshing."
+            },
+            "calories": 350,
+            "price": 6.5,
+            "image": "https://images.unsplash.com/photo-1749280447307-31a68eb38673?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-010",
+            "name": {
+                "fr": "Eau Evian 50 cl",
+                "en": "Evian Water 50 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Eau minérale naturelle des Alpes françaises, en bouteille.",
+                "en": "Natural mineral water from the French Alps, bottled."
+            },
+            "calories": 0,
+            "price": 2.5,
+            "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-011",
+            "name": {
+                "fr": "Red Bull 25 cl",
+                "en": "Red Bull 25 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "La boisson énergisante Red Bull originale, pour te donner des ailes.",
+                "en": "The original Red Bull energy drink, to give you wings."
+            },
+            "calories": 110,
+            "price": 3.5,
+            "image": "https://images.unsplash.com/photo-1789179615614-342ee96ba5f5?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande",
+                "caféine"
+            ]
+        },
+        {
+            "id": "drink-012",
+            "name": {
+                "fr": "Espresso",
+                "en": "Espresso"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Café espresso serré, issu de grains arabica 100% français torréfiés à Lyon. Le rituel de fin de repas à la française.",
+                "en": "Strong espresso made from 100% French arabica beans roasted in Lyon. The French end-of-meal ritual."
+            },
+            "calories": 5,
+            "price": 2,
+            "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande",
+                "caféine",
+                "local"
+            ]
+        },
+        {
+            "id": "drink-013",
+            "name": {
+                "fr": "Café au Lait",
+                "en": "Café au Lait"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Café long allongé au lait chaud moussé. Un grand classique français, doux et réconfortant.",
+                "en": "Long coffee with steamed foamy milk. A great French classic, smooth and comforting."
+            },
+            "calories": 90,
+            "price": 2.8,
+            "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "sans-gluten",
+                "sans-viande",
+                "caféine",
+                "français",
+                "local"
+            ]
+        },
+        {
+            "id": "drink-014",
+            "name": {
+                "fr": "Kronenbourg 1664 — 33 cl",
+                "en": "Kronenbourg 1664 — 33 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "La bière blonde française par excellence. Fraîche, légère et désaltérante — brassée en Alsace depuis 1664.",
+                "en": "The quintessential French lager. Fresh, light and thirst-quenching — brewed in Alsace since 1664."
+            },
+            "calories": 150,
+            "price": 4.5,
+            "image": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "gluten",
+                "alcool",
+                "français",
+                "local"
+            ],
+            "alcoholic": true
+        },
+        {
+            "id": "drink-015",
+            "name": {
+                "fr": "Heineken — 33 cl",
+                "en": "Heineken — 33 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Bière blonde internationale iconique, légère et rafraîchissante. La valeur sûre.",
+                "en": "Iconic international premium lager, light and refreshing. The safe choice."
+            },
+            "calories": 145,
+            "price": 4.5,
+            "image": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "gluten",
+                "alcool"
+            ],
+            "alcoholic": true
+        },
+        {
+            "id": "drink-016",
+            "name": {
+                "fr": "Orangina 33 cl",
+                "en": "Orangina 33 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "La boisson à l'orange avec pulpe, pétillante et fruitée. Un classique français des repas en famille.",
+                "en": "The fizzy orange drink with real pulp. A beloved French family meal staple."
+            },
+            "calories": 130,
+            "price": 3.2,
+            "image": "https://images.unsplash.com/photo-1603803721487-97009eb7f8db?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande",
+                "français",
+                "local"
+            ]
+        },
+        {
+            "id": "drink-017",
+            "name": {
+                "fr": "Lipton Ice Tea Pêche",
+                "en": "Lipton Peach Iced Tea"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Thé glacé à la pêche Lipton, sucré et rafraîchissant. Canette 33 cl bien fraîche.",
+                "en": "Lipton peach iced tea, sweet and refreshing. Chilled 33 cl can."
+            },
+            "calories": 115,
+            "price": 2.8,
+            "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "drink-018",
+            "name": {
+                "fr": "Coca-Cola 60 cl",
+                "en": "Coca-Cola 60 cl"
+            },
+            "category": "Drinks",
+            "description": {
+                "fr": "Grande fontaine Coca-Cola 60 cl — la portion américaine pour étancher toutes les soifs.",
+                "en": "Large 60 cl fountain Coca-Cola — the American-size portion for the really thirsty."
+            },
+            "calories": 255,
+            "price": 4,
+            "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande",
+                "XXL"
+            ]
+        },
+        {
+            "id": "salad-001",
+            "name": {
+                "fr": "Salade César au Poulet",
+                "en": "Caesar Chicken Salad"
+            },
+            "category": "Salads",
+            "isMenu": true,
+            "menuPrice": 13.9,
+            "description": {
+                "fr": "Laitue romaine croquante, poulet grillé, copeaux de parmesan, croûtons maison et sauce césar authentique.",
+                "en": "Crunchy romaine lettuce, grilled chicken, parmesan shavings, homemade croutons and authentic caesar dressing."
+            },
+            "calories": 390,
+            "price": 10.9,
+            "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
+            "tags": [
+                "poulet",
+                "fromage",
+                "gluten",
+                "lactose",
+                "œuf"
+            ]
+        },
+        {
+            "id": "salad-002",
+            "name": {
+                "fr": "Salade Bowl Veggie",
+                "en": "Veggie Bowl Salad"
+            },
+            "category": "Salads",
+            "isMenu": true,
+            "menuPrice": 14.5,
+            "description": {
+                "fr": "Quinoa, pois chiches rôtis, avocat, concombre, tomates cerises, edamame et vinaigrette citron-tahini.",
+                "en": "Quinoa, roasted chickpeas, avocado, cucumber, cherry tomatoes, edamame and lemon-tahini dressing."
+            },
+            "calories": 420,
+            "price": 11.5,
+            "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-gluten",
+                "sans-viande",
+                "sésame"
+            ]
+        },
+        {
+            "id": "salad-003",
+            "name": {
+                "fr": "Salade Chèvre Chaud",
+                "en": "Warm Goat Cheese Salad"
+            },
+            "category": "Salads",
+            "isMenu": true,
+            "menuPrice": 14.9,
+            "description": {
+                "fr": "Mesclun de salade, toast de fromage de chèvre gratiné, noix, raisins secs, pomme et vinaigrette miel-moutarde.",
+                "en": "Mixed salad greens, grilled goat cheese toast, walnuts, raisins, apple and honey-mustard dressing."
+            },
+            "calories": 460,
+            "price": 11.9,
+            "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "fromage",
+                "gluten",
+                "lactose",
+                "noix"
+            ]
+        },
+        {
+            "id": "salad-004",
+            "name": {
+                "fr": "Salade Niçoise",
+                "en": "Niçoise Salad"
+            },
+            "category": "Salads",
+            "description": {
+                "fr": "Laitue, thon albacore, œufs durs, haricots verts, olives noires, tomates cerises et anchois sur vinaigrette moutarde. Un grand classique du Sud de la France.",
+                "en": "Lettuce, albacore tuna, hard-boiled eggs, green beans, black olives, cherry tomatoes and anchovies with mustard dressing. A great classic from the South of France."
+            },
+            "calories": 380,
+            "price": 12.5,
+            "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
+            "tags": [
+                "poisson",
+                "œuf",
+                "sans-gluten",
+                "sans-lactose",
+                "français",
+                "local"
+            ]
+        },
+        {
+            "id": "salad-005",
+            "name": {
+                "fr": "Salade de Lentilles du Puy",
+                "en": "Puy Lentil Salad"
+            },
+            "category": "Salads",
+            "description": {
+                "fr": "Lentilles vertes du Puy AOP, lardons fumés, carottes, oignon rouge, persil et vinaigrette moutarde à l'ancienne. Un plat régional ancré dans la tradition.",
+                "en": "Puy Green Lentils PDO, smoked lardons, carrots, red onion, parsley and wholegrain mustard dressing. A regional dish rooted in tradition."
+            },
+            "calories": 440,
+            "price": 11.5,
+            "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80",
+            "tags": [
+                "porc",
+                "sans-lactose",
+                "sans-gluten",
+                "français",
+                "local"
+            ]
+        },
+        {
+            "id": "dessert-001",
+            "name": {
+                "fr": "McFlurry Oréo",
+                "en": "McFlurry Oreo"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "Glace onctueuse à la vanille mélangée à des morceaux de biscuits Oréo croustillants. Inspiré du classique McDonald's.",
+                "en": "Creamy vanilla ice cream mixed with crunchy Oreo cookie pieces. Inspired by the McDonald's classic."
+            },
+            "calories": 510,
+            "price": 4.5,
+            "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "gluten",
+                "sans-viande",
+                "arachides"
+            ]
+        },
+        {
+            "id": "dessert-002",
+            "name": {
+                "fr": "Sundae Caramel Beurre Salé",
+                "en": "Salted Caramel Sundae"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "Coupe de glace vanille nappée de sauce caramel beurre salé breton maison.",
+                "en": "Vanilla ice cream cup topped with homemade Breton salted butter caramel sauce."
+            },
+            "calories": 380,
+            "price": 3.9,
+            "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "dessert-003",
+            "name": {
+                "fr": "Brownie Fondant Chocolat",
+                "en": "Fudgy Chocolate Brownie"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "Brownie au chocolat noir belge fondant, servi tiède avec une boule de glace vanille.",
+                "en": "Fudgy Belgian dark chocolate brownie, served warm with a scoop of vanilla ice cream."
+            },
+            "calories": 490,
+            "price": 5.5,
+            "image": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "gluten",
+                "sans-viande",
+                "arachides"
+            ]
+        },
+        {
+            "id": "dessert-004",
+            "name": {
+                "fr": "Churros & Sauce Chocolat",
+                "en": "Churros & Chocolate Sauce"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "Churros croustillants saupoudrés de sucre à la cannelle, servis avec sauce chocolat noir.",
+                "en": "Crispy churros dusted with cinnamon sugar, served with dark chocolate dipping sauce."
+            },
+            "calories": 420,
+            "price": 5,
+            "image": "https://images.unsplash.com/photo-1505851498219-ee2449c18936?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "gluten",
+                "sans-viande",
+                "lactose"
+            ]
+        },
+        {
+            "id": "dessert-005",
+            "name": {
+                "fr": "Cookie Choco-Noisette",
+                "en": "Choco-Hazelnut Cookie"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "Grand cookie moelleux aux pépites de chocolat et éclats de noisettes, cuit à la commande.",
+                "en": "Large soft cookie with chocolate chips and hazelnut pieces, baked to order."
+            },
+            "calories": 350,
+            "price": 3.5,
+            "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "gluten",
+                "lactose",
+                "noix",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "dessert-006",
+            "name": {
+                "fr": "Crème Brûlée",
+                "en": "Crème Brûlée"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "Crème vanille caramélisée à la flamme, croustillante en surface et onctueuse à l'intérieur. Le dessert emblématique de la gastronomie française.",
+                "en": "Flame-caramelized vanilla cream, crispy on top and silky inside. The emblematic dessert of French gastronomy."
+            },
+            "calories": 310,
+            "price": 5.5,
+            "image": "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "sans-gluten",
+                "sans-viande",
+                "œuf",
+                "français",
+                "local"
+            ]
+        },
+        {
+            "id": "dessert-007",
+            "name": {
+                "fr": "Tarte Tatin Tiède",
+                "en": "Warm Tarte Tatin"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "Tarte aux pommes caramélisées renversée, servie tiède avec une quenelle de crème fraîche épaisse de Normandie. Un incontournable de la pâtisserie française.",
+                "en": "Upside-down caramelized apple tart, served warm with a quenelle of thick Normandy crème fraîche. A cornerstone of French pastry."
+            },
+            "calories": 420,
+            "price": 6.5,
+            "image": "https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "gluten",
+                "sans-viande",
+                "français",
+                "local"
+            ]
+        },
+        {
+            "id": "dessert-008",
+            "name": {
+                "fr": "Assortiment de Macarons (3 pcs)",
+                "en": "Macaron Selection (3 pcs)"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "3 macarons artisanaux aux saveurs du moment (framboise, pistache, caramel). Délicats, légers et colorés — l'élégance française en une bouchée.",
+                "en": "3 artisan macarons in seasonal flavours (raspberry, pistachio, caramel). Delicate, light and colourful — French elegance in one bite."
+            },
+            "calories": 220,
+            "price": 5,
+            "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "sans-viande",
+                "arachides",
+                "noix",
+                "œuf",
+                "français",
+                "local"
+            ]
+        },
+        {
+            "id": "dessert-009",
+            "name": {
+                "fr": "Banana Split XXL",
+                "en": "XXL Banana Split"
+            },
+            "category": "Desserts",
+            "description": {
+                "fr": "Banane entière, 3 boules de glace (vanille, chocolat, fraise), chantilly généreuse, sauce chocolat, caramel et éclats de cacahuètes. Format XXL américain.",
+                "en": "Whole banana, 3 scoops of ice cream (vanilla, chocolate, strawberry), generous whipped cream, chocolate sauce, caramel and peanut pieces. American XXL format."
+            },
+            "calories": 780,
+            "price": 8.5,
+            "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "lactose",
+                "gluten",
+                "sans-viande",
+                "arachides",
+                "XXL"
+            ]
+        },
+        {
+            "id": "shared-001",
+            "name": {
+                "fr": "Bucket Nuggets 20 pcs",
+                "en": "20 pc Nuggets Bucket"
+            },
+            "category": "Shared",
+            "description": {
+                "fr": "20 nuggets de poulet dorés et croustillants à partager, avec 4 sauces de votre choix.",
+                "en": "20 golden crispy chicken nuggets to share, with 4 dipping sauces of your choice."
+            },
+            "calories": 960,
+            "price": 16.9,
+            "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80",
+            "tags": [
+                "poulet",
+                "gluten"
+            ]
+        },
+        {
+            "id": "shared-002",
+            "name": {
+                "fr": "Plateau Frites XXL",
+                "en": "XXL Fries Platter"
+            },
+            "category": "Shared",
+            "description": {
+                "fr": "Grande portion de frites dorées à partager, avec 2 sauces maison au choix.",
+                "en": "Large portion of golden fries to share, with 2 homemade sauces of your choice."
+            },
+            "calories": 820,
+            "price": 7.9,
+            "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "vegan",
+                "sans-lactose",
+                "sans-viande",
+                "gluten"
+            ]
+        },
+        {
+            "id": "shared-003",
+            "name": {
+                "fr": "Cheese Frites à Partager",
+                "en": "Shared Cheese Fries"
+            },
+            "category": "Shared",
+            "description": {
+                "fr": "Grande portion de frites nappées de sauce cheddar fondu et jalapeños marinés. À partager (ou pas).",
+                "en": "Large portion of fries smothered in melted cheddar sauce and pickled jalapeños. To share (or not)."
+            },
+            "calories": 950,
+            "price": 9.5,
+            "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
+            "tags": [
+                "végétarien",
+                "fromage",
+                "lactose",
+                "gluten",
+                "sans-viande"
+            ]
+        },
+        {
+            "id": "shared-004",
+            "name": {
+                "fr": "Planche Apéro Burger",
+                "en": "Burger Sharing Board"
+            },
+            "category": "Shared",
+            "description": {
+                "fr": "4 mini burgers assortis (Classic, Crispy, Veggie, Bacon), 2 portions de frites et 2 sauces maison. Idéal pour 2 personnes.",
+                "en": "4 assorted mini burgers (Classic, Crispy, Veggie, Bacon), 2 portions of fries and 2 homemade sauces. Perfect for 2."
+            },
+            "calories": 1600,
+            "price": 22.9,
+            "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "poulet",
+                "bacon",
+                "porc",
+                "fromage",
+                "gluten",
+                "lactose"
+            ]
+        },
+        {
+            "id": "shared-005",
+            "name": {
+                "fr": "Pack Famille American",
+                "en": "American Family Pack"
+            },
+            "category": "Shared",
+            "description": {
+                "fr": "4 burgers au choix, 4 frites grandes, 4 boissons fontaine 40 cl et 4 desserts du jour. La totale à l'américaine pour toute la famille.",
+                "en": "4 burgers of your choice, 4 large fries, 4 fountain drinks 40 cl and 4 daily desserts. The full American deal for the whole family."
+            },
+            "calories": 4800,
+            "price": 49.9,
+            "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "poulet",
+                "fromage",
+                "gluten",
+                "lactose",
+                "XXL",
+                "américain"
+            ]
+        },
+        {
+            "id": "shared-006",
+            "name": {
+                "fr": "Plateau Découverte Régional",
+                "en": "Regional Discovery Platter"
+            },
+            "category": "Shared",
+            "description": {
+                "fr": "Mini Raclette Burger, Mini Ibérico, Mini Italiano + 2 salades du moment + 2 Orangina. Le tour de l'Europe des saveurs en un plateau.",
+                "en": "Mini Raclette Burger, Mini Iberico, Mini Italiano + 2 seasonal salads + 2 Orangina. A tour of European flavours on one platter."
+            },
+            "calories": 1800,
+            "price": 29.9,
+            "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80",
+            "tags": [
+                "boeuf",
+                "porc",
+                "fromage",
+                "gluten",
+                "lactose",
+                "local",
+                "français",
+                "espagnol",
+                "italien"
+            ]
+        }
     ]
-  },
-  "items": [
-    {
-      "id": "burger-001",
-      "name": {
-        "fr": "Le Classic",
-        "en": "The Classic"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Steak de bœuf grillé, cheddar fondu, laitue fraîche, tomate, oignon, cornichons et sauce maison sur un pain brioché grillé.",
-        "en": "Grilled beef patty, melted cheddar, fresh lettuce, tomato, onion, pickles and house sauce on a toasted brioche bun."
-      },
-      "calories": 620,
-      "price": 6.9,
-      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "cheddar",
-        "gluten",
-        "lactose"
-      ],
-      "menuPrice": 9.9
-    },
-    {
-      "id": "burger-002",
-      "name": {
-        "fr": "Le Double Stack",
-        "en": "The Double Stack"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Double steak de bœuf haché, double cheddar, sauce spéciale, oignons caramélisés et cornichons sur un pain sésame.",
-        "en": "Double beef patty, double cheddar, special sauce, caramelized onions and pickles on a sesame bun."
-      },
-      "calories": 920,
-      "price": 9.9,
-      "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "cheddar",
-        "gluten",
-        "lactose",
-        "XXL"
-      ],
-      "menuPrice": 12.9
-    },
-    {
-      "id": "burger-003",
-      "name": {
-        "fr": "Le Crispy",
-        "en": "The Crispy"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Filet de poulet croustillant frit, laitue iceberg, mayo maison et cornichons sur un pain brioché.",
-        "en": "Crispy fried chicken fillet, iceberg lettuce, homemade mayo and pickles on a brioche bun."
-      },
-      "calories": 590,
-      "price": 7.5,
-      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600&q=80",
-      "tags": [
-        "poulet",
-        "gluten",
-        "lactose"
-      ],
-      "menuPrice": 10.5
-    },
-    {
-      "id": "burger-004",
-      "name": {
-        "fr": "Le Bacon Lovers",
-        "en": "The Bacon Lovers"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Steak de bœuf, trois tranches de bacon fumé croustillant, cheddar, sauce barbecue fumée, tomate et laitue.",
-        "en": "Beef patty, three strips of crispy smoked bacon, cheddar, smoky BBQ sauce, tomato and lettuce."
-      },
-      "calories": 780,
-      "price": 8.9,
-      "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "bacon",
-        "porc",
-        "cheddar",
-        "gluten",
-        "lactose"
-      ],
-      "menuPrice": 11.9
-    },
-    {
-      "id": "burger-005",
-      "name": {
-        "fr": "Le Veggie",
-        "en": "The Veggie"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Galette végétale aux pois chiches et légumes, avocat écrasé, tomate, roquette et sauce yaourt citron sur pain complet.",
-        "en": "Chickpea and vegetable patty, smashed avocado, tomato, rocket and lemon yogurt sauce on wholegrain bun."
-      },
-      "calories": 430,
-      "price": 7.9,
-      "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "sans-viande",
-        "gluten",
-        "lactose"
-      ],
-      "menuPrice": 10.9
-    },
-    {
-      "id": "burger-006",
-      "name": {
-        "fr": "Le Fish",
-        "en": "The Fish"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Filet de cabillaud pané croustillant, sauce tartare maison, fromage fondu et salade sur un pain moelleux.",
-        "en": "Crispy breaded cod fillet, homemade tartar sauce, melted cheese and lettuce on a soft bun."
-      },
-      "calories": 510,
-      "price": 7.2,
-      "image": "https://images.unsplash.com/photo-1512152272829-e3139592d56f?w=600&q=80",
-      "tags": [
-        "poisson",
-        "gluten",
-        "lactose",
-        "mollusques"
-      ],
-      "menuPrice": 10.2
-    },
-    {
-      "id": "burger-007",
-      "name": {
-        "fr": "Le Raclette",
-        "en": "The Raclette"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Steak de bœuf charolais, raclette fondue généreuse, charcuterie de montagne, cornichons et moutarde à l'ancienne sur un pain brioché.",
-        "en": "Charolais beef patty, generous melted raclette cheese, mountain charcuterie, gherkins and wholegrain mustard on a brioche bun."
-      },
-      "calories": 850,
-      "price": 10.5,
-      "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "porc",
-        "fromage",
-        "gluten",
-        "lactose",
-        "français"
-      ],
-      "menuPrice": 13.5
-    },
-    {
-      "id": "burger-008",
-      "name": {
-        "fr": "Le Ibérico",
-        "en": "The Iberico"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Steak de bœuf, jambon ibérique Pata Negra, manchego fondu, tomate séchée, roquette et aioli à l'ail noir sur pain ciabatta grillé.",
-        "en": "Beef patty, Pata Negra Iberian ham, melted manchego, sundried tomato, rocket and black garlic aioli on toasted ciabatta."
-      },
-      "calories": 790,
-      "price": 11.9,
-      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "porc",
-        "fromage",
-        "gluten",
-        "lactose",
-        "espagnol"
-      ],
-      "menuPrice": 14.9
-    },
-    {
-      "id": "burger-009",
-      "name": {
-        "fr": "Le Italiano",
-        "en": "The Italiano"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Steak de bœuf, coppa et pancetta croustillante, mozzarella di bufala, pesto basilic maison, tomate fraîche sur focaccia.",
-        "en": "Beef patty, coppa and crispy pancetta, buffalo mozzarella, homemade basil pesto, fresh tomato on focaccia."
-      },
-      "calories": 820,
-      "price": 11.2,
-      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "porc",
-        "fromage",
-        "gluten",
-        "lactose",
-        "italien"
-      ],
-      "menuPrice": 14.2
-    },
-    {
-      "id": "burger-010",
-      "name": {
-        "fr": "Le Smash",
-        "en": "The Smash"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Double galette de bœuf smashée ultra-fine, double american cheese fondu, oignons frits, ketchup et moutarde sur un petit pain potato.",
-        "en": "Double smashed ultra-thin beef patties, double melted American cheese, fried onions, ketchup and mustard on a potato bun."
-      },
-      "calories": 710,
-      "price": 8.5,
-      "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "fromage",
-        "gluten",
-        "lactose",
-        "smash"
-      ],
-      "menuPrice": 11.5
-    },
-    {
-      "id": "burger-011",
-      "name": {
-        "fr": "Le Mini Bite",
-        "en": "The Mini Bite"
-      },
-      "category": "Burgers",
-      "description": {
-        "fr": "Petit steak de bœuf haché, cheddar, cornichon et sauce moutarde-mayo sur un mini pain brioché. Idéal pour les petites faims.",
-        "en": "Small beef patty, cheddar, pickle and mustard-mayo sauce on a mini brioche bun. Perfect for small appetites."
-      },
-      "calories": 340,
-      "price": 6.5,
-      "image": "https://images.unsplash.com/photo-1550317138-10000687a72b?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "cheddar",
-        "gluten",
-        "lactose",
-        "petit"
-      ]
-    },
-    {
-      "id": "burger-012",
-      "name": {
-        "fr": "Le Big Smoke",
-        "en": "The Big Smoke"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Triple steak de bœuf, bacon fumé, sauce BBQ fumée, cheddar triple, oignon frit croustillant et sauce spéciale — pour les très grandes faims.",
-        "en": "Triple beef patty, smoked bacon, smoky BBQ sauce, triple cheddar, crispy fried onion and special sauce — for the seriously hungry."
-      },
-      "calories": 1150,
-      "price": 13.5,
-      "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "bacon",
-        "porc",
-        "fromage",
-        "gluten",
-        "lactose",
-        "XXL"
-      ],
-      "menuPrice": 16.5
-    },
-    {
-      "id": "burger-013",
-      "name": {
-        "fr": "Le Sans Fromage",
-        "en": "The No Cheese"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Steak de bœuf grillé, laitue, tomate, oignon rouge, cornichons et sauce maison. Zéro fromage, 100% saveur.",
-        "en": "Grilled beef patty, lettuce, tomato, red onion, pickles and house sauce. Zero cheese, 100% flavour."
-      },
-      "calories": 520,
-      "price": 6.2,
-      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "sans-lactose",
-        "gluten"
-      ],
-      "menuPrice": 9.2
-    },
-    {
-      "id": "burger-014",
-      "name": {
-        "fr": "Le Spicy Jalapeño",
-        "en": "The Spicy Jalapeño"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Steak de bœuf, jalapeños marinés, sauce sriracha, pepper jack fondu, oignon rouge et guacamole sur un pain sésame noir.",
-        "en": "Beef patty, pickled jalapeños, sriracha sauce, melted pepper jack, red onion and guacamole on a black sesame bun."
-      },
-      "calories": 690,
-      "price": 8.9,
-      "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "fromage",
-        "épicé",
-        "gluten",
-        "lactose"
-      ],
-      "menuPrice": 11.9
-    },
-    {
-      "id": "burger-015",
-      "name": {
-        "fr": "Le Poulet Délice",
-        "en": "The Chicken Royale"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Filet de poulet croustillant, laitue fraîche et mayonnaise sur un pain sésame moelleux. Inspiré du classique de Burger King.",
-        "en": "Crispy chicken fillet, fresh lettuce and mayonnaise on a soft sesame bun. Inspired by the Burger King classic."
-      },
-      "calories": 540,
-      "price": 7.5,
-      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600&q=80",
-      "tags": [
-        "poulet",
-        "gluten"
-      ],
-      "menuPrice": 10.5
-    },
-    {
-      "id": "burger-016",
-      "name": {
-        "fr": "Le Mushroom Swiss",
-        "en": "The Mushroom Swiss"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Steak de bœuf juteux, champignons sautés à l'ail et au beurre, gruyère suisse fondu et sauce crème sur un pain brioché.",
-        "en": "Juicy beef patty, mushrooms sautéed in garlic butter, melted Swiss gruyère and cream sauce on a brioche bun."
-      },
-      "calories": 740,
-      "price": 9.5,
-      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "fromage",
-        "gluten",
-        "lactose"
-      ],
-      "menuPrice": 12.5
-    },
-    {
-      "id": "burger-017",
-      "name": {
-        "fr": "Le Vegan Smoky",
-        "en": "The Vegan Smoky"
-      },
-      "category": "Burgers",
-      "isMenu": true,
-      "description": {
-        "fr": "Galette Beyond Meat, cheddar végétal fondu, sauce BBQ vegan, laitue, tomate et oignon rouge. 100% végétal.",
-        "en": "Beyond Meat patty, melted vegan cheddar, vegan BBQ sauce, lettuce, tomato and red onion. 100% plant-based."
-      },
-      "calories": 490,
-      "price": 9.9,
-      "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=80",
-      "tags": [
-        "vegan",
-        "végétarien",
-        "sans-lactose",
-        "gluten",
-        "sans-viande"
-      ],
-      "menuPrice": 12.9
-    },
-    {
-      "id": "snack-001",
-      "name": {
-        "fr": "Nuggets de Poulet (6 pcs)",
-        "en": "Chicken Nuggets (6 pcs)"
-      },
-      "category": "Snacks",
-      "description": {
-        "fr": "6 nuggets de poulet dorés et croustillants, servis avec une sauce au choix (BBQ, ketchup, mayo, curry).",
-        "en": "6 golden crispy chicken nuggets served with a dipping sauce of your choice (BBQ, ketchup, mayo, curry)."
-      },
-      "calories": 290,
-      "price": 5.5,
-      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80",
-      "tags": [
-        "poulet",
-        "gluten"
-      ]
-    },
-    {
-      "id": "snack-002",
-      "name": {
-        "fr": "Frites Moyennes",
-        "en": "Medium Fries"
-      },
-      "category": "Snacks",
-      "description": {
-        "fr": "Frites de pommes de terre croustillantes, légèrement salées. Portion moyenne.",
-        "en": "Crispy golden potato fries, lightly salted. Medium portion."
-      },
-      "calories": 340,
-      "price": 3.5,
-      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-viande",
-        "gluten"
-      ]
-    },
-    {
-      "id": "snack-003",
-      "name": {
-        "fr": "Onion Rings",
-        "en": "Onion Rings"
-      },
-      "category": "Snacks",
-      "description": {
-        "fr": "Rondelles d'oignon croustillantes enrobées d'une pâte légère dorée, servies avec sauce ranch.",
-        "en": "Crispy onion rings in a light golden batter, served with ranch sauce."
-      },
-      "calories": 310,
-      "price": 4,
-      "image": "https://images.unsplash.com/photo-1639024471283-03518883512d?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "gluten",
-        "lactose"
-      ]
-    },
-    {
-      "id": "snack-004",
-      "name": {
-        "fr": "Hot Dog Chili",
-        "en": "Chili Hot Dog"
-      },
-      "category": "Snacks",
-      "description": {
-        "fr": "Saucisse de bœuf grillée dans un pain moelleux, nappée de chili con carne maison, oignons et moutarde.",
-        "en": "Grilled beef sausage in a soft bun, topped with homemade chili con carne, onions and mustard."
-      },
-      "calories": 480,
-      "price": 7.5,
-      "image": "https://images.unsplash.com/photo-1612392062798-a0074b98de88?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "gluten"
-      ]
-    },
-    {
-      "id": "snack-005",
-      "name": {
-        "fr": "Wrap Poulet Grillé",
-        "en": "Grilled Chicken Wrap"
-      },
-      "category": "Snacks",
-      "description": {
-        "fr": "Tortilla garnie de poulet grillé mariné, laitue, tomate, cheddar râpé et sauce caesar.",
-        "en": "Tortilla filled with marinated grilled chicken, lettuce, tomato, grated cheddar and caesar sauce."
-      },
-      "calories": 420,
-      "price": 8.9,
-      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80",
-      "tags": [
-        "poulet",
-        "fromage",
-        "gluten",
-        "lactose"
-      ]
-    },
-    {
-      "id": "drink-001",
-      "name": {
-        "fr": "Coca-Cola 40 cl",
-        "en": "Coca-Cola 40 cl"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Le classique Coca-Cola en fontaine, servi avec de la glace.",
-        "en": "Classic Coca-Cola from the fountain, served with ice."
-      },
-      "calories": 170,
-      "price": 3,
-      "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-002",
-      "name": {
-        "fr": "Coca-Cola Zero 40 cl",
-        "en": "Coca-Cola Zero 40 cl"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Coca-Cola sans sucres ni calories, servi en fontaine avec glace.",
-        "en": "Coca-Cola with no sugars and no calories, served from fountain with ice."
-      },
-      "calories": 0,
-      "price": 3,
-      "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-sucre",
-        "sans-lactose",
-        "sans-gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-003",
-      "name": {
-        "fr": "Sprite 40 cl",
-        "en": "Sprite 40 cl"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Boisson gazeuse citron-citron vert, rafraîchissante et pétillante.",
-        "en": "Refreshing lemon-lime sparkling drink, light and fizzy."
-      },
-      "calories": 150,
-      "price": 3,
-      "image": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-004",
-      "name": {
-        "fr": "Fanta Orange 40 cl",
-        "en": "Fanta Orange 40 cl"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Boisson gazeuse à l'orange fruitée et sucrée.",
-        "en": "Sweet and fruity orange sparkling drink."
-      },
-      "calories": 165,
-      "price": 3,
-      "image": "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-005",
-      "name": {
-        "fr": "Milkshake Vanille",
-        "en": "Vanilla Milkshake"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Milkshake onctueux à la vanille Bourbon, préparé avec de la vraie crème glacée.",
-        "en": "Creamy Bourbon vanilla milkshake made with real ice cream."
-      },
-      "calories": 460,
-      "price": 5.5,
-      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "lactose",
-        "gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-006",
-      "name": {
-        "fr": "Milkshake Chocolat",
-        "en": "Chocolate Milkshake"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Milkshake riche au chocolat belge, avec crème fouettée maison.",
-        "en": "Rich Belgian chocolate milkshake topped with homemade whipped cream."
-      },
-      "calories": 510,
-      "price": 5.5,
-      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "lactose",
-        "gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-007",
-      "name": {
-        "fr": "Milkshake Fraise",
-        "en": "Strawberry Milkshake"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Milkshake fraise avec coulis de fraises fraîches et crème glacée maison.",
-        "en": "Strawberry milkshake with fresh strawberry coulis and homemade ice cream."
-      },
-      "calories": 440,
-      "price": 5.5,
-      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "lactose",
-        "gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-008",
-      "name": {
-        "fr": "Boba Thé au Lait Taro",
-        "en": "Taro Milk Tea Boba"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Thé au lait de taro violet avec perles de tapioca moelleuses. Fraîcheur et originalité garanties.",
-        "en": "Purple taro milk tea with chewy tapioca pearls. Freshness and originality guaranteed."
-      },
-      "calories": 390,
-      "price": 6.5,
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "lactose",
-        "sans-gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-009",
-      "name": {
-        "fr": "Boba Matcha Latte",
-        "en": "Matcha Latte Boba"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Latte au matcha japonais avec perles de tapioca et lait d'avoine. Doux et rafraîchissant.",
-        "en": "Japanese matcha latte with tapioca pearls and oat milk. Smooth and refreshing."
-      },
-      "calories": 350,
-      "price": 6.5,
-      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-010",
-      "name": {
-        "fr": "Eau Evian 50 cl",
-        "en": "Evian Water 50 cl"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "Eau minérale naturelle des Alpes françaises, en bouteille.",
-        "en": "Natural mineral water from the French Alps, bottled."
-      },
-      "calories": 0,
-      "price": 2.5,
-      "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "drink-011",
-      "name": {
-        "fr": "Red Bull 25 cl",
-        "en": "Red Bull 25 cl"
-      },
-      "category": "Drinks",
-      "description": {
-        "fr": "La boisson énergisante Red Bull originale, pour te donner des ailes.",
-        "en": "The original Red Bull energy drink, to give you wings."
-      },
-      "calories": 110,
-      "price": 3.5,
-      "image": "https://images.unsplash.com/photo-1620338022022-c82ee8e5a6e9?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-gluten",
-        "sans-viande",
-        "caféine"
-      ]
-    },
-    {
-      "id": "salad-001",
-      "name": {
-        "fr": "Salade César au Poulet",
-        "en": "Caesar Chicken Salad"
-      },
-      "category": "Salads",
-      "description": {
-        "fr": "Laitue romaine croquante, poulet grillé, copeaux de parmesan, croûtons maison et sauce césar authentique.",
-        "en": "Crunchy romaine lettuce, grilled chicken, parmesan shavings, homemade croutons and authentic caesar dressing."
-      },
-      "calories": 390,
-      "price": 10.9,
-      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
-      "tags": [
-        "poulet",
-        "fromage",
-        "gluten",
-        "lactose",
-        "œuf"
-      ],
-      "isMenu": true,
-      "menuPrice": 13.9
-    },
-    {
-      "id": "salad-002",
-      "name": {
-        "fr": "Salade Bowl Veggie",
-        "en": "Veggie Bowl Salad"
-      },
-      "category": "Salads",
-      "description": {
-        "fr": "Quinoa, pois chiches rôtis, avocat, concombre, tomates cerises, edamame et vinaigrette citron-tahini.",
-        "en": "Quinoa, roasted chickpeas, avocado, cucumber, cherry tomatoes, edamame and lemon-tahini dressing."
-      },
-      "calories": 420,
-      "price": 11.5,
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-gluten",
-        "sans-viande",
-        "sésame"
-      ],
-      "isMenu": true,
-      "menuPrice": 14.5
-    },
-    {
-      "id": "salad-003",
-      "name": {
-        "fr": "Salade Chèvre Chaud",
-        "en": "Warm Goat Cheese Salad"
-      },
-      "category": "Salads",
-      "description": {
-        "fr": "Mesclun de salade, toast de fromage de chèvre gratiné, noix, raisins secs, pomme et vinaigrette miel-moutarde.",
-        "en": "Mixed salad greens, grilled goat cheese toast, walnuts, raisins, apple and honey-mustard dressing."
-      },
-      "calories": 460,
-      "price": 11.9,
-      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "fromage",
-        "gluten",
-        "lactose",
-        "noix"
-      ],
-      "isMenu": true,
-      "menuPrice": 14.9
-    },
-    {
-      "id": "dessert-001",
-      "name": {
-        "fr": "McFlurry Oréo",
-        "en": "McFlurry Oreo"
-      },
-      "category": "Desserts",
-      "description": {
-        "fr": "Glace onctueuse à la vanille mélangée à des morceaux de biscuits Oréo croustillants. Inspiré du classique McDonald's.",
-        "en": "Creamy vanilla ice cream mixed with crunchy Oreo cookie pieces. Inspired by the McDonald's classic."
-      },
-      "calories": 510,
-      "price": 4.5,
-      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "lactose",
-        "gluten",
-        "sans-viande",
-        "arachides"
-      ]
-    },
-    {
-      "id": "dessert-002",
-      "name": {
-        "fr": "Sundae Caramel Beurre Salé",
-        "en": "Salted Caramel Sundae"
-      },
-      "category": "Desserts",
-      "description": {
-        "fr": "Coupe de glace vanille nappée de sauce caramel beurre salé breton maison.",
-        "en": "Vanilla ice cream cup topped with homemade Breton salted butter caramel sauce."
-      },
-      "calories": 380,
-      "price": 3.9,
-      "image": "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "lactose",
-        "gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "dessert-003",
-      "name": {
-        "fr": "Brownie Fondant Chocolat",
-        "en": "Fudgy Chocolate Brownie"
-      },
-      "category": "Desserts",
-      "description": {
-        "fr": "Brownie au chocolat noir belge fondant, servi tiède avec une boule de glace vanille.",
-        "en": "Fudgy Belgian dark chocolate brownie, served warm with a scoop of vanilla ice cream."
-      },
-      "calories": 490,
-      "price": 5.5,
-      "image": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "lactose",
-        "gluten",
-        "sans-viande",
-        "arachides"
-      ]
-    },
-    {
-      "id": "dessert-004",
-      "name": {
-        "fr": "Churros & Sauce Chocolat",
-        "en": "Churros & Chocolate Sauce"
-      },
-      "category": "Desserts",
-      "description": {
-        "fr": "Churros croustillants saupoudrés de sucre à la cannelle, servis avec sauce chocolat noir.",
-        "en": "Crispy churros dusted with cinnamon sugar, served with dark chocolate dipping sauce."
-      },
-      "calories": 420,
-      "price": 5,
-      "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "gluten",
-        "sans-viande",
-        "lactose"
-      ]
-    },
-    {
-      "id": "dessert-005",
-      "name": {
-        "fr": "Cookie Choco-Noisette",
-        "en": "Choco-Hazelnut Cookie"
-      },
-      "category": "Desserts",
-      "description": {
-        "fr": "Grand cookie moelleux aux pépites de chocolat et éclats de noisettes, cuit à la commande.",
-        "en": "Large soft cookie with chocolate chips and hazelnut pieces, baked to order."
-      },
-      "calories": 350,
-      "price": 3.5,
-      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "gluten",
-        "lactose",
-        "noix",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "shared-001",
-      "name": {
-        "fr": "Bucket Nuggets 20 pcs",
-        "en": "20 pc Nuggets Bucket"
-      },
-      "category": "Shared",
-      "description": {
-        "fr": "20 nuggets de poulet dorés et croustillants à partager, avec 4 sauces de votre choix.",
-        "en": "20 golden crispy chicken nuggets to share, with 4 dipping sauces of your choice."
-      },
-      "calories": 960,
-      "price": 16.9,
-      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80",
-      "tags": [
-        "poulet",
-        "gluten"
-      ]
-    },
-    {
-      "id": "shared-002",
-      "name": {
-        "fr": "Plateau Frites XXL",
-        "en": "XXL Fries Platter"
-      },
-      "category": "Shared",
-      "description": {
-        "fr": "Grande portion de frites dorées à partager, avec 2 sauces maison au choix.",
-        "en": "Large portion of golden fries to share, with 2 homemade sauces of your choice."
-      },
-      "calories": 820,
-      "price": 7.9,
-      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "vegan",
-        "sans-lactose",
-        "sans-viande",
-        "gluten"
-      ]
-    },
-    {
-      "id": "shared-003",
-      "name": {
-        "fr": "Cheese Frites à Partager",
-        "en": "Shared Cheese Fries"
-      },
-      "category": "Shared",
-      "description": {
-        "fr": "Grande portion de frites nappées de sauce cheddar fondu et jalapeños marinés. À partager (ou pas).",
-        "en": "Large portion of fries smothered in melted cheddar sauce and pickled jalapeños. To share (or not)."
-      },
-      "calories": 950,
-      "price": 9.5,
-      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
-      "tags": [
-        "végétarien",
-        "fromage",
-        "lactose",
-        "gluten",
-        "sans-viande"
-      ]
-    },
-    {
-      "id": "shared-004",
-      "name": {
-        "fr": "Planche Apéro Burger",
-        "en": "Burger Sharing Board"
-      },
-      "category": "Shared",
-      "description": {
-        "fr": "4 mini burgers assortis (Classic, Crispy, Veggie, Bacon), 2 portions de frites et 2 sauces maison. Idéal pour 2 personnes.",
-        "en": "4 assorted mini burgers (Classic, Crispy, Veggie, Bacon), 2 portions of fries and 2 homemade sauces. Perfect for 2."
-      },
-      "calories": 1600,
-      "price": 22.9,
-      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
-      "tags": [
-        "boeuf",
-        "poulet",
-        "bacon",
-        "porc",
-        "fromage",
-        "gluten",
-        "lactose"
-      ]
-    }
-  ]
 }

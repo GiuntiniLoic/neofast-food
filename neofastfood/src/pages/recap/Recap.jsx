@@ -8,6 +8,7 @@ import { getLineDetail, localize } from '../../utils/cartLine';
 import ChevaletPrompt from '../../components/order/ChevaletPrompt';
 import OrderTypePrompt from '../../components/order/OrderTypePrompt';
 import './Recap.css';
+import { trackRemovedItem } from '../../utils/tracker';
 
 /** One payment choice. Both lead to the same "thank you" page (mock). */
 function PaymentOption({ variant, icon, title, details, hint, disabled, onClick }) {
@@ -101,7 +102,10 @@ export default function Recap() {
                       <button
                         type="button"
                         className="recap__stepper-btn"
-                        onClick={() => updateQuantity(line.key, -1)}
+                        onClick={() => {
+                          if (line.quantity === 1) trackRemovedItem(line);
+                          updateQuantity(line.key, -1);
+                        }}
                         aria-label={t('popupDecrease')}
                       >
                         −
@@ -119,7 +123,7 @@ export default function Recap() {
                     <button
                       type="button"
                       className="recap__remove"
-                      onClick={() => removeLine(line.key)}
+                      onClick={() => { trackRemovedItem(line); removeLine(line.key); }}
                     >
                       {t('recapRemove')}
                     </button>

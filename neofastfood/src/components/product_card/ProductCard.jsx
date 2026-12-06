@@ -6,8 +6,8 @@ import DietaryBadges from '../dietary_badges/DietaryBadges';
 import './ProductCard.css';
 
 const LABELS = {
-  fr: { see: 'Voir', add: 'Ajouter au panier :' },
-  en: { see: 'See', add: 'Add to cart:' },
+  fr: { see: 'Voir', add: 'Ajouter au panier :', recommended: 'Recommandé' },
+  en: { see: 'See', add: 'Add to cart:', recommended: 'Recommended' },
 };
 
 /**
@@ -24,7 +24,15 @@ const LABELS = {
  *   onOpen       – () => void  open the details popup
  *   onAdded      – (item) => void  optional, after a quick add (e.g. a toast)
  */
-export default function ProductCard({ item, mode, menuOptions, lang = 'fr', onOpen, onAdded }) {
+export default function ProductCard({
+  item,
+  mode,
+  menuOptions,
+  lang = 'fr',
+  isRecommended = false,
+  onOpen,
+  onAdded,
+}) {
   const { quantity, add, remove } = useCartItem(item, mode, menuOptions);
   const name = item.name[lang] ?? item.name.fr;
   const description = item.description[lang] ?? item.description.fr;
@@ -39,13 +47,18 @@ export default function ProductCard({ item, mode, menuOptions, lang = 'fr', onOp
     <article className={`product-card${quantity > 0 ? ' product-card--in-cart' : ''}`}>
       <DietaryBadges item={item} />
       <button type="button" className="product-card__open" onClick={onOpen} aria-label={`${l.see} ${name}`}>
-        <img
-          className="product-card__img"
-          src={item.image}
-          alt=""
-          loading="lazy"
-          onError={(e) => { e.currentTarget.style.visibility = 'hidden'; }}
-        />
+        <div className="product-card__img-wrapper">
+          <img
+            className="product-card__img"
+            src={item.image}
+            alt=""
+            loading="lazy"
+            onError={(e) => { e.currentTarget.style.visibility = 'hidden'; }}
+          />
+          {isRecommended && (
+            <span className="product-card__badge">{l.recommended}</span>
+          )}
+        </div>
         <span className="product-card__name">{name}</span>
         <span className="product-card__desc">{description}</span>
       </button>
