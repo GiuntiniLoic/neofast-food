@@ -7,6 +7,8 @@ const STORAGE_KEY = 'neofastfood.order.v1';
 const EMPTY_STATE = {
   mode: 'solo',
   profileIds: [],
+  paidUnitIds: [],
+  paymentCount: 0,
   orderType: null,
   groupPromptShown: false,
   groupPromptOpen: false,
@@ -21,6 +23,8 @@ function loadState() {
     return {
       mode: parsed.mode,
       profileIds: parsed.profileIds.filter((id) => findProfile(id)),
+      paidUnitIds: Array.isArray(parsed.paidUnitIds) ? parsed.paidUnitIds : [],
+      paymentCount: Number.isInteger(parsed.paymentCount) ? parsed.paymentCount : 0,
       orderType:
         parsed.orderType === 'takeaway' || parsed.orderType === 'onsite'
           ? parsed.orderType
@@ -64,8 +68,8 @@ export default function OrderModeProvider({ children }) {
       if (fresh.length === 0) return;
       scannedRef.current = [...scannedRef.current, ...fresh.map((p) => p.id)];
       addLines(fresh.flatMap((profile) => buildProfileLines(profile, items)));
-      setState((previous) => ({
-        ...previous,
+      setState((prev) => ({
+        ...prev,
         mode: 'group',
         profileIds: scannedRef.current,
       }));
@@ -73,6 +77,16 @@ export default function OrderModeProvider({ children }) {
     [addLines],
   );
 
+  /** Mark units as paid (call it once a payment succeeds). */
+  const payUnits = useCallback((unitIds) => {
+    setState((prev) => ({
+      ...prev,
+      paidUnitIds: [...new Set([...prev.paidUnitIds, ...unitIds])],
+      paymentCount: prev.paymentCount + 1,
+    }));
+  }, []);
+
+  /** Back to a fresh solo order: no profile, empty cart, nothing paid. */
   /** Switch layouts while keeping the existing basket and without adding profiles. */
   const switchToGroup = useCallback(() => {
     scannedRef.current = [];
@@ -118,6 +132,9 @@ export default function OrderModeProvider({ children }) {
       orderType: state.orderType,
       setOrderType,
       profiles: state.profileIds.map(findProfile).filter(Boolean),
+      paidUnitIds: state.paidUnitIds,
+      paymentCount: state.paymentCount,
+      payUnits,
       addProfiles,
       switchToGroup,
       groupPromptShown: state.groupPromptShown,
@@ -128,6 +145,7 @@ export default function OrderModeProvider({ children }) {
     }),
     [
       state,
+      payUnits,
       setOrderType,
       addProfiles,
       switchToGroup,
