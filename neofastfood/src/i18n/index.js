@@ -68,6 +68,7 @@ const resources = {
       groupOwner: 'Groupe',
       groupEmpty: 'Aucun article pour le moment.',
       groupRecoTitle: 'Pour compléter votre commande',
+      recommendedBadge: 'Recommandé',
     },
   },
   en: {
@@ -134,6 +135,7 @@ const resources = {
       groupOwner: 'Group',
       groupEmpty: 'No items yet.',
       groupRecoTitle: 'To complete your order',
+      recommendedBadge: 'Recommended',
     },
   },
 };

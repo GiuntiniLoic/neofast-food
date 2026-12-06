@@ -1,3 +1,5 @@
+import { resetRecommendations } from './globalRecommendations';
+
 /** Event tag constants */
 export const TrackTag = Object.freeze({
   Clicked:  'CLICKED',
@@ -43,7 +45,8 @@ export function getLog() {
   return [...trackLog];
 }
 
-/** Resets the log at the end of an order session. */
+/** Resets the log and recommendations at the end of an order session. */
 export function clearLog() {
   trackLog = [];
+  resetRecommendations();
 }
