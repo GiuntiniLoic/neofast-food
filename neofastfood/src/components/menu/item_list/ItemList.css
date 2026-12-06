@@ -50,6 +50,61 @@
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
 }
 
+.item-slot:hover {
+  /* transform: translateY(-2px); */
+  box-shadow: 0 4px 14px rgba(0,0,0,0.13);
+}
+
+.item-slot:active {
+  transform: translateY(2px);
+}
+
+/* Image area */
+.item-slot__img-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.item-slot__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  background: #eee;
+}
+
+.item-slot__badge {
+  position: absolute;
+  top: 0.35rem;
+  left: 0.35rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 1rem;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-family: var(--font-ui);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+
+/* Text area */
+.item-slot__body {
+  padding: var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  flex: 1;
+}
+
+.item-slot__name {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
 .item-list__track .product-card__name {
   font-size: 0.82rem;
   line-height: 1.2;

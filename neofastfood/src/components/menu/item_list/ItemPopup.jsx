@@ -4,6 +4,7 @@ import { useCart } from '../../../context/useCart';
 import { formatPrice } from '../../../utils/formatPrice';
 import './ItemPopup.css';
 import { getUnitPriceCents, buildCartLine } from '../../../utils/cartLine';
+import { trackAddedItem } from '../../../utils/tracker';
 
 const MIN_QUANTITY = 1;
 const MAX_QUANTITY = 20;
@@ -80,6 +81,7 @@ export default function ItemPopup({
     const drink = isMenu ? menuOptions.drinks.find((o) => o.id === drinkId) : null;
 
     addLine(buildCartLine({ item, mode, side, drink, quantity }));
+    trackAddedItem(item, { quantity, mode });
     onClose();
   };
 

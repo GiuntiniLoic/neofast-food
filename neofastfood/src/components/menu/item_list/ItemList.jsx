@@ -1,31 +1,47 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import './ItemList.css';
 import ProductCard from '../../product_card/ProductCard';
 import ItemPopup from './ItemPopup';
+import { trackAddedItem, trackClickedItem } from '../../../utils/tracker';
+import {
+  scoreItemByTags,
+  sortItemsByRecommendedTags,
+  useRecommendedTags,
+} from '../../../utils/globalRecommendations';
 
 /**
  * ItemList — dumb display component, knows nothing about categories or the JSON file.
  *
  * Props:
- *   items    – array of item objects to display (filtered by parent)
- *   title    – section heading string
- *   subtitle – optional sub-heading string
- *   defaultMode - 'menu' | 'single'
+ *   items           – array of item objects to display (filtered by parent)
+ *   title           – section heading string
+ *   subtitle        – optional sub-heading string
+ *   menuOptions     – { sides, drinks }
+ *   defaultMode     – 'menu' | 'single'
+ *   recommendedTags – optional override tags (defaults to globalRecommendations)
  */
-// signature
 export default function ItemList({
   items = [],
   title,
   subtitle,
   menuOptions,
   defaultMode = 'single',
+  recommendedTags: propRecommendedTags,
 }) {
   const [selected, setSelected] = useState(null);
   const { i18n } = useTranslation();
   const lang = i18n.language;
 
-  if (items.length === 0) {
+  const globalTags = useRecommendedTags();
+  const activeTags = propRecommendedTags ?? globalTags;
+
+  const orderedItems = useMemo(
+    () => sortItemsByRecommendedTags(items, activeTags),
+    [items, activeTags],
+  );
+
+  if (orderedItems.length === 0) {
     return (
       <section className="item-list">
         {title && (
@@ -52,14 +68,16 @@ export default function ItemList({
         )}
 
         <div className="item-list__track">
-          {items.map((item) => (
+          {orderedItems.map((item) => (
             <ProductCard
               key={item.id}
               item={item}
               mode={defaultMode}
               menuOptions={menuOptions}
               lang={lang}
-              onOpen={() => setSelected(item)}
+              isRecommended={scoreItemByTags(item, activeTags) > 0}
+              onOpen={() => { trackClickedItem(item); setSelected(item); }}
+              onAdded={(addedItem) => trackAddedItem(addedItem, { mode: defaultMode })}
             />
           ))}
         </div>

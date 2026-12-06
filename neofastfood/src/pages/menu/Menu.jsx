@@ -15,6 +15,7 @@ import {
   getGroupOrderTriggerCategory,
   getRecommendations,
 } from '../../utils/recommendations';
+import { trackCheckedCategory } from '../../utils/tracker';
 
 /* ── Helpers ──────────────────────────────────────────────────────────── */
 const FEATURED_IDS = ['burger-001', 'burger-002', 'burger-003', 'burger-005', 'burger-010', 'burger-016'];
@@ -111,7 +112,7 @@ export default function Menu() {
       <ScrollingMenu
         categories={categories}
         active={activeCategory}
-        onSelect={setActiveCategory}
+        onSelect={(id) => { setActiveCategory(id); trackCheckedCategory(id); }}
       />
 
       {/* ── Content ────────────────────────────────────── */}
