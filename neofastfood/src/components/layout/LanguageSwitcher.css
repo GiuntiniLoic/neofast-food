@@ -1,0 +1,99 @@
+.language-switcher__trigger {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.language-switcher__trigger:hover {
+  color: var(--color-primary);
+}
+
+.language-switcher__trigger:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.language-switcher__overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.language-switcher__dialog {
+  position: relative;
+  width: min(100%, 24rem);
+  padding: var(--space-xl) var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.language-switcher__close {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.language-switcher__title {
+  margin: 0 2rem var(--space-lg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.language-switcher__options {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-lg);
+}
+
+.language-switcher__option {
+  display: flex;
+  min-width: 7rem;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.language-switcher__option--active {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.language-switcher__flag {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.language-switcher__close:focus-visible,
+.language-switcher__option:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}

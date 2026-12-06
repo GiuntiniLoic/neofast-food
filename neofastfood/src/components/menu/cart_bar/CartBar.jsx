@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router';
 import { useCart } from '../../../context/useCart';
 import { formatPrice } from '../../../utils/formatPrice';
 import { getLineDetail, localize } from '../../../utils/cartLine';
+import LanguageSwitcher from '../../layout/LanguageSwitcher';
 import './CartBar.css';
 import { useOrderMode } from '../../../context/useOrderMode';
 
@@ -53,7 +54,7 @@ export default function CartBar() {
       </button>
 
       <div className="cart-bar__footer">
-        <span>{t('currentLanguage')}</span>
+        <LanguageSwitcher />
         <span>{t('securePayment')}</span>
       </div>
     </aside>
