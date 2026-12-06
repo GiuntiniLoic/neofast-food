@@ -1,0 +1,193 @@
+/* ── Fixed header ───────────────────────────────────────────── */
+.phone-catalogue__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 20px 4px;
+}
+
+.phone-catalogue__restaurant {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 13px;
+  text-align: left;
+  background: var(--phone-surface);
+  border: 1px solid var(--phone-line);
+  border-radius: var(--phone-radius);
+}
+
+.phone-catalogue__pin {
+  display: flex;
+  color: var(--phone-red);
+}
+
+.phone-catalogue__restaurant-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 10px;
+  line-height: 12px;
+  color: var(--phone-muted);
+}
+
+.phone-catalogue__restaurant-text strong {
+  font-size: 13px;
+  line-height: 16px;
+  color: var(--phone-ink);
+}
+
+/* ── Welcome ────────────────────────────────────────────────── */
+.phone-catalogue__welcome {
+  padding: 12px 20px 14px;
+}
+
+.phone-catalogue__welcome h1 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 29px;
+}
+
+.phone-catalogue__welcome p {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--phone-muted);
+  white-space: pre;
+}
+
+/* ── Offer of the moment ────────────────────────────────────── */
+.phone-catalogue__offer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px 16px 16px 20px;
+  background: var(--phone-yellow);
+}
+
+.phone-catalogue__offer-text h2 {
+  margin-top: 6px;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 25px;
+}
+
+.phone-catalogue__offer-detail {
+  margin-top: 6px;
+  font-size: 12px;
+}
+
+.phone-catalogue__offer-btn {
+  margin-top: 8px;
+  height: 31px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffffff;
+  background: var(--phone-ink);
+  border-radius: 3px;
+  white-space: pre;
+}
+
+.phone-catalogue__offer-img {
+  width: 140px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: var(--phone-radius);
+}
+
+/* ── Category tabs (kiosk ScrollingMenu, restyled like the Figma) ── */
+.phone-catalogue__tabs {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  border-bottom: 1px solid var(--phone-line);
+}
+
+.phone-catalogue__tabs .scrolling-menu__track {
+  background: var(--phone-surface);
+}
+
+/* Width follows the label (the kiosk uses fixed-width tabs) */
+.phone-catalogue__tabs .scrolling-menu__tab {
+  flex: 0 0 auto;
+  width: auto;
+  height: 44px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--phone-ink);
+  border-radius: 0;
+}
+
+.phone-catalogue__tabs .scrolling-menu__tab--active {
+  color: #ffffff;
+  background: var(--phone-red);
+}
+
+/* ── Products ───────────────────────────────────────────────── */
+.phone-catalogue__products {
+  padding: 18px 20px 20px;
+}
+
+.phone-catalogue__products > h2 {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.phone-catalogue__products > p {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--phone-muted);
+}
+
+.phone-catalogue__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  margin-top: 12px;
+}
+
+/* ── « Added to cart » toast ────────────────────────────────── */
+.phone-catalogue__toast {
+  position: absolute;
+  left: 50%;
+  bottom: 120px;
+  z-index: 5;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  background: var(--phone-ink);
+  border-radius: 20px;
+  transform: translateX(-50%);
+  animation: phone-toast-in 180ms ease;
+}
+
+@keyframes phone-toast-in {
+  from { opacity: 0; transform: translate(-50%, 8px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* ── Cart summary footer (shared look with the confirmation page) ── */
+.phone-cart-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.phone-cart-summary__label {
+  font-size: 12px;
+  color: var(--phone-muted);
+  white-space: pre;
+}
+
+.phone-cart-summary__total {
+  margin-top: 2px;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 27px;
+}

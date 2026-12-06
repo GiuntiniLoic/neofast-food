@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import './ItemList.css';
-import ItemSlot from './ItemSlot';
+import ProductCard from '../../product_card/ProductCard';
 import ItemPopup from './ItemPopup';
 
 /**
@@ -53,11 +53,13 @@ export default function ItemList({
 
         <div className="item-list__track">
           {items.map((item) => (
-            <ItemSlot
+            <ProductCard
               key={item.id}
               item={item}
-              defaultMode={defaultMode}
-              onClick={() => setSelected(item)}
+              mode={defaultMode}
+              menuOptions={menuOptions}
+              lang={lang}
+              onOpen={() => setSelected(item)}
             />
           ))}
         </div>

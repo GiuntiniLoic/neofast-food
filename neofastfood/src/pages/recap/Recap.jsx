@@ -1,9 +1,13 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router';
 import { useCart } from '../../context/useCart';
 import { useOrderMode } from '../../context/useOrderMode';
 import { formatPrice } from '../../utils/formatPrice';
 import { getLineDetail, localize } from '../../utils/cartLine';
+import { useOrderMode } from '../../context/useOrderMode';
+import ChevaletPrompt from '../../components/order/ChevaletPrompt';
+import OrderTypePrompt from '../../components/order/OrderTypePrompt';
 import './Recap.css';
 
 /** One payment choice. Both lead to the same "thank you" page (mock). */
@@ -32,10 +36,19 @@ export default function Recap() {
   const { lines, totalCents, updateQuantity, removeLine } = useCart();
   const { mode, isGroup } = useOrderMode();
   
+  const { orderType, setOrderType } = useOrderMode();
   const lang = i18n.language;
   const isEmpty = lines.length === 0;
+  const [selectedPayment, setSelectedPayment] = useState(null);
+  const [isOrderTypePromptOpen, setIsOrderTypePromptOpen] = useState(false);
 
-  const goToThanks = () => navigate('/thanks');
+  const choosePayment = (payment) => {
+    if (orderType === 'onsite') {
+      setSelectedPayment(payment);
+      return;
+    }
+    navigate('/thanks');
+  };
 
   const goToPaymentChoice = () => navigate('/paymentChoice');
 
@@ -48,7 +61,15 @@ export default function Recap() {
       <header className="recap__banner">
         <div className="recap__banner-top">
           <span>{t('recapBanner')}</span>
-          <span className="recap__banner-place">{t('recapOnSite')}</span>
+          <button
+            type="button"
+            className="recap__banner-place"
+            onClick={() => setIsOrderTypePromptOpen(true)}
+          >
+            {orderType === 'onsite'
+              ? t('orderTypeOnsite')
+              : t('orderTypeTakeaway')}
+          </button>
         </div>
         <h1 className="recap__banner-title">{t('recapTitle')}</h1>
       </header>
@@ -176,6 +197,24 @@ export default function Recap() {
         </button>
         <p className="recap__help">{t('recapHelp')}</p>
       </div>
+
+      {selectedPayment && (
+        <ChevaletPrompt
+          onCancel={() => setSelectedPayment(null)}
+          onPay={() => navigate('/thanks')}
+        />
+      )}
+
+      {isOrderTypePromptOpen && (
+        <OrderTypePrompt
+          orderType={orderType}
+          onSelect={(value) => {
+            setOrderType(value);
+            setIsOrderTypePromptOpen(false);
+          }}
+          onDismiss={() => setIsOrderTypePromptOpen(false)}
+        />
+      )}
 
     </main>
   );
