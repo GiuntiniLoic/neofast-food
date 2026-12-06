@@ -1,12 +1,25 @@
 {
   "menuOptions": {
-    "sides": ["snack-002", "snack-003"],
-    "drinks": ["drink-001", "drink-002", "drink-003", "drink-004", "drink-010", "drink-011"]
+    "sides": [
+      "snack-002",
+      "snack-003"
+    ],
+    "drinks": [
+      "drink-001",
+      "drink-002",
+      "drink-003",
+      "drink-004",
+      "drink-010",
+      "drink-011"
+    ]
   },
   "items": [
     {
       "id": "burger-001",
-      "name": { "fr": "Le Classic", "en": "The Classic" },
+      "name": {
+        "fr": "Le Classic",
+        "en": "The Classic"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -16,12 +29,20 @@
       "calories": 620,
       "price": 6.9,
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
-      "tags": ["boeuf", "cheddar", "gluten", "lactose"],
+      "tags": [
+        "boeuf",
+        "cheddar",
+        "gluten",
+        "lactose"
+      ],
       "menuPrice": 9.9
     },
     {
       "id": "burger-002",
-      "name": { "fr": "Le Double Stack", "en": "The Double Stack" },
+      "name": {
+        "fr": "Le Double Stack",
+        "en": "The Double Stack"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -30,13 +51,22 @@
       },
       "calories": 920,
       "price": 9.9,
-      "image": "https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=600&q=80",
-      "tags": ["boeuf", "cheddar", "gluten", "lactose", "XXL"],
+      "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "cheddar",
+        "gluten",
+        "lactose",
+        "XXL"
+      ],
       "menuPrice": 12.9
     },
     {
       "id": "burger-003",
-      "name": { "fr": "Le Crispy", "en": "The Crispy" },
+      "name": {
+        "fr": "Le Crispy",
+        "en": "The Crispy"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -46,12 +76,19 @@
       "calories": 590,
       "price": 7.5,
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600&q=80",
-      "tags": ["poulet", "gluten", "lactose"],
+      "tags": [
+        "poulet",
+        "gluten",
+        "lactose"
+      ],
       "menuPrice": 10.5
     },
     {
       "id": "burger-004",
-      "name": { "fr": "Le Bacon Lovers", "en": "The Bacon Lovers" },
+      "name": {
+        "fr": "Le Bacon Lovers",
+        "en": "The Bacon Lovers"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -60,13 +97,23 @@
       },
       "calories": 780,
       "price": 8.9,
-      "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600&q=80",
-      "tags": ["boeuf", "bacon", "porc", "cheddar", "gluten", "lactose"],
+      "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "bacon",
+        "porc",
+        "cheddar",
+        "gluten",
+        "lactose"
+      ],
       "menuPrice": 11.9
     },
     {
       "id": "burger-005",
-      "name": { "fr": "Le Veggie", "en": "The Veggie" },
+      "name": {
+        "fr": "Le Veggie",
+        "en": "The Veggie"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -76,12 +123,20 @@
       "calories": 430,
       "price": 7.9,
       "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=80",
-      "tags": ["végétarien", "sans-viande", "gluten", "lactose"],
+      "tags": [
+        "végétarien",
+        "sans-viande",
+        "gluten",
+        "lactose"
+      ],
       "menuPrice": 10.9
     },
     {
       "id": "burger-006",
-      "name": { "fr": "Le Fish", "en": "The Fish" },
+      "name": {
+        "fr": "Le Fish",
+        "en": "The Fish"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -91,12 +146,20 @@
       "calories": 510,
       "price": 7.2,
       "image": "https://images.unsplash.com/photo-1512152272829-e3139592d56f?w=600&q=80",
-      "tags": ["poisson", "gluten", "lactose", "mollusques"],
+      "tags": [
+        "poisson",
+        "gluten",
+        "lactose",
+        "mollusques"
+      ],
       "menuPrice": 10.2
     },
     {
       "id": "burger-007",
-      "name": { "fr": "Le Raclette", "en": "The Raclette" },
+      "name": {
+        "fr": "Le Raclette",
+        "en": "The Raclette"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -105,13 +168,23 @@
       },
       "calories": 850,
       "price": 10.5,
-      "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&q=80",
-      "tags": ["boeuf", "porc", "fromage", "gluten", "lactose", "français"],
+      "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "porc",
+        "fromage",
+        "gluten",
+        "lactose",
+        "français"
+      ],
       "menuPrice": 13.5
     },
     {
       "id": "burger-008",
-      "name": { "fr": "Le Ibérico", "en": "The Iberico" },
+      "name": {
+        "fr": "Le Ibérico",
+        "en": "The Iberico"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -120,13 +193,23 @@
       },
       "calories": 790,
       "price": 11.9,
-      "image": "https://images.unsplash.com/photo-1603064752734-4c48eff53d05?w=600&q=80",
-      "tags": ["boeuf", "porc", "fromage", "gluten", "lactose", "espagnol"],
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "porc",
+        "fromage",
+        "gluten",
+        "lactose",
+        "espagnol"
+      ],
       "menuPrice": 14.9
     },
     {
       "id": "burger-009",
-      "name": { "fr": "Le Italiano", "en": "The Italiano" },
+      "name": {
+        "fr": "Le Italiano",
+        "en": "The Italiano"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -135,13 +218,23 @@
       },
       "calories": 820,
       "price": 11.2,
-      "image": "https://images.unsplash.com/photo-1610440042657-612c34d95e9f?w=600&q=80",
-      "tags": ["boeuf", "porc", "fromage", "gluten", "lactose", "italien"],
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "porc",
+        "fromage",
+        "gluten",
+        "lactose",
+        "italien"
+      ],
       "menuPrice": 14.2
     },
     {
       "id": "burger-010",
-      "name": { "fr": "Le Smash", "en": "The Smash" },
+      "name": {
+        "fr": "Le Smash",
+        "en": "The Smash"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -151,12 +244,21 @@
       "calories": 710,
       "price": 8.5,
       "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=600&q=80",
-      "tags": ["boeuf", "fromage", "gluten", "lactose", "smash"],
+      "tags": [
+        "boeuf",
+        "fromage",
+        "gluten",
+        "lactose",
+        "smash"
+      ],
       "menuPrice": 11.5
     },
     {
       "id": "burger-011",
-      "name": { "fr": "Le Mini Bite", "en": "The Mini Bite" },
+      "name": {
+        "fr": "Le Mini Bite",
+        "en": "The Mini Bite"
+      },
       "category": "Burgers",
       "description": {
         "fr": "Petit steak de bœuf haché, cheddar, cornichon et sauce moutarde-mayo sur un mini pain brioché. Idéal pour les petites faims.",
@@ -164,12 +266,21 @@
       },
       "calories": 340,
       "price": 6.5,
-      "image": "https://images.unsplash.com/photo-1549611016-3a70d82b5040?w=600&q=80",
-      "tags": ["boeuf", "cheddar", "gluten", "lactose", "petit"]
+      "image": "https://images.unsplash.com/photo-1550317138-10000687a72b?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "cheddar",
+        "gluten",
+        "lactose",
+        "petit"
+      ]
     },
     {
       "id": "burger-012",
-      "name": { "fr": "Le Big Smoke", "en": "The Big Smoke" },
+      "name": {
+        "fr": "Le Big Smoke",
+        "en": "The Big Smoke"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -178,13 +289,24 @@
       },
       "calories": 1150,
       "price": 13.5,
-      "image": "https://images.unsplash.com/photo-1713330801172-03f8d1c0dde7?w=600&q=80",
-      "tags": ["boeuf", "bacon", "porc", "fromage", "gluten", "lactose", "XXL"],
+      "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "bacon",
+        "porc",
+        "fromage",
+        "gluten",
+        "lactose",
+        "XXL"
+      ],
       "menuPrice": 16.5
     },
     {
       "id": "burger-013",
-      "name": { "fr": "Le Sans Fromage", "en": "The No Cheese" },
+      "name": {
+        "fr": "Le Sans Fromage",
+        "en": "The No Cheese"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -193,13 +315,20 @@
       },
       "calories": 520,
       "price": 6.2,
-      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&q=80",
-      "tags": ["boeuf", "sans-lactose", "gluten"],
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "sans-lactose",
+        "gluten"
+      ],
       "menuPrice": 9.2
     },
     {
       "id": "burger-014",
-      "name": { "fr": "Le Spicy Jalapeño", "en": "The Spicy Jalapeño" },
+      "name": {
+        "fr": "Le Spicy Jalapeño",
+        "en": "The Spicy Jalapeño"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -208,13 +337,22 @@
       },
       "calories": 690,
       "price": 8.9,
-      "image": "https://images.unsplash.com/photo-1757834787931-ddd70f3379a5?w=600&q=80",
-      "tags": ["boeuf", "fromage", "épicé", "gluten", "lactose"],
+      "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "fromage",
+        "épicé",
+        "gluten",
+        "lactose"
+      ],
       "menuPrice": 11.9
     },
     {
       "id": "burger-015",
-      "name": { "fr": "Le Poulet Délice", "en": "The Chicken Royale" },
+      "name": {
+        "fr": "Le Poulet Délice",
+        "en": "The Chicken Royale"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -224,12 +362,18 @@
       "calories": 540,
       "price": 7.5,
       "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600&q=80",
-      "tags": ["poulet", "gluten"],
+      "tags": [
+        "poulet",
+        "gluten"
+      ],
       "menuPrice": 10.5
     },
     {
       "id": "burger-016",
-      "name": { "fr": "Le Mushroom Swiss", "en": "The Mushroom Swiss" },
+      "name": {
+        "fr": "Le Mushroom Swiss",
+        "en": "The Mushroom Swiss"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -238,13 +382,21 @@
       },
       "calories": 740,
       "price": 9.5,
-      "image": "https://images.unsplash.com/photo-1776260486895-a35357e2505b?w=600&q=80",
-      "tags": ["boeuf", "fromage", "gluten", "lactose"],
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "fromage",
+        "gluten",
+        "lactose"
+      ],
       "menuPrice": 12.5
     },
     {
       "id": "burger-017",
-      "name": { "fr": "Le Vegan Smoky", "en": "The Vegan Smoky" },
+      "name": {
+        "fr": "Le Vegan Smoky",
+        "en": "The Vegan Smoky"
+      },
       "category": "Burgers",
       "isMenu": true,
       "description": {
@@ -254,12 +406,21 @@
       "calories": 490,
       "price": 9.9,
       "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=80",
-      "tags": ["vegan", "végétarien", "sans-lactose", "gluten", "sans-viande"],
+      "tags": [
+        "vegan",
+        "végétarien",
+        "sans-lactose",
+        "gluten",
+        "sans-viande"
+      ],
       "menuPrice": 12.9
     },
     {
       "id": "snack-001",
-      "name": { "fr": "Nuggets de Poulet (6 pcs)", "en": "Chicken Nuggets (6 pcs)" },
+      "name": {
+        "fr": "Nuggets de Poulet (6 pcs)",
+        "en": "Chicken Nuggets (6 pcs)"
+      },
       "category": "Snacks",
       "description": {
         "fr": "6 nuggets de poulet dorés et croustillants, servis avec une sauce au choix (BBQ, ketchup, mayo, curry).",
@@ -268,11 +429,17 @@
       "calories": 290,
       "price": 5.5,
       "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80",
-      "tags": ["poulet", "gluten"]
+      "tags": [
+        "poulet",
+        "gluten"
+      ]
     },
     {
       "id": "snack-002",
-      "name": { "fr": "Frites Moyennes", "en": "Medium Fries" },
+      "name": {
+        "fr": "Frites Moyennes",
+        "en": "Medium Fries"
+      },
       "category": "Snacks",
       "description": {
         "fr": "Frites de pommes de terre croustillantes, légèrement salées. Portion moyenne.",
@@ -281,11 +448,20 @@
       "calories": 340,
       "price": 3.5,
       "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-viande", "gluten"]
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-viande",
+        "gluten"
+      ]
     },
     {
       "id": "snack-003",
-      "name": { "fr": "Onion Rings", "en": "Onion Rings" },
+      "name": {
+        "fr": "Onion Rings",
+        "en": "Onion Rings"
+      },
       "category": "Snacks",
       "description": {
         "fr": "Rondelles d'oignon croustillantes enrobées d'une pâte légère dorée, servies avec sauce ranch.",
@@ -294,11 +470,18 @@
       "calories": 310,
       "price": 4,
       "image": "https://images.unsplash.com/photo-1639024471283-03518883512d?w=600&q=80",
-      "tags": ["végétarien", "gluten", "lactose"]
+      "tags": [
+        "végétarien",
+        "gluten",
+        "lactose"
+      ]
     },
     {
       "id": "snack-004",
-      "name": { "fr": "Hot Dog Chili", "en": "Chili Hot Dog" },
+      "name": {
+        "fr": "Hot Dog Chili",
+        "en": "Chili Hot Dog"
+      },
       "category": "Snacks",
       "description": {
         "fr": "Saucisse de bœuf grillée dans un pain moelleux, nappée de chili con carne maison, oignons et moutarde.",
@@ -307,11 +490,17 @@
       "calories": 480,
       "price": 7.5,
       "image": "https://images.unsplash.com/photo-1612392062798-a0074b98de88?w=600&q=80",
-      "tags": ["boeuf", "gluten"]
+      "tags": [
+        "boeuf",
+        "gluten"
+      ]
     },
     {
       "id": "snack-005",
-      "name": { "fr": "Wrap Poulet Grillé", "en": "Grilled Chicken Wrap" },
+      "name": {
+        "fr": "Wrap Poulet Grillé",
+        "en": "Grilled Chicken Wrap"
+      },
       "category": "Snacks",
       "description": {
         "fr": "Tortilla garnie de poulet grillé mariné, laitue, tomate, cheddar râpé et sauce caesar.",
@@ -320,11 +509,19 @@
       "calories": 420,
       "price": 8.9,
       "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80",
-      "tags": ["poulet", "fromage", "gluten", "lactose"]
+      "tags": [
+        "poulet",
+        "fromage",
+        "gluten",
+        "lactose"
+      ]
     },
     {
       "id": "drink-001",
-      "name": { "fr": "Coca-Cola 40 cl", "en": "Coca-Cola 40 cl" },
+      "name": {
+        "fr": "Coca-Cola 40 cl",
+        "en": "Coca-Cola 40 cl"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Le classique Coca-Cola en fontaine, servi avec de la glace.",
@@ -333,11 +530,20 @@
       "calories": 170,
       "price": 3,
       "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-gluten", "sans-viande"]
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-002",
-      "name": { "fr": "Coca-Cola Zero 40 cl", "en": "Coca-Cola Zero 40 cl" },
+      "name": {
+        "fr": "Coca-Cola Zero 40 cl",
+        "en": "Coca-Cola Zero 40 cl"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Coca-Cola sans sucres ni calories, servi en fontaine avec glace.",
@@ -346,11 +552,21 @@
       "calories": 0,
       "price": 3,
       "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-sucre", "sans-lactose", "sans-gluten", "sans-viande"]
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-sucre",
+        "sans-lactose",
+        "sans-gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-003",
-      "name": { "fr": "Sprite 40 cl", "en": "Sprite 40 cl" },
+      "name": {
+        "fr": "Sprite 40 cl",
+        "en": "Sprite 40 cl"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Boisson gazeuse citron-citron vert, rafraîchissante et pétillante.",
@@ -359,11 +575,20 @@
       "calories": 150,
       "price": 3,
       "image": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-gluten", "sans-viande"]
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-004",
-      "name": { "fr": "Fanta Orange 40 cl", "en": "Fanta Orange 40 cl" },
+      "name": {
+        "fr": "Fanta Orange 40 cl",
+        "en": "Fanta Orange 40 cl"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Boisson gazeuse à l'orange fruitée et sucrée.",
@@ -372,11 +597,20 @@
       "calories": 165,
       "price": 3,
       "image": "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-gluten", "sans-viande"]
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-005",
-      "name": { "fr": "Milkshake Vanille", "en": "Vanilla Milkshake" },
+      "name": {
+        "fr": "Milkshake Vanille",
+        "en": "Vanilla Milkshake"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Milkshake onctueux à la vanille Bourbon, préparé avec de la vraie crème glacée.",
@@ -384,12 +618,20 @@
       },
       "calories": 460,
       "price": 5.5,
-      "image": "https://images.unsplash.com/photo-1553787499-6f9133860278?w=600&q=80",
-      "tags": ["végétarien", "lactose", "gluten", "sans-viande"]
+      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "lactose",
+        "gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-006",
-      "name": { "fr": "Milkshake Chocolat", "en": "Chocolate Milkshake" },
+      "name": {
+        "fr": "Milkshake Chocolat",
+        "en": "Chocolate Milkshake"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Milkshake riche au chocolat belge, avec crème fouettée maison.",
@@ -397,12 +639,20 @@
       },
       "calories": 510,
       "price": 5.5,
-      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80",
-      "tags": ["végétarien", "lactose", "gluten", "sans-viande"]
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "lactose",
+        "gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-007",
-      "name": { "fr": "Milkshake Fraise", "en": "Strawberry Milkshake" },
+      "name": {
+        "fr": "Milkshake Fraise",
+        "en": "Strawberry Milkshake"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Milkshake fraise avec coulis de fraises fraîches et crème glacée maison.",
@@ -410,12 +660,20 @@
       },
       "calories": 440,
       "price": 5.5,
-      "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=600&q=80",
-      "tags": ["végétarien", "lactose", "gluten", "sans-viande"]
+      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "lactose",
+        "gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-008",
-      "name": { "fr": "Boba Thé au Lait Taro", "en": "Taro Milk Tea Boba" },
+      "name": {
+        "fr": "Boba Thé au Lait Taro",
+        "en": "Taro Milk Tea Boba"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Thé au lait de taro violet avec perles de tapioca moelleuses. Fraîcheur et originalité garanties.",
@@ -423,12 +681,20 @@
       },
       "calories": 390,
       "price": 6.5,
-      "image": "https://images.unsplash.com/photo-1763649157135-50beaa9d6289?w=600&q=80",
-      "tags": ["végétarien", "lactose", "sans-gluten", "sans-viande"]
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "lactose",
+        "sans-gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-009",
-      "name": { "fr": "Boba Matcha Latte", "en": "Matcha Latte Boba" },
+      "name": {
+        "fr": "Boba Matcha Latte",
+        "en": "Matcha Latte Boba"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Latte au matcha japonais avec perles de tapioca et lait d'avoine. Doux et rafraîchissant.",
@@ -437,11 +703,20 @@
       "calories": 350,
       "price": 6.5,
       "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-gluten", "sans-viande"]
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-010",
-      "name": { "fr": "Eau Evian 50 cl", "en": "Evian Water 50 cl" },
+      "name": {
+        "fr": "Eau Evian 50 cl",
+        "en": "Evian Water 50 cl"
+      },
       "category": "Drinks",
       "description": {
         "fr": "Eau minérale naturelle des Alpes françaises, en bouteille.",
@@ -450,11 +725,20 @@
       "calories": 0,
       "price": 2.5,
       "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-gluten", "sans-viande"]
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "drink-011",
-      "name": { "fr": "Red Bull 25 cl", "en": "Red Bull 25 cl" },
+      "name": {
+        "fr": "Red Bull 25 cl",
+        "en": "Red Bull 25 cl"
+      },
       "category": "Drinks",
       "description": {
         "fr": "La boisson énergisante Red Bull originale, pour te donner des ailes.",
@@ -463,11 +747,21 @@
       "calories": 110,
       "price": 3.5,
       "image": "https://images.unsplash.com/photo-1620338022022-c82ee8e5a6e9?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-gluten", "sans-viande", "caféine"]
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-gluten",
+        "sans-viande",
+        "caféine"
+      ]
     },
     {
       "id": "salad-001",
-      "name": { "fr": "Salade César au Poulet", "en": "Caesar Chicken Salad" },
+      "name": {
+        "fr": "Salade César au Poulet",
+        "en": "Caesar Chicken Salad"
+      },
       "category": "Salads",
       "description": {
         "fr": "Laitue romaine croquante, poulet grillé, copeaux de parmesan, croûtons maison et sauce césar authentique.",
@@ -476,13 +770,22 @@
       "calories": 390,
       "price": 10.9,
       "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
-      "tags": ["poulet", "fromage", "gluten", "lactose", "œuf"],
+      "tags": [
+        "poulet",
+        "fromage",
+        "gluten",
+        "lactose",
+        "œuf"
+      ],
       "isMenu": true,
       "menuPrice": 13.9
     },
     {
       "id": "salad-002",
-      "name": { "fr": "Salade Bowl Veggie", "en": "Veggie Bowl Salad" },
+      "name": {
+        "fr": "Salade Bowl Veggie",
+        "en": "Veggie Bowl Salad"
+      },
       "category": "Salads",
       "description": {
         "fr": "Quinoa, pois chiches rôtis, avocat, concombre, tomates cerises, edamame et vinaigrette citron-tahini.",
@@ -491,13 +794,23 @@
       "calories": 420,
       "price": 11.5,
       "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-gluten", "sans-viande", "sésame"],
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-gluten",
+        "sans-viande",
+        "sésame"
+      ],
       "isMenu": true,
       "menuPrice": 14.5
     },
     {
       "id": "salad-003",
-      "name": { "fr": "Salade Chèvre Chaud", "en": "Warm Goat Cheese Salad" },
+      "name": {
+        "fr": "Salade Chèvre Chaud",
+        "en": "Warm Goat Cheese Salad"
+      },
       "category": "Salads",
       "description": {
         "fr": "Mesclun de salade, toast de fromage de chèvre gratiné, noix, raisins secs, pomme et vinaigrette miel-moutarde.",
@@ -506,13 +819,22 @@
       "calories": 460,
       "price": 11.9,
       "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80",
-      "tags": ["végétarien", "fromage", "gluten", "lactose", "noix"],
+      "tags": [
+        "végétarien",
+        "fromage",
+        "gluten",
+        "lactose",
+        "noix"
+      ],
       "isMenu": true,
       "menuPrice": 14.9
     },
     {
       "id": "dessert-001",
-      "name": { "fr": "McFlurry Oréo", "en": "McFlurry Oreo" },
+      "name": {
+        "fr": "McFlurry Oréo",
+        "en": "McFlurry Oreo"
+      },
       "category": "Desserts",
       "description": {
         "fr": "Glace onctueuse à la vanille mélangée à des morceaux de biscuits Oréo croustillants. Inspiré du classique McDonald's.",
@@ -520,12 +842,21 @@
       },
       "calories": 510,
       "price": 4.5,
-      "image": "https://images.unsplash.com/photo-1641665271888-575e46923776?w=600&q=80",
-      "tags": ["végétarien", "lactose", "gluten", "sans-viande", "arachides"]
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "lactose",
+        "gluten",
+        "sans-viande",
+        "arachides"
+      ]
     },
     {
       "id": "dessert-002",
-      "name": { "fr": "Sundae Caramel Beurre Salé", "en": "Salted Caramel Sundae" },
+      "name": {
+        "fr": "Sundae Caramel Beurre Salé",
+        "en": "Salted Caramel Sundae"
+      },
       "category": "Desserts",
       "description": {
         "fr": "Coupe de glace vanille nappée de sauce caramel beurre salé breton maison.",
@@ -533,12 +864,20 @@
       },
       "calories": 380,
       "price": 3.9,
-      "image": "https://images.unsplash.com/photo-1594488506255-a8bbfdeedbaf?w=600&q=80",
-      "tags": ["végétarien", "lactose", "gluten", "sans-viande"]
+      "image": "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "lactose",
+        "gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "dessert-003",
-      "name": { "fr": "Brownie Fondant Chocolat", "en": "Fudgy Chocolate Brownie" },
+      "name": {
+        "fr": "Brownie Fondant Chocolat",
+        "en": "Fudgy Chocolate Brownie"
+      },
       "category": "Desserts",
       "description": {
         "fr": "Brownie au chocolat noir belge fondant, servi tiède avec une boule de glace vanille.",
@@ -547,11 +886,20 @@
       "calories": 490,
       "price": 5.5,
       "image": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=600&q=80",
-      "tags": ["végétarien", "lactose", "gluten", "sans-viande", "arachides"]
+      "tags": [
+        "végétarien",
+        "lactose",
+        "gluten",
+        "sans-viande",
+        "arachides"
+      ]
     },
     {
       "id": "dessert-004",
-      "name": { "fr": "Churros & Sauce Chocolat", "en": "Churros & Chocolate Sauce" },
+      "name": {
+        "fr": "Churros & Sauce Chocolat",
+        "en": "Churros & Chocolate Sauce"
+      },
       "category": "Desserts",
       "description": {
         "fr": "Churros croustillants saupoudrés de sucre à la cannelle, servis avec sauce chocolat noir.",
@@ -560,11 +908,19 @@
       "calories": 420,
       "price": 5,
       "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80",
-      "tags": ["végétarien", "gluten", "sans-viande", "lactose"]
+      "tags": [
+        "végétarien",
+        "gluten",
+        "sans-viande",
+        "lactose"
+      ]
     },
     {
       "id": "dessert-005",
-      "name": { "fr": "Cookie Choco-Noisette", "en": "Choco-Hazelnut Cookie" },
+      "name": {
+        "fr": "Cookie Choco-Noisette",
+        "en": "Choco-Hazelnut Cookie"
+      },
       "category": "Desserts",
       "description": {
         "fr": "Grand cookie moelleux aux pépites de chocolat et éclats de noisettes, cuit à la commande.",
@@ -572,12 +928,21 @@
       },
       "calories": 350,
       "price": 3.5,
-      "image": "https://images.unsplash.com/photo-1582981760753-b52aae38f237?w=600&q=80",
-      "tags": ["végétarien", "gluten", "lactose", "noix", "sans-viande"]
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "gluten",
+        "lactose",
+        "noix",
+        "sans-viande"
+      ]
     },
     {
       "id": "shared-001",
-      "name": { "fr": "Bucket Nuggets 20 pcs", "en": "20 pc Nuggets Bucket" },
+      "name": {
+        "fr": "Bucket Nuggets 20 pcs",
+        "en": "20 pc Nuggets Bucket"
+      },
       "category": "Shared",
       "description": {
         "fr": "20 nuggets de poulet dorés et croustillants à partager, avec 4 sauces de votre choix.",
@@ -585,12 +950,18 @@
       },
       "calories": 960,
       "price": 16.9,
-      "image": "https://images.unsplash.com/photo-1768204039907-77a974159ef0?w=600&q=80",
-      "tags": ["poulet", "gluten"]
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80",
+      "tags": [
+        "poulet",
+        "gluten"
+      ]
     },
     {
       "id": "shared-002",
-      "name": { "fr": "Plateau Frites XXL", "en": "XXL Fries Platter" },
+      "name": {
+        "fr": "Plateau Frites XXL",
+        "en": "XXL Fries Platter"
+      },
       "category": "Shared",
       "description": {
         "fr": "Grande portion de frites dorées à partager, avec 2 sauces maison au choix.",
@@ -598,12 +969,21 @@
       },
       "calories": 820,
       "price": 7.9,
-      "image": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=600&q=80",
-      "tags": ["végétarien", "vegan", "sans-lactose", "sans-viande", "gluten"]
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "vegan",
+        "sans-lactose",
+        "sans-viande",
+        "gluten"
+      ]
     },
     {
       "id": "shared-003",
-      "name": { "fr": "Cheese Frites à Partager", "en": "Shared Cheese Fries" },
+      "name": {
+        "fr": "Cheese Frites à Partager",
+        "en": "Shared Cheese Fries"
+      },
       "category": "Shared",
       "description": {
         "fr": "Grande portion de frites nappées de sauce cheddar fondu et jalapeños marinés. À partager (ou pas).",
@@ -611,12 +991,21 @@
       },
       "calories": 950,
       "price": 9.5,
-      "image": "https://images.unsplash.com/photo-1688978181542-87a886a16fbe?w=600&q=80",
-      "tags": ["végétarien", "fromage", "lactose", "gluten", "sans-viande"]
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80",
+      "tags": [
+        "végétarien",
+        "fromage",
+        "lactose",
+        "gluten",
+        "sans-viande"
+      ]
     },
     {
       "id": "shared-004",
-      "name": { "fr": "Planche Apéro Burger", "en": "Burger Sharing Board" },
+      "name": {
+        "fr": "Planche Apéro Burger",
+        "en": "Burger Sharing Board"
+      },
       "category": "Shared",
       "description": {
         "fr": "4 mini burgers assortis (Classic, Crispy, Veggie, Bacon), 2 portions de frites et 2 sauces maison. Idéal pour 2 personnes.",
@@ -624,8 +1013,16 @@
       },
       "calories": 1600,
       "price": 22.9,
-      "image": "https://images.unsplash.com/photo-1763689389824-dd2cea2e5772?w=600&q=80",
-      "tags": ["boeuf", "poulet", "bacon", "porc", "fromage", "gluten", "lactose"]
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
+      "tags": [
+        "boeuf",
+        "poulet",
+        "bacon",
+        "porc",
+        "fromage",
+        "gluten",
+        "lactose"
+      ]
     }
   ]
 }

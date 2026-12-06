@@ -1,0 +1,18 @@
+.dietary-badges {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dietary-badge {
+  display: block;
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.2));
+}
+
+.dietary-badges--popup .dietary-badge {
+  width: 42px;
+  height: 42px;
+}

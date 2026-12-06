@@ -2,6 +2,7 @@ import { formatPrice } from '../../utils/formatPrice';
 import { getUnitPriceCents } from '../../utils/cartLine';
 import { useCartItem } from '../../context/useCartItem';
 import QuantityStepper from '../quantity_stepper/QuantityStepper';
+import DietaryBadges from '../dietary_badges/DietaryBadges';
 import './ProductCard.css';
 
 const LABELS = {
@@ -36,6 +37,7 @@ export default function ProductCard({ item, mode, menuOptions, lang = 'fr', onOp
 
   return (
     <article className={`product-card${quantity > 0 ? ' product-card--in-cart' : ''}`}>
+      <DietaryBadges item={item} />
       <button type="button" className="product-card__open" onClick={onOpen} aria-label={`${l.see} ${name}`}>
         <img
           className="product-card__img"
