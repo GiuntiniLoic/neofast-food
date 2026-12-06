@@ -1,4 +1,4 @@
-﻿{
+{
     "menuOptions":  {
                         "sides":  [
                                       "snack-002",
@@ -23,7 +23,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf grillÃ©, cheddar fondu, laitue fraÃ®che, tomate, oignon, cornichons et sauce maison sur un pain briochÃ© grillÃ©.",
+                                          "fr":  "Steak de bœuf grillé, cheddar fondu, laitue fraîche, tomate, oignon, cornichons et sauce maison sur un pain brioché grillé.",
                                           "en":  "Grilled beef patty, melted cheddar, fresh lettuce, tomato, onion, pickles and house sauce on a toasted brioche bun."
                                       },
                       "calories":  620,
@@ -46,7 +46,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Double steak de bÅ“uf hachÃ©, double cheddar, sauce spÃ©ciale, oignons caramÃ©lisÃ©s et cornichons sur un pain sÃ©same.",
+                                          "fr":  "Double steak de bœuf haché, double cheddar, sauce spéciale, oignons caramélisés et cornichons sur un pain sésame.",
                                           "en":  "Double beef patty, double cheddar, special sauce, caramelized onions and pickles on a sesame bun."
                                       },
                       "calories":  920,
@@ -70,7 +70,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Filet de poulet croustillant frit, laitue iceberg, mayo maison et cornichons sur un pain briochÃ©.",
+                                          "fr":  "Filet de poulet croustillant frit, laitue iceberg, mayo maison et cornichons sur un pain brioché.",
                                           "en":  "Crispy fried chicken fillet, iceberg lettuce, homemade mayo and pickles on a brioche bun."
                                       },
                       "calories":  590,
@@ -92,7 +92,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf, trois tranches de bacon fumÃ© croustillant, cheddar, sauce barbecue fumÃ©e, tomate et laitue.",
+                                          "fr":  "Steak de bœuf, trois tranches de bacon fumé croustillant, cheddar, sauce barbecue fumée, tomate et laitue.",
                                           "en":  "Beef patty, three strips of crispy smoked bacon, cheddar, smoky BBQ sauce, tomato and lettuce."
                                       },
                       "calories":  780,
@@ -117,7 +117,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Galette vÃ©gÃ©tale aux pois chiches et lÃ©gumes, avocat Ã©crasÃ©, tomate, roquette et sauce yaourt citron sur pain complet.",
+                                          "fr":  "Galette végétale aux pois chiches et légumes, avocat écrasé, tomate, roquette et sauce yaourt citron sur pain complet.",
                                           "en":  "Chickpea and vegetable patty, smashed avocado, tomato, rocket and lemon yogurt sauce on wholegrain bun."
                                       },
                       "calories":  430,
@@ -125,7 +125,7 @@
                       "menuPrice":  10.90,
                       "image":  "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "sans-viande",
                                    "gluten",
                                    "lactose"
@@ -140,7 +140,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Filet de cabillaud panÃ© croustillant, sauce tartare maison, fromage fondu et salade sur un pain moelleux.",
+                                          "fr":  "Filet de cabillaud pané croustillant, sauce tartare maison, fromage fondu et salade sur un pain moelleux.",
                                           "en":  "Crispy breaded cod fillet, homemade tartar sauce, melted cheese and lettuce on a soft bun."
                                       },
                       "calories":  510,
@@ -163,7 +163,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf charolais, raclette fondue gÃ©nÃ©reuse, charcuterie de montagne, cornichons et moutarde Ã  l\u0027ancienne sur un pain briochÃ©.",
+                                          "fr":  "Steak de bœuf charolais, raclette fondue généreuse, charcuterie de montagne, cornichons et moutarde à l\u0027ancienne sur un pain brioché.",
                                           "en":  "Charolais beef patty, generous melted raclette cheese, mountain charcuterie, gherkins and wholegrain mustard on a brioche bun."
                                       },
                       "calories":  850,
@@ -176,20 +176,20 @@
                                    "fromage",
                                    "gluten",
                                    "lactose",
-                                   "franÃ§ais",
+                                   "français",
                                    "local"
                                ]
                   },
                   {
                       "id":  "burger-008",
                       "name":  {
-                                   "fr":  "Le IbÃ©rico",
+                                   "fr":  "Le Ibérico",
                                    "en":  "The Iberico"
                                },
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf, jambon ibÃ©rique Pata Negra, manchego fondu, tomate sÃ©chÃ©e, roquette et aioli Ã  l\u0027ail noir sur pain ciabatta grillÃ©.",
+                                          "fr":  "Steak de bœuf, jambon ibérique Pata Negra, manchego fondu, tomate séchée, roquette et aioli à l\u0027ail noir sur pain ciabatta grillé.",
                                           "en":  "Beef patty, Pata Negra Iberian ham, melted manchego, sundried tomato, rocket and black garlic aioli on toasted ciabatta."
                                       },
                       "calories":  790,
@@ -215,7 +215,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf, coppa et pancetta croustillante, mozzarella di bufala, pesto basilic maison, tomate fraÃ®che sur focaccia.",
+                                          "fr":  "Steak de bœuf, coppa et pancetta croustillante, mozzarella di bufala, pesto basilic maison, tomate fraîche sur focaccia.",
                                           "en":  "Beef patty, coppa and crispy pancetta, buffalo mozzarella, homemade basil pesto, fresh tomato on focaccia."
                                       },
                       "calories":  820,
@@ -241,7 +241,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Double galette de bÅ“uf smashÃ©e ultra-fine, double american cheese fondu, oignons frits, ketchup et moutarde sur un petit pain potato.",
+                                          "fr":  "Double galette de bœuf smashée ultra-fine, double american cheese fondu, oignons frits, ketchup et moutarde sur un petit pain potato.",
                                           "en":  "Double smashed ultra-thin beef patties, double melted American cheese, fried onions, ketchup and mustard on a potato bun."
                                       },
                       "calories":  710,
@@ -264,7 +264,7 @@
                                },
                       "category":  "Burgers",
                       "description":  {
-                                          "fr":  "Petit steak de bÅ“uf hachÃ©, cheddar, cornichon et sauce moutarde-mayo sur un mini pain briochÃ©. IdÃ©al pour les petites faims.",
+                                          "fr":  "Petit steak de bœuf haché, cheddar, cornichon et sauce moutarde-mayo sur un mini pain brioché. Idéal pour les petites faims.",
                                           "en":  "Small beef patty, cheddar, pickle and mustard-mayo sauce on a mini brioche bun. Perfect for small appetites."
                                       },
                       "calories":  340,
@@ -287,8 +287,8 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Triple steak de bÅ“uf, bacon fumÃ©, sauce BBQ fumÃ©e, cheddar triple, oignon frit croustillant et sauce spÃ©ciale â€” pour les trÃ¨s grandes faims.",
-                                          "en":  "Triple beef patty, smoked bacon, smoky BBQ sauce, triple cheddar, crispy fried onion and special sauce â€” for the seriously hungry."
+                                          "fr":  "Triple steak de bœuf, bacon fumé, sauce BBQ fumée, cheddar triple, oignon frit croustillant et sauce spéciale — pour les très grandes faims.",
+                                          "en":  "Triple beef patty, smoked bacon, smoky BBQ sauce, triple cheddar, crispy fried onion and special sauce — for the seriously hungry."
                                       },
                       "calories":  1150,
                       "price":  13.50,
@@ -313,7 +313,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf grillÃ©, laitue, tomate, oignon rouge, cornichons et sauce maison. ZÃ©ro fromage, 100% saveur.",
+                                          "fr":  "Steak de bœuf grillé, laitue, tomate, oignon rouge, cornichons et sauce maison. Zéro fromage, 100% saveur.",
                                           "en":  "Grilled beef patty, lettuce, tomato, red onion, pickles and house sauce. Zero cheese, 100% flavour."
                                       },
                       "calories":  520,
@@ -329,14 +329,14 @@
                   {
                       "id":  "burger-014",
                       "name":  {
-                                   "fr":  "Le Spicy JalapeÃ±o",
-                                   "en":  "The Spicy JalapeÃ±o"
+                                   "fr":  "Le Spicy Jalapeño",
+                                   "en":  "The Spicy Jalapeño"
                                },
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf, jalapeÃ±os marinÃ©s, sauce sriracha, pepper jack fondu, oignon rouge et guacamole sur un pain sÃ©same noir.",
-                                          "en":  "Beef patty, pickled jalapeÃ±os, sriracha sauce, melted pepper jack, red onion and guacamole on a black sesame bun."
+                                          "fr":  "Steak de bœuf, jalapeños marinés, sauce sriracha, pepper jack fondu, oignon rouge et guacamole sur un pain sésame noir.",
+                                          "en":  "Beef patty, pickled jalapeños, sriracha sauce, melted pepper jack, red onion and guacamole on a black sesame bun."
                                       },
                       "calories":  690,
                       "price":  8.90,
@@ -345,7 +345,7 @@
                       "tags":  [
                                    "boeuf",
                                    "fromage",
-                                   "Ã©picÃ©",
+                                   "épicé",
                                    "gluten",
                                    "lactose"
                                ]
@@ -353,13 +353,13 @@
                   {
                       "id":  "burger-015",
                       "name":  {
-                                   "fr":  "Le Poulet DÃ©lice",
+                                   "fr":  "Le Poulet Délice",
                                    "en":  "The Chicken Royale"
                                },
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Filet de poulet croustillant, laitue fraÃ®che et mayonnaise sur un pain sÃ©same moelleux. InspirÃ© du classique de Burger King.",
+                                          "fr":  "Filet de poulet croustillant, laitue fraîche et mayonnaise sur un pain sésame moelleux. Inspiré du classique de Burger King.",
                                           "en":  "Crispy chicken fillet, fresh lettuce and mayonnaise on a soft sesame bun. Inspired by the Burger King classic."
                                       },
                       "calories":  540,
@@ -380,8 +380,8 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf juteux, champignons sautÃ©s Ã  l\u0027ail et au beurre, gruyÃ¨re suisse fondu et sauce crÃ¨me sur un pain briochÃ©.",
-                                          "en":  "Juicy beef patty, mushrooms sautÃ©ed in garlic butter, melted Swiss gruyÃ¨re and cream sauce on a brioche bun."
+                                          "fr":  "Steak de bœuf juteux, champignons sautés à l\u0027ail et au beurre, gruyère suisse fondu et sauce crème sur un pain brioché.",
+                                          "en":  "Juicy beef patty, mushrooms sautéed in garlic butter, melted Swiss gruyère and cream sauce on a brioche bun."
                                       },
                       "calories":  740,
                       "price":  9.50,
@@ -403,7 +403,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Galette Beyond Meat, cheddar vÃ©gÃ©tal fondu, sauce BBQ vegan, laitue, tomate et oignon rouge. 100% vÃ©gÃ©tal.",
+                                          "fr":  "Galette Beyond Meat, cheddar végétal fondu, sauce BBQ vegan, laitue, tomate et oignon rouge. 100% végétal.",
                                           "en":  "Beyond Meat patty, melted vegan cheddar, vegan BBQ sauce, lettuce, tomato and red onion. 100% plant-based."
                                       },
                       "calories":  490,
@@ -412,7 +412,7 @@
                       "image":  "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600\u0026q=80",
                       "tags":  [
                                    "vegan",
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "sans-lactose",
                                    "gluten",
                                    "sans-viande"
@@ -427,7 +427,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf 100% halal certifiÃ©, cheddar fondu, laitue, tomate, oignon et sauce maison sur un pain briochÃ©. CertifiÃ© par l\u0027organisme Halal Quality Control.",
+                                          "fr":  "Steak de bœuf 100% halal certifié, cheddar fondu, laitue, tomate, oignon et sauce maison sur un pain brioché. Certifié par l\u0027organisme Halal Quality Control.",
                                           "en":  "Certified 100% halal beef patty, melted cheddar, lettuce, tomato, onion and house sauce on a brioche bun. Certified by Halal Quality Control."
                                       },
                       "calories":  615,
@@ -451,7 +451,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Filet de poulet halal croustillant, sauce piquante douce, laitue et tomate sur un pain de campagne grillÃ©. 100% certifiÃ© halal.",
+                                          "fr":  "Filet de poulet halal croustillant, sauce piquante douce, laitue et tomate sur un pain de campagne grillé. 100% certifié halal.",
                                           "en":  "Crispy halal chicken fillet, mild hot sauce, lettuce and tomato on a toasted country bread. 100% halal certified."
                                       },
                       "calories":  560,
@@ -467,13 +467,13 @@
                   {
                       "id":  "burger-020",
                       "name":  {
-                                   "fr":  "L\u0027AmÃ©ricain",
+                                   "fr":  "L\u0027Américain",
                                    "en":  "The American"
                                },
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Double steak de bÅ“uf bien gras, 4 tranches de bacon, sauce secrÃ¨te maison, oignons frits XXL, double cheddar et ketchup maison sur un pain briochÃ© gÃ©ant. Poids total : 450 g.",
+                                          "fr":  "Double steak de bœuf bien gras, 4 tranches de bacon, sauce secrète maison, oignons frits XXL, double cheddar et ketchup maison sur un pain brioché géant. Poids total : 450 g.",
                                           "en":  "Double fatty beef patty, 4 strips of bacon, secret house sauce, XXL fried onions, double cheddar and homemade ketchup on a giant brioche bun. Total weight: 1 lb."
                                       },
                       "calories":  1280,
@@ -488,7 +488,7 @@
                                    "gluten",
                                    "lactose",
                                    "XXL",
-                                   "amÃ©ricain"
+                                   "américain"
                                ]
                   },
                   {
@@ -500,8 +500,8 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Triple galette bÅ“uf charolais, cheddar coulant, bacon, sauce ranch, jalapeÃ±os, oignons frits, tomate et laitue. Un monstre Ã  1 400 kcal pour les vrais gourmands.",
-                                          "en":  "Triple Charolais beef patties, dripping cheddar, bacon, ranch sauce, jalapeÃ±os, fried onions, tomato and lettuce. A 1,400 kcal monster for the truly hungry."
+                                          "fr":  "Triple galette bœuf charolais, cheddar coulant, bacon, sauce ranch, jalapeños, oignons frits, tomate et laitue. Un monstre à 1 400 kcal pour les vrais gourmands.",
+                                          "en":  "Triple Charolais beef patties, dripping cheddar, bacon, ranch sauce, jalapeños, fried onions, tomato and lettuce. A 1,400 kcal monster for the truly hungry."
                                       },
                       "calories":  1400,
                       "price":  17.90,
@@ -515,8 +515,8 @@
                                    "gluten",
                                    "lactose",
                                    "XXL",
-                                   "amÃ©ricain",
-                                   "Ã©picÃ©"
+                                   "américain",
+                                   "épicé"
                                ]
                   },
                   {
@@ -528,7 +528,7 @@
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Steak de bÅ“uf charolais, escalope de foie gras poÃªlÃ©e, chutney de figues maison, roquette et fleur de sel sur un pain briochÃ© au beurre. La gastronomie franÃ§aise revisitÃ©e.",
+                                          "fr":  "Steak de bœuf charolais, escalope de foie gras poêlée, chutney de figues maison, roquette et fleur de sel sur un pain brioché au beurre. La gastronomie française revisitée.",
                                           "en":  "Charolais beef patty, pan-seared foie gras, homemade fig chutney, rocket and fleur de sel on a buttered brioche bun. French gastronomy reimagined."
                                       },
                       "calories":  920,
@@ -540,7 +540,7 @@
                                    "volaille",
                                    "gluten",
                                    "lactose",
-                                   "franÃ§ais",
+                                   "français",
                                    "local",
                                    "gastronomique"
                                ]
@@ -548,13 +548,13 @@
                   {
                       "id":  "burger-023",
                       "name":  {
-                                   "fr":  "Le Vegan DÃ©lice",
+                                   "fr":  "Le Vegan Délice",
                                    "en":  "The Vegan Delight"
                                },
                       "category":  "Burgers",
                       "isMenu":  true,
                       "description":  {
-                                          "fr":  "Galette de lentilles corail et betterave, hummus maison, Ã©pinards frais, tomate, oignon rouge marinÃ© et sauce tahini citronnÃ©e. Sans aucun produit animal.",
+                                          "fr":  "Galette de lentilles corail et betterave, hummus maison, épinards frais, tomate, oignon rouge mariné et sauce tahini citronnée. Sans aucun produit animal.",
                                           "en":  "Red lentil and beetroot patty, homemade hummus, fresh spinach, tomato, pickled red onion and lemon tahini sauce. Entirely plant-based."
                                       },
                       "calories":  390,
@@ -563,7 +563,7 @@
                       "image":  "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600\u0026q=80",
                       "tags":  [
                                    "vegan",
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "sans-lactose",
                                    "sans-gluten",
                                    "sans-viande"
@@ -577,7 +577,7 @@
                                },
                       "category":  "Snacks",
                       "description":  {
-                                          "fr":  "6 nuggets de poulet dorÃ©s et croustillants, servis avec une sauce au choix (BBQ, ketchup, mayo, curry).",
+                                          "fr":  "6 nuggets de poulet dorés et croustillants, servis avec une sauce au choix (BBQ, ketchup, mayo, curry).",
                                           "en":  "6 golden crispy chicken nuggets served with a dipping sauce of your choice (BBQ, ketchup, mayo, curry)."
                                       },
                       "calories":  290,
@@ -596,14 +596,14 @@
                                },
                       "category":  "Snacks",
                       "description":  {
-                                          "fr":  "Frites de pommes de terre croustillantes, lÃ©gÃ¨rement salÃ©es. Portion moyenne.",
+                                          "fr":  "Frites de pommes de terre croustillantes, légèrement salées. Portion moyenne.",
                                           "en":  "Crispy golden potato fries, lightly salted. Medium portion."
                                       },
                       "calories":  340,
                       "price":  3.50,
                       "image":  "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-viande",
@@ -618,14 +618,14 @@
                                },
                       "category":  "Snacks",
                       "description":  {
-                                          "fr":  "Rondelles d\u0027oignon croustillantes enrobÃ©es d\u0027une pÃ¢te lÃ©gÃ¨re dorÃ©e, servies avec sauce ranch.",
+                                          "fr":  "Rondelles d\u0027oignon croustillantes enrobées d\u0027une pâte légère dorée, servies avec sauce ranch.",
                                           "en":  "Crispy onion rings in a light golden batter, served with ranch sauce."
                                       },
                       "calories":  310,
                       "price":  4.00,
                       "image":  "https://images.unsplash.com/photo-1639024471283-03518883512d?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "gluten",
                                    "lactose"
                                ]
@@ -638,7 +638,7 @@
                                },
                       "category":  "Snacks",
                       "description":  {
-                                          "fr":  "Saucisse de bÅ“uf grillÃ©e dans un pain moelleux, nappÃ©e de chili con carne maison, oignons et moutarde.",
+                                          "fr":  "Saucisse de bœuf grillée dans un pain moelleux, nappée de chili con carne maison, oignons et moutarde.",
                                           "en":  "Grilled beef sausage in a soft bun, topped with homemade chili con carne, onions and mustard."
                                       },
                       "calories":  480,
@@ -652,12 +652,12 @@
                   {
                       "id":  "snack-005",
                       "name":  {
-                                   "fr":  "Wrap Poulet GrillÃ©",
+                                   "fr":  "Wrap Poulet Grillé",
                                    "en":  "Grilled Chicken Wrap"
                                },
                       "category":  "Snacks",
                       "description":  {
-                                          "fr":  "Tortilla garnie de poulet grillÃ© marinÃ©, laitue, tomate, cheddar rÃ¢pÃ© et sauce caesar.",
+                                          "fr":  "Tortilla garnie de poulet grillé mariné, laitue, tomate, cheddar râpé et sauce caesar.",
                                           "en":  "Tortilla filled with marinated grilled chicken, lettuce, tomato, grated cheddar and caesar sauce."
                                       },
                       "calories":  420,
@@ -678,14 +678,14 @@
                                },
                       "category":  "Snacks",
                       "description":  {
-                                          "fr":  "Grande portion de frites dorÃ©es croustillantes, lÃ©gÃ¨rement salÃ©es â€” la portion XXL comme aux Ã‰tats-Unis.",
-                                          "en":  "Large portion of golden crispy fries, lightly salted â€” the XXL size just like in the US."
+                                          "fr":  "Grande portion de frites dorées croustillantes, légèrement salées — la portion XXL comme aux États-Unis.",
+                                          "en":  "Large portion of golden crispy fries, lightly salted — the XXL size just like in the US."
                                       },
                       "calories":  490,
                       "price":  4.50,
                       "image":  "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-viande",
@@ -701,7 +701,7 @@
                                },
                       "category":  "Snacks",
                       "description":  {
-                                          "fr":  "6 nuggets de poulet 100% halal certifiÃ©, dorÃ©s et croustillants, servis avec sauce curry ou ketchup.",
+                                          "fr":  "6 nuggets de poulet 100% halal certifié, dorés et croustillants, servis avec sauce curry ou ketchup.",
                                           "en":  "6 crispy golden 100% certified halal chicken nuggets, served with curry or ketchup sauce."
                                       },
                       "calories":  290,
@@ -721,14 +721,14 @@
                                },
                       "category":  "Snacks",
                       "description":  {
-                                          "fr":  "Frites dorÃ©es nappÃ©es de sauce cheddar fondu bien grasse. Un classique indÃ©modable.",
+                                          "fr":  "Frites dorées nappées de sauce cheddar fondu bien grasse. Un classique indémodable.",
                                           "en":  "Golden fries smothered in rich melted cheddar sauce. A timeless greasy classic."
                                       },
                       "calories":  540,
                       "price":  5.50,
                       "image":  "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "fromage",
                                    "lactose",
                                    "gluten",
@@ -750,7 +750,7 @@
                       "price":  3.00,
                       "image":  "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
@@ -772,7 +772,7 @@
                       "price":  3.00,
                       "image":  "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-sucre",
                                    "sans-lactose",
@@ -788,14 +788,14 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "Boisson gazeuse citron-citron vert, rafraÃ®chissante et pÃ©tillante.",
+                                          "fr":  "Boisson gazeuse citron-citron vert, rafraîchissante et pétillante.",
                                           "en":  "Refreshing lemon-lime sparkling drink, light and fizzy."
                                       },
                       "calories":  150,
                       "price":  3.00,
                       "image":  "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
@@ -810,14 +810,14 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "Boisson gazeuse Ã  l\u0027orange fruitÃ©e et sucrÃ©e.",
+                                          "fr":  "Boisson gazeuse à l\u0027orange fruitée et sucrée.",
                                           "en":  "Sweet and fruity orange sparkling drink."
                                       },
                       "calories":  165,
                       "price":  3.00,
                       "image":  "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
@@ -832,14 +832,14 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "Milkshake onctueux Ã  la vanille Bourbon, prÃ©parÃ© avec de la vraie crÃ¨me glacÃ©e.",
+                                          "fr":  "Milkshake onctueux à la vanille Bourbon, préparé avec de la vraie crème glacée.",
                                           "en":  "Creamy Bourbon vanilla milkshake made with real ice cream."
                                       },
                       "calories":  460,
                       "price":  5.50,
                       "image":  "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "gluten",
                                    "sans-viande"
@@ -853,14 +853,14 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "Milkshake riche au chocolat belge, avec crÃ¨me fouettÃ©e maison.",
+                                          "fr":  "Milkshake riche au chocolat belge, avec crème fouettée maison.",
                                           "en":  "Rich Belgian chocolate milkshake topped with homemade whipped cream."
                                       },
                       "calories":  510,
                       "price":  5.50,
                       "image":  "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "gluten",
                                    "sans-viande"
@@ -874,14 +874,14 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "Milkshake fraise avec coulis de fraises fraÃ®ches et crÃ¨me glacÃ©e maison.",
+                                          "fr":  "Milkshake fraise avec coulis de fraises fraîches et crème glacée maison.",
                                           "en":  "Strawberry milkshake with fresh strawberry coulis and homemade ice cream."
                                       },
                       "calories":  440,
                       "price":  5.50,
                       "image":  "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "gluten",
                                    "sans-viande"
@@ -890,19 +890,19 @@
                   {
                       "id":  "drink-008",
                       "name":  {
-                                   "fr":  "Boba ThÃ© au Lait Taro",
+                                   "fr":  "Boba Thé au Lait Taro",
                                    "en":  "Taro Milk Tea Boba"
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "ThÃ© au lait de taro violet avec perles de tapioca moelleuses.",
+                                          "fr":  "Thé au lait de taro violet avec perles de tapioca moelleuses.",
                                           "en":  "Purple taro milk tea with chewy tapioca pearls."
                                       },
                       "calories":  390,
                       "price":  6.50,
                       "image":  "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "sans-gluten",
                                    "sans-viande"
@@ -916,14 +916,14 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "Latte au matcha japonais avec perles de tapioca et lait d\u0027avoine. Doux et rafraÃ®chissant.",
+                                          "fr":  "Latte au matcha japonais avec perles de tapioca et lait d\u0027avoine. Doux et rafraîchissant.",
                                           "en":  "Japanese matcha latte with tapioca pearls and oat milk. Smooth and refreshing."
                                       },
                       "calories":  350,
                       "price":  6.50,
                       "image":  "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
@@ -938,14 +938,14 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "Eau minÃ©rale naturelle des Alpes franÃ§aises, en bouteille.",
+                                          "fr":  "Eau minérale naturelle des Alpes françaises, en bouteille.",
                                           "en":  "Natural mineral water from the French Alps, bottled."
                                       },
                       "calories":  0,
                       "price":  2.50,
                       "image":  "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
@@ -960,19 +960,19 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "La boisson Ã©nergisante Red Bull originale, pour te donner des ailes.",
+                                          "fr":  "La boisson énergisante Red Bull originale, pour te donner des ailes.",
                                           "en":  "The original Red Bull energy drink, to give you wings."
                                       },
                       "calories":  110,
                       "price":  3.50,
                       "image":  "https://images.unsplash.com/photo-1620338022022-c82ee8e5a6e9?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
                                    "sans-viande",
-                                   "cafÃ©ine"
+                                   "caféine"
                                ]
                   },
                   {
@@ -983,66 +983,66 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "CafÃ© espresso serrÃ©, issu de grains arabica 100% franÃ§ais torrÃ©fiÃ©s Ã  Lyon. Le rituel de fin de repas Ã  la franÃ§aise.",
+                                          "fr":  "Café espresso serré, issu de grains arabica 100% français torréfiés à Lyon. Le rituel de fin de repas à la française.",
                                           "en":  "Strong espresso made from 100% French arabica beans roasted in Lyon. The French end-of-meal ritual."
                                       },
                       "calories":  5,
                       "price":  2.00,
                       "image":  "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
                                    "sans-viande",
-                                   "cafÃ©ine",
+                                   "caféine",
                                    "local"
                                ]
                   },
                   {
                       "id":  "drink-013",
                       "name":  {
-                                   "fr":  "CafÃ© au Lait",
-                                   "en":  "CafÃ© au Lait"
+                                   "fr":  "Café au Lait",
+                                   "en":  "Café au Lait"
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "CafÃ© long allongÃ© au lait chaud moussÃ©. Un grand classique franÃ§ais, doux et rÃ©confortant.",
+                                          "fr":  "Café long allongé au lait chaud moussé. Un grand classique français, doux et réconfortant.",
                                           "en":  "Long coffee with steamed foamy milk. A great French classic, smooth and comforting."
                                       },
                       "calories":  90,
                       "price":  2.80,
                       "image":  "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "sans-gluten",
                                    "sans-viande",
-                                   "cafÃ©ine",
-                                   "franÃ§ais",
+                                   "caféine",
+                                   "français",
                                    "local"
                                ]
                   },
                   {
                       "id":  "drink-014",
                       "name":  {
-                                   "fr":  "Kronenbourg 1664 â€” 33 cl",
-                                   "en":  "Kronenbourg 1664 â€” 33 cl"
+                                   "fr":  "Kronenbourg 1664 — 33 cl",
+                                   "en":  "Kronenbourg 1664 — 33 cl"
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "La biÃ¨re blonde franÃ§aise par excellence. FraÃ®che, lÃ©gÃ¨re et dÃ©saltÃ©rante â€” brassÃ©e en Alsace depuis 1664.",
-                                          "en":  "The quintessential French lager. Fresh, light and thirst-quenching â€” brewed in Alsace since 1664."
+                                          "fr":  "La bière blonde française par excellence. Fraîche, légère et désaltérante — brassée en Alsace depuis 1664.",
+                                          "en":  "The quintessential French lager. Fresh, light and thirst-quenching — brewed in Alsace since 1664."
                                       },
                       "calories":  150,
                       "price":  4.50,
                       "image":  "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "gluten",
                                    "alcool",
-                                   "franÃ§ais",
+                                   "français",
                                    "local"
                                ],
                       "alcoholic":  true
@@ -1050,19 +1050,19 @@
                   {
                       "id":  "drink-015",
                       "name":  {
-                                   "fr":  "Heineken â€” 33 cl",
-                                   "en":  "Heineken â€” 33 cl"
+                                   "fr":  "Heineken — 33 cl",
+                                   "en":  "Heineken — 33 cl"
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "BiÃ¨re blonde internationale iconique, lÃ©gÃ¨re et rafraÃ®chissante. La valeur sÃ»re.",
+                                          "fr":  "Bière blonde internationale iconique, légère et rafraîchissante. La valeur sûre.",
                                           "en":  "Iconic international premium lager, light and refreshing. The safe choice."
                                       },
                       "calories":  145,
                       "price":  4.50,
                       "image":  "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "gluten",
                                    "alcool"
@@ -1077,38 +1077,38 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "La boisson Ã  l\u0027orange avec pulpe, pÃ©tillante et fruitÃ©e. Un classique franÃ§ais des repas en famille.",
+                                          "fr":  "La boisson à l\u0027orange avec pulpe, pétillante et fruitée. Un classique français des repas en famille.",
                                           "en":  "The fizzy orange drink with real pulp. A beloved French family meal staple."
                                       },
                       "calories":  130,
                       "price":  3.20,
                       "image":  "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
                                    "sans-viande",
-                                   "franÃ§ais",
+                                   "français",
                                    "local"
                                ]
                   },
                   {
                       "id":  "drink-017",
                       "name":  {
-                                   "fr":  "Lipton Ice Tea PÃªche",
+                                   "fr":  "Lipton Ice Tea Pêche",
                                    "en":  "Lipton Peach Iced Tea"
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "ThÃ© glacÃ© Ã  la pÃªche Lipton, sucrÃ© et rafraÃ®chissant. Canette 33 cl bien fraÃ®che.",
+                                          "fr":  "Thé glacé à la pêche Lipton, sucré et rafraîchissant. Canette 33 cl bien fraîche.",
                                           "en":  "Lipton peach iced tea, sweet and refreshing. Chilled 33 cl can."
                                       },
                       "calories":  115,
                       "price":  2.80,
                       "image":  "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
@@ -1123,14 +1123,14 @@
                                },
                       "category":  "Drinks",
                       "description":  {
-                                          "fr":  "Grande fontaine Coca-Cola 60 cl â€” la portion amÃ©ricaine pour Ã©tancher toutes les soifs.",
-                                          "en":  "Large 60 cl fountain Coca-Cola â€” the American-size portion for the really thirsty."
+                                          "fr":  "Grande fontaine Coca-Cola 60 cl — la portion américaine pour étancher toutes les soifs.",
+                                          "en":  "Large 60 cl fountain Coca-Cola — the American-size portion for the really thirsty."
                                       },
                       "calories":  255,
                       "price":  4.00,
                       "image":  "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
@@ -1141,14 +1141,14 @@
                   {
                       "id":  "salad-001",
                       "name":  {
-                                   "fr":  "Salade CÃ©sar au Poulet",
+                                   "fr":  "Salade César au Poulet",
                                    "en":  "Caesar Chicken Salad"
                                },
                       "category":  "Salads",
                       "isMenu":  true,
                       "menuPrice":  13.90,
                       "description":  {
-                                          "fr":  "Laitue romaine croquante, poulet grillÃ©, copeaux de parmesan, croÃ»tons maison et sauce cÃ©sar authentique.",
+                                          "fr":  "Laitue romaine croquante, poulet grillé, copeaux de parmesan, croûtons maison et sauce césar authentique.",
                                           "en":  "Crunchy romaine lettuce, grilled chicken, parmesan shavings, homemade croutons and authentic caesar dressing."
                                       },
                       "calories":  390,
@@ -1159,7 +1159,7 @@
                                    "fromage",
                                    "gluten",
                                    "lactose",
-                                   "Å“uf"
+                                   "œuf"
                                ]
                   },
                   {
@@ -1172,39 +1172,39 @@
                       "isMenu":  true,
                       "menuPrice":  14.50,
                       "description":  {
-                                          "fr":  "Quinoa, pois chiches rÃ´tis, avocat, concombre, tomates cerises, edamame et vinaigrette citron-tahini.",
+                                          "fr":  "Quinoa, pois chiches rôtis, avocat, concombre, tomates cerises, edamame et vinaigrette citron-tahini.",
                                           "en":  "Quinoa, roasted chickpeas, avocado, cucumber, cherry tomatoes, edamame and lemon-tahini dressing."
                                       },
                       "calories":  420,
                       "price":  11.50,
                       "image":  "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-gluten",
                                    "sans-viande",
-                                   "sÃ©same"
+                                   "sésame"
                                ]
                   },
                   {
                       "id":  "salad-003",
                       "name":  {
-                                   "fr":  "Salade ChÃ¨vre Chaud",
+                                   "fr":  "Salade Chèvre Chaud",
                                    "en":  "Warm Goat Cheese Salad"
                                },
                       "category":  "Salads",
                       "isMenu":  true,
                       "menuPrice":  14.90,
                       "description":  {
-                                          "fr":  "Mesclun de salade, toast de fromage de chÃ¨vre gratinÃ©, noix, raisins secs, pomme et vinaigrette miel-moutarde.",
+                                          "fr":  "Mesclun de salade, toast de fromage de chèvre gratiné, noix, raisins secs, pomme et vinaigrette miel-moutarde.",
                                           "en":  "Mixed salad greens, grilled goat cheese toast, walnuts, raisins, apple and honey-mustard dressing."
                                       },
                       "calories":  460,
                       "price":  11.90,
                       "image":  "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "fromage",
                                    "gluten",
                                    "lactose",
@@ -1214,12 +1214,12 @@
                   {
                       "id":  "salad-004",
                       "name":  {
-                                   "fr":  "Salade NiÃ§oise",
-                                   "en":  "NiÃ§oise Salad"
+                                   "fr":  "Salade Niçoise",
+                                   "en":  "Niçoise Salad"
                                },
                       "category":  "Salads",
                       "description":  {
-                                          "fr":  "Laitue, thon albacore, Å“ufs durs, haricots verts, olives noires, tomates cerises et anchois sur vinaigrette moutarde. Un grand classique du Sud de la France.",
+                                          "fr":  "Laitue, thon albacore, œufs durs, haricots verts, olives noires, tomates cerises et anchois sur vinaigrette moutarde. Un grand classique du Sud de la France.",
                                           "en":  "Lettuce, albacore tuna, hard-boiled eggs, green beans, black olives, cherry tomatoes and anchovies with mustard dressing. A great classic from the South of France."
                                       },
                       "calories":  380,
@@ -1227,10 +1227,10 @@
                       "image":  "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600\u0026q=80",
                       "tags":  [
                                    "poisson",
-                                   "Å“uf",
+                                   "œuf",
                                    "sans-gluten",
                                    "sans-lactose",
-                                   "franÃ§ais",
+                                   "français",
                                    "local"
                                ]
                   },
@@ -1242,7 +1242,7 @@
                                },
                       "category":  "Salads",
                       "description":  {
-                                          "fr":  "Lentilles vertes du Puy AOP, lardons fumÃ©s, carottes, oignon rouge, persil et vinaigrette moutarde Ã  l\u0027ancienne. Un plat rÃ©gional ancrÃ© dans la tradition.",
+                                          "fr":  "Lentilles vertes du Puy AOP, lardons fumés, carottes, oignon rouge, persil et vinaigrette moutarde à l\u0027ancienne. Un plat régional ancré dans la tradition.",
                                           "en":  "Puy Green Lentils PDO, smoked lardons, carrots, red onion, parsley and wholegrain mustard dressing. A regional dish rooted in tradition."
                                       },
                       "calories":  440,
@@ -1252,26 +1252,26 @@
                                    "porc",
                                    "sans-lactose",
                                    "sans-gluten",
-                                   "franÃ§ais",
+                                   "français",
                                    "local"
                                ]
                   },
                   {
                       "id":  "dessert-001",
                       "name":  {
-                                   "fr":  "McFlurry OrÃ©o",
+                                   "fr":  "McFlurry Oréo",
                                    "en":  "McFlurry Oreo"
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "Glace onctueuse Ã  la vanille mÃ©langÃ©e Ã  des morceaux de biscuits OrÃ©o croustillants. InspirÃ© du classique McDonald\u0027s.",
+                                          "fr":  "Glace onctueuse à la vanille mélangée à des morceaux de biscuits Oréo croustillants. Inspiré du classique McDonald\u0027s.",
                                           "en":  "Creamy vanilla ice cream mixed with crunchy Oreo cookie pieces. Inspired by the McDonald\u0027s classic."
                                       },
                       "calories":  510,
                       "price":  4.50,
                       "image":  "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "gluten",
                                    "sans-viande",
@@ -1281,19 +1281,19 @@
                   {
                       "id":  "dessert-002",
                       "name":  {
-                                   "fr":  "Sundae Caramel Beurre SalÃ©",
+                                   "fr":  "Sundae Caramel Beurre Salé",
                                    "en":  "Salted Caramel Sundae"
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "Coupe de glace vanille nappÃ©e de sauce caramel beurre salÃ© breton maison.",
+                                          "fr":  "Coupe de glace vanille nappée de sauce caramel beurre salé breton maison.",
                                           "en":  "Vanilla ice cream cup topped with homemade Breton salted butter caramel sauce."
                                       },
                       "calories":  380,
                       "price":  3.90,
                       "image":  "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "gluten",
                                    "sans-viande"
@@ -1307,14 +1307,14 @@
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "Brownie au chocolat noir belge fondant, servi tiÃ¨de avec une boule de glace vanille.",
+                                          "fr":  "Brownie au chocolat noir belge fondant, servi tiède avec une boule de glace vanille.",
                                           "en":  "Fudgy Belgian dark chocolate brownie, served warm with a scoop of vanilla ice cream."
                                       },
                       "calories":  490,
                       "price":  5.50,
                       "image":  "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "gluten",
                                    "sans-viande",
@@ -1329,14 +1329,14 @@
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "Churros croustillants saupoudrÃ©s de sucre Ã  la cannelle, servis avec sauce chocolat noir.",
+                                          "fr":  "Churros croustillants saupoudrés de sucre à la cannelle, servis avec sauce chocolat noir.",
                                           "en":  "Crispy churros dusted with cinnamon sugar, served with dark chocolate dipping sauce."
                                       },
                       "calories":  420,
                       "price":  5.00,
                       "image":  "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "gluten",
                                    "sans-viande",
                                    "lactose"
@@ -1350,14 +1350,14 @@
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "Grand cookie moelleux aux pÃ©pites de chocolat et Ã©clats de noisettes, cuit Ã  la commande.",
+                                          "fr":  "Grand cookie moelleux aux pépites de chocolat et éclats de noisettes, cuit à la commande.",
                                           "en":  "Large soft cookie with chocolate chips and hazelnut pieces, baked to order."
                                       },
                       "calories":  350,
                       "price":  3.50,
                       "image":  "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "gluten",
                                    "lactose",
                                    "noix",
@@ -1367,47 +1367,47 @@
                   {
                       "id":  "dessert-006",
                       "name":  {
-                                   "fr":  "CrÃ¨me BrÃ»lÃ©e",
-                                   "en":  "CrÃ¨me BrÃ»lÃ©e"
+                                   "fr":  "Crème Brûlée",
+                                   "en":  "Crème Brûlée"
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "CrÃ¨me vanille caramÃ©lisÃ©e Ã  la flamme, croustillante en surface et onctueuse Ã  l\u0027intÃ©rieur. Le dessert emblÃ©matique de la gastronomie franÃ§aise.",
+                                          "fr":  "Crème vanille caramélisée à la flamme, croustillante en surface et onctueuse à l\u0027intérieur. Le dessert emblématique de la gastronomie française.",
                                           "en":  "Flame-caramelized vanilla cream, crispy on top and silky inside. The emblematic dessert of French gastronomy."
                                       },
                       "calories":  310,
                       "price":  5.50,
                       "image":  "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "sans-gluten",
                                    "sans-viande",
-                                   "Å“uf",
-                                   "franÃ§ais",
+                                   "œuf",
+                                   "français",
                                    "local"
                                ]
                   },
                   {
                       "id":  "dessert-007",
                       "name":  {
-                                   "fr":  "Tarte Tatin TiÃ¨de",
+                                   "fr":  "Tarte Tatin Tiède",
                                    "en":  "Warm Tarte Tatin"
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "Tarte aux pommes caramÃ©lisÃ©es renversÃ©e, servie tiÃ¨de avec une quenelle de crÃ¨me fraÃ®che Ã©paisse de Normandie. Un incontournable de la pÃ¢tisserie franÃ§aise.",
-                                          "en":  "Upside-down caramelized apple tart, served warm with a quenelle of thick Normandy crÃ¨me fraÃ®che. A cornerstone of French pastry."
+                                          "fr":  "Tarte aux pommes caramélisées renversée, servie tiède avec une quenelle de crème fraîche épaisse de Normandie. Un incontournable de la pâtisserie française.",
+                                          "en":  "Upside-down caramelized apple tart, served warm with a quenelle of thick Normandy crème fraîche. A cornerstone of French pastry."
                                       },
                       "calories":  420,
                       "price":  6.50,
                       "image":  "https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "gluten",
                                    "sans-viande",
-                                   "franÃ§ais",
+                                   "français",
                                    "local"
                                ]
                   },
@@ -1419,20 +1419,20 @@
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "3 macarons artisanaux aux saveurs du moment (framboise, pistache, caramel). DÃ©licats, lÃ©gers et colorÃ©s â€” l\u0027Ã©lÃ©gance franÃ§aise en une bouchÃ©e.",
-                                          "en":  "3 artisan macarons in seasonal flavours (raspberry, pistachio, caramel). Delicate, light and colourful â€” French elegance in one bite."
+                                          "fr":  "3 macarons artisanaux aux saveurs du moment (framboise, pistache, caramel). Délicats, légers et colorés — l\u0027élégance française en une bouchée.",
+                                          "en":  "3 artisan macarons in seasonal flavours (raspberry, pistachio, caramel). Delicate, light and colourful — French elegance in one bite."
                                       },
                       "calories":  220,
                       "price":  5.00,
                       "image":  "https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "sans-viande",
                                    "arachides",
                                    "noix",
-                                   "Å“uf",
-                                   "franÃ§ais",
+                                   "œuf",
+                                   "français",
                                    "local"
                                ]
                   },
@@ -1444,14 +1444,14 @@
                                },
                       "category":  "Desserts",
                       "description":  {
-                                          "fr":  "Banane entiÃ¨re, 3 boules de glace (vanille, chocolat, fraise), chantilly gÃ©nÃ©reuse, sauce chocolat, caramel et Ã©clats de cacahuÃ¨tes. Format XXL amÃ©ricain.",
+                                          "fr":  "Banane entière, 3 boules de glace (vanille, chocolat, fraise), chantilly généreuse, sauce chocolat, caramel et éclats de cacahuètes. Format XXL américain.",
                                           "en":  "Whole banana, 3 scoops of ice cream (vanilla, chocolate, strawberry), generous whipped cream, chocolate sauce, caramel and peanut pieces. American XXL format."
                                       },
                       "calories":  780,
                       "price":  8.50,
                       "image":  "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "lactose",
                                    "gluten",
                                    "sans-viande",
@@ -1467,7 +1467,7 @@
                                },
                       "category":  "Shared",
                       "description":  {
-                                          "fr":  "20 nuggets de poulet dorÃ©s et croustillants Ã  partager, avec 4 sauces de votre choix.",
+                                          "fr":  "20 nuggets de poulet dorés et croustillants à partager, avec 4 sauces de votre choix.",
                                           "en":  "20 golden crispy chicken nuggets to share, with 4 dipping sauces of your choice."
                                       },
                       "calories":  960,
@@ -1486,14 +1486,14 @@
                                },
                       "category":  "Shared",
                       "description":  {
-                                          "fr":  "Grande portion de frites dorÃ©es Ã  partager, avec 2 sauces maison au choix.",
+                                          "fr":  "Grande portion de frites dorées à partager, avec 2 sauces maison au choix.",
                                           "en":  "Large portion of golden fries to share, with 2 homemade sauces of your choice."
                                       },
                       "calories":  820,
                       "price":  7.90,
                       "image":  "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "vegan",
                                    "sans-lactose",
                                    "sans-viande",
@@ -1503,19 +1503,19 @@
                   {
                       "id":  "shared-003",
                       "name":  {
-                                   "fr":  "Cheese Frites Ã  Partager",
+                                   "fr":  "Cheese Frites à Partager",
                                    "en":  "Shared Cheese Fries"
                                },
                       "category":  "Shared",
                       "description":  {
-                                          "fr":  "Grande portion de frites nappÃ©es de sauce cheddar fondu et jalapeÃ±os marinÃ©s. Ã€ partager (ou pas).",
-                                          "en":  "Large portion of fries smothered in melted cheddar sauce and pickled jalapeÃ±os. To share (or not)."
+                                          "fr":  "Grande portion de frites nappées de sauce cheddar fondu et jalapeños marinés. À partager (ou pas).",
+                                          "en":  "Large portion of fries smothered in melted cheddar sauce and pickled jalapeños. To share (or not)."
                                       },
                       "calories":  950,
                       "price":  9.50,
                       "image":  "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600\u0026q=80",
                       "tags":  [
-                                   "vÃ©gÃ©tarien",
+                                   "végétarien",
                                    "fromage",
                                    "lactose",
                                    "gluten",
@@ -1525,12 +1525,12 @@
                   {
                       "id":  "shared-004",
                       "name":  {
-                                   "fr":  "Planche ApÃ©ro Burger",
+                                   "fr":  "Planche Apéro Burger",
                                    "en":  "Burger Sharing Board"
                                },
                       "category":  "Shared",
                       "description":  {
-                                          "fr":  "4 mini burgers assortis (Classic, Crispy, Veggie, Bacon), 2 portions de frites et 2 sauces maison. IdÃ©al pour 2 personnes.",
+                                          "fr":  "4 mini burgers assortis (Classic, Crispy, Veggie, Bacon), 2 portions de frites et 2 sauces maison. Idéal pour 2 personnes.",
                                           "en":  "4 assorted mini burgers (Classic, Crispy, Veggie, Bacon), 2 portions of fries and 2 homemade sauces. Perfect for 2."
                                       },
                       "calories":  1600,
@@ -1554,7 +1554,7 @@
                                },
                       "category":  "Shared",
                       "description":  {
-                                          "fr":  "4 burgers au choix, 4 frites grandes, 4 boissons fontaine 40 cl et 4 desserts du jour. La totale Ã  l\u0027amÃ©ricaine pour toute la famille.",
+                                          "fr":  "4 burgers au choix, 4 frites grandes, 4 boissons fontaine 40 cl et 4 desserts du jour. La totale à l\u0027américaine pour toute la famille.",
                                           "en":  "4 burgers of your choice, 4 large fries, 4 fountain drinks 40 cl and 4 daily desserts. The full American deal for the whole family."
                                       },
                       "calories":  4800,
@@ -1567,18 +1567,18 @@
                                    "gluten",
                                    "lactose",
                                    "XXL",
-                                   "amÃ©ricain"
+                                   "américain"
                                ]
                   },
                   {
                       "id":  "shared-006",
                       "name":  {
-                                   "fr":  "Plateau DÃ©couverte RÃ©gional",
+                                   "fr":  "Plateau Découverte Régional",
                                    "en":  "Regional Discovery Platter"
                                },
                       "category":  "Shared",
                       "description":  {
-                                          "fr":  "Mini Raclette Burger, Mini IbÃ©rico, Mini Italiano + 2 salades du moment + 2 Orangina. Le tour de l\u0027Europe des saveurs en un plateau.",
+                                          "fr":  "Mini Raclette Burger, Mini Ibérico, Mini Italiano + 2 salades du moment + 2 Orangina. Le tour de l\u0027Europe des saveurs en un plateau.",
                                           "en":  "Mini Raclette Burger, Mini Iberico, Mini Italiano + 2 seasonal salads + 2 Orangina. A tour of European flavours on one platter."
                                       },
                       "calories":  1800,
@@ -1591,7 +1591,7 @@
                                    "gluten",
                                    "lactose",
                                    "local",
-                                   "franÃ§ais",
+                                   "français",
                                    "espagnol",
                                    "italien"
                                ]
