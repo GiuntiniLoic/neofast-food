@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import './ItemList.css';
 import ProductCard from '../../product_card/ProductCard';
 import ItemPopup from './ItemPopup';
-import { trackClickedItem } from '../../../utils/tracker';
+import { trackAddedItem, trackClickedItem } from '../../../utils/tracker';
 import {
   scoreItemByTags,
   sortItemsByRecommendedTags,
@@ -68,12 +68,16 @@ export default function ItemList({
         )}
 
         <div className="item-list__track">
-          {items.map((item) => (
-            <ItemSlot
+          {orderedItems.map((item) => (
+            <ProductCard
               key={item.id}
               item={item}
-              defaultMode={defaultMode}
-              onClick={() => setSelected(item)}
+              mode={defaultMode}
+              menuOptions={menuOptions}
+              lang={lang}
+              isRecommended={scoreItemByTags(item, activeTags) > 0}
+              onOpen={() => { trackClickedItem(item); setSelected(item); }}
+              onAdded={(addedItem) => trackAddedItem(addedItem, { mode: defaultMode })}
             />
           ))}
         </div>

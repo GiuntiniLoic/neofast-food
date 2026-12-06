@@ -15,40 +15,7 @@ import {
   getGroupOrderTriggerCategory,
   getRecommendations,
 } from '../../utils/recommendations';
-import { getRecommendations } from '../../utils/recommendations';
 import { trackCheckedCategory } from '../../utils/tracker';
-
-/* ── Category definitions ─────────────────────────────────────────────── */
-const CATEGORIES = [
-  { id: 'all', label: { fr: 'Nos menus', en: 'All menus' }, groupLabel: { fr: 'Votre commande', en: 'Your order' } },
-  { id: 'Burgers',  label: { fr: 'Burgers',       en: 'Burgers'    } },
-  { id: 'Snacks',   label: { fr: 'Snacks',        en: 'Snacks'     } },
-  { id: 'Drinks',   label: { fr: 'Boissons',      en: 'Drinks'     } },
-  { id: 'Salads',   label: { fr: 'Salades',       en: 'Salads'     } },
-  { id: 'Desserts', label: { fr: 'Desserts',      en: 'Desserts'   } },
-  { id: 'Shared',   label: { fr: 'À partager',    en: 'To share'   } },
-];
-
-const SECTION_TITLES = {
-  fr: {
-    all:      { title: 'Les incontournables',   subtitle: 'Menu = burger + frites + boisson' },
-    Burgers:  { title: 'Nos burgers',           subtitle: 'Viande, volaille ou veggie — à vous de choisir' },
-    Snacks:   { title: 'Snacks & petites faims',subtitle: 'Pour grignoter ou accompagner' },
-    Drinks:   { title: 'Boissons',              subtitle: 'Fraîches, chaudes, pétillantes…' },
-    Salads:   { title: 'Salades',               subtitle: 'Fraîcheur et légèreté au programme' },
-    Desserts: { title: 'Desserts',              subtitle: 'Pour finir en beauté' },
-    Shared:   { title: 'À partager',            subtitle: 'Gourmandise collective' },
-  },
-  en: {
-    all:      { title: 'The must-haves',        subtitle: 'Menu = burger + fries + drink' },
-    Burgers:  { title: 'Our burgers',           subtitle: 'Beef, chicken or veggie — you choose' },
-    Snacks:   { title: 'Snacks & bites',        subtitle: 'For nibbling or as a side' },
-    Drinks:   { title: 'Drinks',                subtitle: 'Cold, sparkling, or boosted…' },
-    Salads:   { title: 'Salads',                subtitle: 'Light and fresh' },
-    Desserts: { title: 'Desserts',              subtitle: 'End on a sweet note' },
-    Shared:   { title: 'To share',              subtitle: 'Group indulgence' },
-  },
-};
 
 /* ── Helpers ──────────────────────────────────────────────────────────── */
 const FEATURED_IDS = ['burger-001', 'burger-002', 'burger-003', 'burger-005', 'burger-010', 'burger-016'];
