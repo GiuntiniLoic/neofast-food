@@ -7,7 +7,6 @@ import ItemPopup from '../../components/menu/item_list/ItemPopup';
 import ScrollingMenu from '../../components/menu/scrolling_menu/ScrollingMenu';
 import { ArrowRightIcon, ChevronDownIcon, PinIcon } from '../../components/phone_components/icons/PhoneIcons.jsx';
 import { useCatalogue } from '../../data/useCatalogue';
-import { CUSTOMER_NAME } from '../../data/restaurants';
 import { getCategory, SECTION_TITLES } from '../../data/categories';
 import { usePhoneOrder } from '../../context/usePhoneOrder';
 import { useCart } from '../../context/useCart';
@@ -22,10 +21,12 @@ const PHONE_CATEGORIES = PHONE_CATEGORY_IDS.map((id) => {
   return { id, label: category.label.fr };
 });
 
-/** Same titles as the kiosk, except « Nos menus » which is personalised here. */
-function getSectionTitle(categoryId) {
+/** Same titles as the kiosk, except « Nos menus », personalised when signed in. */
+function getSectionTitle(categoryId, account) {
   if (categoryId === 'all') {
-    return { title: 'Recommandé pour vous', subtitle: `D’après vos dernières commandes, ${CUSTOMER_NAME}` };
+    return account
+      ? { title: 'Recommandé pour vous', subtitle: `D’après vos dernières commandes, ${account.name}` }
+      : { title: 'Les incontournables', subtitle: 'Les menus préférés de nos clients' };
   }
   return SECTION_TITLES.fr[categoryId];
 }
@@ -44,7 +45,7 @@ function getItems(items, categoryId) {
 /** Figma « Smartphone - catalogue » */
 export default function PhoneCatalogue() {
   const navigate = useNavigate();
-  const { restaurant } = usePhoneOrder();
+  const { restaurant, account } = usePhoneOrder();
   const { totalCount, totalCents } = useCart();
   const { items, menuOptions } = useCatalogue();
 
@@ -58,7 +59,7 @@ export default function PhoneCatalogue() {
 
   const mode = category === 'all' ? 'menu' : 'single';
   const displayedItems = getItems(items, category);
-  const { title, subtitle } = getSectionTitle(category);
+  const { title, subtitle } = getSectionTitle(category, account);
   const offerItem = items.find((i) => i.id === OFFER_ITEM_ID);
 
   const showToast = (text) => {

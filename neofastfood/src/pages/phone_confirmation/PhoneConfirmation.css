@@ -209,3 +209,48 @@
   font-size: 14px;
   font-weight: 700;
 }
+
+/* Group map */
+.phone-confirmation__map h2 {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.phone-confirmation__map > p {
+  margin: 4px 0 10px;
+  font-size: 12px;
+  color: var(--phone-muted);
+}
+
+.phone-confirmation__map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  list-style: none;
+}
+
+.phone-confirmation__map-legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px 3px 3px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--phone-surface);
+  border: 1px solid var(--phone-line);
+  border-radius: 20px;
+}
+
+.phone-confirmation__map-legend .phone-confirmation__avatar {
+  width: 22px;
+  height: 22px;
+  font-size: 11px;
+}
+
+.phone-confirmation__map-waiting {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--phone-muted);
+}
