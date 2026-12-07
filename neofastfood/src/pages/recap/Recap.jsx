@@ -34,26 +34,22 @@ export default function Recap() {
   const { t, i18n } = useTranslation();
   const navigate = useNavigate();
   const { lines, totalCents, updateQuantity, removeLine } = useCart();
-  const { mode, isGroup } = useOrderMode();
-  
-  const { orderType, setOrderType } = useOrderMode();
+  const { isGroup, orderType, setOrderType } = useOrderMode();
   const lang = i18n.language;
   const isEmpty = lines.length === 0;
   const [selectedPayment, setSelectedPayment] = useState(null);
   const [isOrderTypePromptOpen, setIsOrderTypePromptOpen] = useState(false);
 
-  const choosePayment = (payment) => {
+  const choosePayment = (destination) => {
     if (orderType === 'onsite') {
-      setSelectedPayment(payment);
+      setSelectedPayment(destination);
       return;
     }
-    navigate('/thanks');
+    navigate(destination);
   };
 
-  const goToPaymentChoice = () => navigate('/paymentChoice');
-  const goToThanks = () => navigate('/thanks');
-
-  const group = true;
+  const goToPaymentChoice = () => choosePayment('/paymentChoice');
+  const goToThanks = () => choosePayment('/thanks');
 
   return (
     <main className="recap">
@@ -205,7 +201,7 @@ export default function Recap() {
       {selectedPayment && (
         <ChevaletPrompt
           onCancel={() => setSelectedPayment(null)}
-          onPay={() => navigate('/thanks')}
+          onPay={() => navigate(selectedPayment)}
         />
       )}
 
