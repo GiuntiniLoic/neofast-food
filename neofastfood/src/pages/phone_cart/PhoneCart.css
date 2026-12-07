@@ -202,3 +202,51 @@
   color: var(--phone-muted);
   text-align: center;
 }
+
+/* Guest first name (not signed in) */
+.phone-cart__name {
+  padding: 15px;
+  background: var(--phone-surface);
+  border: 1px solid var(--phone-line);
+  border-radius: var(--phone-radius);
+}
+
+.phone-cart__name label {
+  display: block;
+  color: var(--phone-muted);
+}
+
+.phone-cart__name > p {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 15px;
+  color: var(--phone-muted);
+}
+
+.phone-cart__name input {
+  width: 100%;
+  height: 44px;
+  margin-top: 10px;
+  padding: 0 14px;
+  font: inherit;
+  font-size: 15px;
+  color: var(--phone-ink);
+  background: var(--phone-bg);
+  border: 1px solid var(--phone-line);
+  border-radius: var(--phone-radius);
+}
+
+.phone-cart__name input:focus {
+  border-color: var(--phone-ink);
+  outline: none;
+}
+
+.phone-cart__name .phone-cart__name-input--error {
+  border-color: var(--phone-red);
+}
+
+.phone-cart__name .phone-cart__name-error {
+  margin-top: 6px;
+  font-weight: 600;
+  color: var(--phone-red);
+}

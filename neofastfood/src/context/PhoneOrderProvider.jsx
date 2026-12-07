@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { PhoneOrderContext } from './PhoneOrderContext';
 import { DEFAULT_RESTAURANT_ID, getRestaurant } from '../data/restaurants';
+import { SIGNED_IN_ACCOUNT } from '../data/account';
 
 const STORAGE_KEY = 'neofastfood.phone-order.v1';
 
@@ -10,9 +11,10 @@ function loadState() {
     return {
       restaurantId: parsed?.restaurantId ?? DEFAULT_RESTAURANT_ID,
       confirmedOrder: parsed?.confirmedOrder ?? null,
+      guestName: typeof parsed?.guestName === 'string' ? parsed.guestName : '',
     };
   } catch {
-    return { restaurantId: DEFAULT_RESTAURANT_ID, confirmedOrder: null };
+    return { restaurantId: DEFAULT_RESTAURANT_ID, confirmedOrder: null, guestName: '' };
   }
 }
 
@@ -41,15 +43,24 @@ export default function PhoneOrderProvider({ children }) {
     setState((previous) => ({ ...previous, restaurantId }));
   }, []);
 
-  /** Freeze the basket into a confirmed order and return it. */
-  const confirmOrder = useCallback((lines, totalCents) => {
+  /**
+   * Freeze the basket into a confirmed order and return it.
+   * `customerName` is the account name, or the first name typed by a guest
+   * (remembered to prefill the next order).
+   */
+  const confirmOrder = useCallback((lines, totalCents, customerName) => {
     const order = {
       code: generateOrderCode(),
       lines,
       totalCents,
+      customerName,
       confirmedAt: new Date().toISOString(),
     };
-    setState((previous) => ({ ...previous, confirmedOrder: order }));
+    setState((previous) => ({
+      ...previous,
+      confirmedOrder: order,
+      guestName: SIGNED_IN_ACCOUNT ? previous.guestName : customerName,
+    }));
     return order;
   }, []);
 
@@ -59,6 +70,10 @@ export default function PhoneOrderProvider({ children }) {
       selectRestaurant,
       confirmedOrder: state.confirmedOrder,
       confirmOrder,
+      /** Signed-in account, or null for a guest (login to come). */
+      account: SIGNED_IN_ACCOUNT,
+      /** Last first name typed by a guest, to prefill the field. */
+      guestName: state.guestName,
     }),
     [state, selectRestaurant, confirmOrder],
   );

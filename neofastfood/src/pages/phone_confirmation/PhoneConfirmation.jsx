@@ -3,18 +3,23 @@ import { Link } from 'react-router';
 import PhoneScreen from '../../components/phone_components/phone_screen/PhoneScreen.jsx';
 import NeoLogo from '../../components/phone_components/neo_logo/NeoLogo.jsx';
 import OrderQrCode from '../../components/phone_components/qr_code/OrderQrCode.jsx';
+import RestaurantMap from '../../components/phone_components/restaurant_map/RestaurantMap.jsx';
 import { ArrowRightIcon, CopyIcon, ShareIcon } from '../../components/phone_components/icons/PhoneIcons.jsx';
-import { CUSTOMER_NAME } from '../../data/restaurants';
+import { USER_MAP_POSITION, formatDistance, getDistanceMeters } from '../../data/restaurants';
 import { usePhoneOrder } from '../../context/usePhoneOrder';
 import { formatPrice } from '../../utils/formatPrice';
 import { getPhoneLineTitle } from '../../utils/phoneCart';
 import '../phone_catalogue/PhoneCatalogue.css';
 import './PhoneConfirmation.css';
 
-/** Friends who joined the group order (demo data of the Figma). */
+/**
+ * Friends who joined the group order (demo data of the Figma).
+ * amountCents === null means « still choosing »: not validated yet.
+ * mapX / mapY = where they are on the map drawing.
+ */
 const FRIENDS = [
-  { id: 'lucie', name: 'Lucie', initial: 'L', items: 'Le Veggie', amountCents: 1090, tone: 'yellow' },
-  { id: 'baptiste', name: 'Baptiste', initial: 'B', items: 'En train de choisir…', amountCents: null, tone: 'pink' },
+  { id: 'lucie', name: 'Lucie', initial: 'L', items: 'Le Veggie', amountCents: 1090, tone: 'yellow', mapX: 66, mapY: 160 },
+  { id: 'baptiste', name: 'Baptiste', initial: 'B', items: 'En train de choisir…', amountCents: null, tone: 'pink', mapX: 52, mapY: 44 },
 ];
 
 async function copyText(text) {
@@ -28,7 +33,7 @@ async function copyText(text) {
 
 /** Figma « Smartphone - code et partage » */
 export default function PhoneConfirmation() {
-  const { restaurant, confirmedOrder } = usePhoneOrder();
+  const { restaurant, confirmedOrder, account } = usePhoneOrder();
   const [feedback, setFeedback] = useState(null); // 'link' | 'code' | 'error'
   const feedbackTimer = useRef(null);
 
@@ -49,12 +54,19 @@ export default function PhoneConfirmation() {
   }
 
   const { code, lines, totalCents } = confirmedOrder;
+  // Name given at validation (account or guest first name)
+  const customerName = confirmedOrder.customerName ?? account?.name ?? '';
   const shareUrl = `${window.location.origin}/phone?commande=${code}`;
   const myItems = lines.map(getPhoneLineTitle).join(', ');
   const participants = [
-    { id: 'me', name: `${CUSTOMER_NAME} (vous)`, initial: CUSTOMER_NAME[0], items: myItems, amountCents: totalCents, tone: 'red' },
+    { id: 'me', name: customerName ? `${customerName} (vous)` : 'Vous', initial: (customerName || 'Vous')[0].toUpperCase(), items: myItems, amountCents: totalCents, tone: 'red', ...USER_MAP_POSITION },
     ...FRIENDS,
   ];
+  // Only people who validated their pre-order appear on the map
+  const validated = participants
+    .filter((p) => p.amountCents != null)
+    .map((p) => ({ ...p, distance: formatDistance(getDistanceMeters(p, restaurant)) }));
+  const stillChoosing = participants.filter((p) => p.amountCents == null);
   const groupTotal = participants.reduce((sum, p) => sum + (p.amountCents ?? 0), 0);
 
   const flash = (kind) => {
@@ -102,7 +114,7 @@ export default function PhoneConfirmation() {
         </header>
 
         <div className="phone-confirmation__title">
-          <h1>C’est noté, {CUSTOMER_NAME} !</h1>
+          <h1>{customerName ? `C’est noté, ${customerName} !` : 'C’est noté !'}</h1>
           <p>En arrivant, présentez ce code à la borne : votre commande s’y affichera.</p>
         </div>
 
@@ -135,6 +147,32 @@ export default function PhoneConfirmation() {
           {feedback === 'error' && (
             <p className="phone-confirmation__error" role="alert">
               Copie impossible : notez le code {code}.
+            </p>
+          )}
+        </section>
+
+        <section className="phone-confirmation__map" aria-label="Le groupe sur la carte">
+          <h2>Le groupe autour de {restaurant.name}</h2>
+          <p>Où se trouvent ceux qui ont validé leur précommande.</p>
+          <RestaurantMap
+            restaurants={[restaurant]}
+            selectedId={restaurant.id}
+            people={validated}
+            label={`Position du groupe par rapport à ${restaurant.name}`}
+          />
+          <ul className="phone-confirmation__map-legend">
+            {validated.map((p) => (
+              <li key={p.id}>
+                <span className={`phone-confirmation__avatar phone-confirmation__avatar--${p.tone}`} aria-hidden="true">
+                  {p.initial}
+                </span>
+                {p.name.replace(' (vous)', '')} · {p.distance}
+              </li>
+            ))}
+          </ul>
+          {stillChoosing.length > 0 && (
+            <p className="phone-confirmation__map-waiting">
+              {stillChoosing.map((p) => p.name).join(', ')} apparaîtr{stillChoosing.length > 1 ? 'ont' : 'a'} sur la carte après validation.
             </p>
           )}
         </section>

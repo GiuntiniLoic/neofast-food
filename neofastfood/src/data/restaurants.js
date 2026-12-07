@@ -47,5 +47,23 @@ export function getRestaurant(id) {
   return RESTAURANTS.find((r) => r.id === id) ?? RESTAURANTS[0];
 }
 
-/** Demo customer of the smartphone flow (Figma: « Loïc »). */
-export const CUSTOMER_NAME = 'Loïc';
+/** Where the customer is on the map drawing (Figma « Votre position »). */
+export const USER_MAP_POSITION = { mapX: 213, mapY: 127 };
+
+const mapDistance = (a, b) => Math.hypot(a.mapX - b.mapX, a.mapY - b.mapY);
+
+/**
+ * Real-world distance between a point of the map and a restaurant.
+ * The map is a drawing, so its scale is taken from the restaurant's own
+ * distance to the customer (e.g. Bellecour is 350 m from « Votre position »).
+ */
+export function getDistanceMeters(point, restaurant) {
+  const metersPerUnit = restaurant.distanceMeters / mapDistance(USER_MAP_POSITION, restaurant);
+  return Math.round((mapDistance(point, restaurant) * metersPerUnit) / 10) * 10;
+}
+
+/** 350 → « 350 m », 1800 → « 1,8 km » */
+export function formatDistance(meters) {
+  if (meters < 1000) return `${meters} m`;
+  return `${(meters / 1000).toFixed(1).replace('.', ',')} km`;
+}
