@@ -1,0 +1,58 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+     
+    <groupId>com.mycompany</groupId>
+    <artifactId>neofastfood</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>nbm</packaging>
+    
+    <name>neofastfood</name>
+    <url>https://www.irit.fr/ICS/</url>
+ 
+    
+    <build> 
+        <plugins>
+            <plugin>
+                <groupId>org.apache.netbeans.utilities</groupId>
+                <artifactId>nbm-maven-plugin</artifactId>
+                <version>14.5</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <cluster>demo</cluster>                   
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>3.5.0</version>
+                <configuration>
+                    <archive>
+                        <manifestFile>${project.build.outputDirectory}/META-INF/MANIFEST.MF</manifestFile>
+                    </archive>
+                </configuration>
+            </plugin> 
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.15.0</version>
+                <configuration>
+                    <release>25</release>
+                    <showDeprecation>true</showDeprecation>
+                    <showWarnings>true</showWarnings>
+                    <useIncrementalCompilation>false</useIncrementalCompilation> 
+                    <annotationProcessors>
+                        <annotationProcessor>fr.irit.ics.circus.hamsters.impl.annotation.HamstersDODPaletteItemAnnotationProcessor</annotationProcessor>
+                        <annotationProcessor>fr.irit.ics.circus.hamsters.impl.annotation.HamstersDODDefinitionTypeProcessor</annotationProcessor>
+                        <annotationProcessor>fr.irit.ics.circus.hamsters.impl.annotation.HamstersDODPropertyDefinitionTypeProcessor</annotationProcessor>
+                        <annotationProcessor>fr.irit.ics.circus.hamsters.impl.annotation.HamstersTaskDefinitionTypeProcessor</annotationProcessor>
+                        <annotationProcessor>fr.irit.ics.circus.hamsters.impl.annotation.HamstersTaskPaletteItemAnnotationProcessor</annotationProcessor>
+                        <annotationProcessor>fr.irit.ics.circus.hamsters.impl.annotation.HamstersTaskPropertyTypeProcessor</annotationProcessor>
+                        <annotationProcessor>org.netbeans.api.annotations.common.proc.StaticResourceProcessor</annotationProcessor>
+                        <annotationProcessor>org.netbeans.modules.openide.util.ServiceProviderProcessor</annotationProcessor>                   
+                    </annotationProcessors>       
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

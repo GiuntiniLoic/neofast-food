@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hamsters xmlns="http://www.irit.fr/ICS/HAMSTERS/6.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="6" xsi:schemaLocation="http://www.irit.fr/ICS/HAMSTERS/6.0 https://www.irit.fr/recherches/ICS/xsd/hamsters/v6/v6.xsd">
+    <colors/>
+    <nodes />   
+    <datas />
+    <security/>  
+    <parameters />
+    <instancevalues/>
+    <parametersdefinitions/>
+</hamsters>
